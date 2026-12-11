@@ -1,0 +1,100 @@
+name: scan
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: رابط الموقع المراد تشريحه
+        required: true
+      tag:
+        description: معرّف المهمة
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: تهيئة المتصفح
+        run: |
+          pip install --quiet playwright
+          python -m playwright install --with-deps chromium
+
+      - name: التشريح
+        id: scan
+        env:
+          URL: ${{ inputs.url }}
+        run: |
+          mkdir -p out
+          set +e
+          python revscan.py "$URL" --out out --local 2>&1 | tee out/run.log
+          echo "code=$?" >> $GITHUB_OUTPUT
+          set -e
+          ls -la out || true
+
+      - name: ختم النتيجة
+        if: always()
+        env:
+          URL: ${{ inputs.url }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          mkdir -p out
+          if [ -f out/report.md ]; then
+            python - <<'PY'
+          import json, os, glob
+          shots = [os.path.basename(p) for p in glob.glob('out/shots/*.png')]
+          json.dump({"ok": True, "url": os.environ["URL"], "tag": os.environ["TAG"],
+                     "shots": shots,
+                     "bytes": os.path.getsize('out/report.md')},
+                    open('out/done.json','w'), ensure_ascii=False)
+          PY
+          else
+            python - <<'PY'
+          import json, os
+          log = ''
+          try:
+              log = open('out/run.log', encoding='utf-8', errors='replace').read()[-1200:]
+          except Exception:
+              pass
+          json.dump({"ok": False, "url": os.environ["URL"], "tag": os.environ["TAG"],
+                     "error": "فشل التشريح", "log": log},
+                    open('out/done.json','w'), ensure_ascii=False)
+          PY
+          fi
+
+      - name: نشر النتيجة
+        if: always()
+        env:
+          TAG: ${{ inputs.tag }}
+        run: |
+          git config --global user.email "scan@rev"
+          git config --global user.name "rev scanner"
+          git fetch origin results || true
+          if git show-ref --verify --quiet refs/remotes/origin/results; then
+            git worktree add /tmp/res results --track origin/results 2>/dev/null || \
+            git worktree add /tmp/res -B results origin/results
+          else
+            git worktree add --detach /tmp/res
+            cd /tmp/res && git checkout --orphan results && git rm -rf . >/dev/null 2>&1 || true
+            cd "$GITHUB_WORKSPACE"
+          fi
+          rm -rf "/tmp/res/$TAG"
+          mkdir -p "/tmp/res/$TAG"
+          cp -r out/. "/tmp/res/$TAG/" || true
+          cd /tmp/res
+          # نحذف النتائج الأقدم من ثلاثين مجلداً كي لا ينتفخ الفرع
+          ls -1dt */ 2>/dev/null | tail -n +31 | xargs -r rm -rf
+          git add -A
+          git commit -m "تشريح $TAG" || echo "لا تغيير"
+          for i in 1 2 3; do
+            git push origin results && break || { git pull --rebase origin results || true; sleep 4; }
+          done

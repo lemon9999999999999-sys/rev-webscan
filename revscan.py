@@ -375,6 +375,64 @@ HOVER_JS = r"""
 """
 
 
+
+def _block(txt, start):
+    """يعيد محتوى القوس المعقوف الذي يبدأ عند start."""
+    depth, i, n = 0, start, len(txt)
+    while i < n:
+        c = txt[i]
+        if c == "{":
+            depth += 1
+        elif c == "}":
+            depth -= 1
+            if depth == 0:
+                return txt[start + 1:i], i + 1
+        i += 1
+    return txt[start + 1:], n
+
+
+def parse_css(txt):
+    """يستخرج من نصّ CSS ما لا يُقرأ من DOM حين تكون الورقة من نطاق آخر."""
+    kf, mq, hov, anim = [], [], [], []
+    for m in re.finditer(r"@(?:-webkit-|-moz-)?keyframes\s+([\w\-\\]+)\s*\{", txt):
+        body, _ = _block(txt, m.end() - 1)
+        steps = []
+        for s in re.finditer(r"([\d%.,\s a-z]+?)\{([^{}]*)\}", body):
+            sel = s.group(1).strip()
+            decl = " ".join(s.group(2).split())[:150]
+            if sel:
+                steps.append("%s { %s }" % (sel, decl))
+            if len(steps) >= 8:
+                break
+        if steps and not any(k["name"] == m.group(1) for k in kf):
+            kf.append({"name": m.group(1), "steps": steps})
+        if len(kf) >= 40:
+            break
+    for m in re.finditer(r"@media\s*([^{]{3,120})\{", txt):
+        q = " ".join(m.group(1).split())
+        if q not in mq:
+            mq.append(q)
+        if len(mq) >= 40:
+            break
+    for m in re.finditer(r"([^{}]*:(?:hover|focus|active)[^{}]*)\{([^{}]{3,300})\}", txt):
+        sel = " ".join(m.group(1).split())[:90]
+        decl = " ".join(m.group(2).split())[:170]
+        if sel.startswith("@"):
+            continue
+        hov.append(sel + " { " + decl + " }")
+        if len(hov) >= 36:
+            break
+    for m in re.finditer(r"([^{}]{2,90})\{([^{}]*?animation\s*:[^;{}]+;)", txt):
+        sel = " ".join(m.group(1).split())[:90]
+        decl = " ".join(m.group(2).split())[:120]
+        if sel.startswith("@"):
+            continue
+        anim.append(sel + "  →  " + decl)
+        if len(anim) >= 40:
+            break
+    return kf, mq, hov, anim
+
+
 def connect(pw):
     """يفتح كروميوم النظام؛ لا نعتمد على تنزيل playwright لنسخته."""
     args = ["--no-sandbox", "--disable-dev-shm-usage", "--disable-gpu-sandbox",
@@ -539,6 +597,30 @@ def scan(url, out_dir, shots=True):
             data["htmlBytes"] = len(page.content())
         except Exception:
             pass
+
+        # أوراق الأنماط من نطاق آخر لا تُقرأ قواعدها من DOM، فنجلب نصّها
+        # عبر سياق المتصفح نفسه ونحلّله: هنا تسكن @keyframes الحقيقية.
+        try:
+            css = page.evaluate("() => Array.from(document.querySelectorAll('style'))"
+                                ".map(s => s.textContent).join('\\n').slice(0, 500000)") or ""
+            for href in (data.get("tech", {}).get("stylesheets") or [])[:10]:
+                try:
+                    r = page.request.get(href, timeout=20000)
+                    if r.ok:
+                        css += "\n" + r.text()[:700000]
+                except Exception:
+                    continue
+            kf2, mq2, hov2, an2 = parse_css(css)
+            mo = data.setdefault("motion", {})
+            have = {k["name"] for k in mo.get("keyframes", [])}
+            mo["keyframes"] = (mo.get("keyframes") or []) + [k for k in kf2 if k["name"] not in have]
+            mo["animationRules"] = list(dict.fromkeys((mo.get("animationRules") or []) + an2))[:40]
+            mo["interactionRules"] = list(dict.fromkeys((mo.get("interactionRules") or []) + hov2))[:36]
+            rs = data.setdefault("responsive", {})
+            rs["mediaQueries"] = list(dict.fromkeys((rs.get("mediaQueries") or []) + mq2))[:40]
+            data["cssBytes"] = len(css)
+        except Exception as e:
+            data["cssError"] = str(e)[:140]
 
         ctx.close()
         br.close()

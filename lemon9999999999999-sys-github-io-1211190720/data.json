@@ -1,7 +1,7 @@
 {
  "url": "https://lemon9999999999999-sys.github.io/plotline/",
- "scannedAt": "2026-12-11 19:01",
- "loadSeconds": 3.1,
+ "scannedAt": "2026-12-11 19:08",
+ "loadSeconds": 2.9,
  "meta": {
   "url": "https://lemon9999999999999-sys.github.io/plotline/",
   "title": "Plotline — landscape design software, all in one plot",
@@ -15,7 +15,7 @@
   ],
   "charset": "UTF-8",
   "nodes": 3349,
-  "visible": 3039
+  "visible": 3042
  },
  "structure": [
   {
@@ -44,7 +44,7 @@
    "cls": "nav-in",
    "role": "",
    "h": 57,
-   "w": 940,
+   "w": 980,
    "top": 16,
    "display": "flex",
    "position": "static",
@@ -63,7 +63,7 @@
    "id": "main",
    "cls": "",
    "role": "",
-   "h": 10911,
+   "h": 10811,
    "w": 1440,
    "top": 0,
    "display": "block",
@@ -223,7 +223,7 @@
    "id": "voices",
    "cls": "voices",
    "role": "",
-   "h": 1270,
+   "h": 1170,
    "w": 1440,
    "top": 7352,
    "display": "block",
@@ -245,7 +245,7 @@
    "role": "",
    "h": 1150,
    "w": 1440,
-   "top": 8622,
+   "top": 8522,
    "display": "block",
    "position": "relative",
    "bg": "#d8ff3d",
@@ -265,7 +265,7 @@
    "role": "",
    "h": 1139,
    "w": 1440,
-   "top": 9772,
+   "top": 9672,
    "display": "block",
    "position": "relative",
    "bg": "#ffffff",
@@ -285,7 +285,7 @@
    "role": "",
    "h": 868,
    "w": 1440,
-   "top": 10911,
+   "top": 10811,
    "display": "block",
    "position": "relative",
    "bg": "#2a44ff",
@@ -305,7 +305,7 @@
    "role": "",
    "h": 472,
    "w": 1376,
-   "top": 10967,
+   "top": 10867,
    "display": "grid",
    "position": "relative",
    "bg": "#000000",
@@ -325,7 +325,7 @@
    "role": "",
    "h": 340,
    "w": 1440,
-   "top": 11439,
+   "top": 11339,
    "display": "grid",
    "position": "relative",
    "bg": "",
@@ -748,7 +748,7 @@
     "n": 2
    },
    {
-    "v": "rgba(42, 68, 255, 0.165) 0px 0px 0px 4.31627px",
+    "v": "rgba(42, 68, 255, 0.176) 0px 0px 0px 4.11646px",
     "n": 1
    },
    {
@@ -868,7 +868,7 @@
   "bodyColor": "#0a0c1c",
   "bodyFont": "\"Instrument Sans\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
   "scrollBehavior": "auto",
-  "pageHeight": 11779
+  "pageHeight": 11679
  },
  "cssVars": {
   "--p": "0",
@@ -933,7 +933,7 @@
     "pad": "0px 12px",
     "font": "15px/500",
     "shadow": "بلا",
-    "size": "87×41",
+    "size": "97×41",
     "transition": "background-color 0.25s",
     "cursor": "default",
     "display": "inline-flex"
@@ -1075,7 +1075,7 @@
     "pad": "0px",
     "font": "16px/400",
     "shadow": "بلا",
-    "size": "91×30",
+    "size": "105×30",
     "transition": "all",
     "cursor": "pointer",
     "display": "flex"
@@ -1645,6 +1645,22 @@
     "backdrop": ""
    },
    {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.38, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
     "el": "button.lk",
     "text": "Resources",
     "animation": null,
@@ -1661,6 +1677,22 @@
     "backdrop": ""
    },
    {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.38, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
     "el": "button.lk",
     "text": "Company",
     "animation": null,
@@ -1668,6 +1700,22 @@
      "property": "background-color",
      "duration": "0.25s",
      "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.38, 1)",
      "delay": "0s"
     },
     "transform": "",
@@ -2297,49 +2345,6 @@
     "willChange": "auto",
     "filter": "",
     "backdrop": ""
-   },
-   {
-    "el": "g",
-    "text": "",
-    "animation": null,
-    "transition": null,
-    "transform": "matrix(1, 0, 0, 1, 70, 54)",
-    "opacity": "1",
-    "willChange": "auto",
-    "filter": "",
-    "backdrop": ""
-   },
-   {
-    "el": "g",
-    "text": "",
-    "animation": null,
-    "transition": {
-     "property": "transform",
-     "duration": "0.5s",
-     "easing": "cubic-bezier(0.21, 0.88, 0.38, 1)",
-     "delay": "0s"
-    },
-    "transform": "",
-    "opacity": "1",
-    "willChange": "auto",
-    "filter": "",
-    "backdrop": ""
-   },
-   {
-    "el": "g",
-    "text": "",
-    "animation": null,
-    "transition": {
-     "property": "transform",
-     "duration": "0.5s",
-     "easing": "cubic-bezier(0.21, 0.88, 0.38, 1)",
-     "delay": "0s"
-    },
-    "transform": "",
-    "opacity": "1",
-    "willChange": "auto",
-    "filter": "",
-    "backdrop": ""
    }
   ],
   "wapi": [
@@ -2586,112 +2591,112 @@
     "attr": "class",
     "from": "h-l m-split",
     "to": "h-l m-split in",
-    "y": 822
+    "y": 819
    },
    {
     "el": "p.sub.sub-s",
     "attr": "class",
     "from": "sub sub-s",
     "to": "sub sub-s in",
-    "y": 991
+    "y": 985
    },
    {
     "el": "a.btn.btn-ink",
     "attr": "class",
     "from": "btn btn-ink",
     "to": "btn btn-ink in",
-    "y": 1064
+    "y": 1057
    },
    {
     "el": "button.tab",
     "attr": "class",
     "from": "tab on",
     "to": "tab",
-    "y": 1158
+    "y": 1167
    },
    {
     "el": "button.tab.on",
     "attr": "class",
     "from": "tab",
     "to": "tab on",
-    "y": 1158
+    "y": 1167
    },
    {
     "el": "svg",
     "attr": "class",
     "from": "hs on",
     "to": "",
-    "y": 1158
+    "y": 1167
    },
    {
     "el": "span.tab-ind",
     "attr": "style",
     "from": "width: 88px; transform: translateX(107px);",
     "to": "width: 112px; transform: translateX(197px);",
-    "y": 1164
+    "y": 1167
    },
    {
     "el": "div.iso",
     "attr": "style",
     "from": "transform: translate3d(0px, -1.9px, 0px);",
-    "to": "transform: translate3d(0px, -35.6px, 0px);",
-    "y": 1913
+    "to": "transform: translate3d(0px, -36.1px, 0px);",
+    "y": 1900
    },
    {
     "el": "article.slab.slab-cob",
     "attr": "class",
     "from": "slab slab-cob",
     "to": "slab slab-cob in",
-    "y": 2891
+    "y": 2871
    },
    {
     "el": "article.fcard.in",
     "attr": "class",
     "from": "fcard",
     "to": "fcard in",
-    "y": 4069
+    "y": 4039
    },
    {
     "el": "div.st.in",
     "attr": "class",
     "from": "st",
     "to": "st in",
-    "y": 5447
+    "y": 5473
    },
    {
     "el": "b.num.in",
     "attr": "class",
     "from": "num",
     "to": "num in",
-    "y": 5447
+    "y": 5473
    },
    {
     "el": "div.school-panel.in",
     "attr": "class",
     "from": "school-panel",
     "to": "school-panel in",
-    "y": 5889
+    "y": 5829
    },
    {
     "el": "h2.h-xxl.m-split",
     "attr": "class",
     "from": "h-xxl m-split",
     "to": "h-xxl m-split in",
-    "y": 5889
+    "y": 5849
    },
    {
     "el": "figure.vq",
     "attr": "style",
-    "from": "--x:62%;--y:2%;--w:250px;--rot:2deg",
-    "to": "--x: 62%; --y: 2%; --w: 250px; --rot: 2deg; transform: translate3d(0px",
-    "y": 6425
+    "from": "--x:4%;--y:5%;--w:280px;--rot:-3deg",
+    "to": "--x: 4%; --y: 5%; --w: 280px; --rot: -3deg; transform: translate3d(0px",
+    "y": 6486
    },
    {
     "el": "div.vq-in.in",
     "attr": "class",
     "from": "vq-in",
     "to": "vq-in in",
-    "y": 6694
+    "y": 6696
    }
   ],
   "headerAfterScroll": {
@@ -2838,6 +2843,6 @@
   "mobile_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_fold.png",
   "mobile_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_full.png"
  },
- "htmlBytes": 445864,
- "cssBytes": 49613
+ "htmlBytes": 445906,
+ "cssBytes": 50399
 }

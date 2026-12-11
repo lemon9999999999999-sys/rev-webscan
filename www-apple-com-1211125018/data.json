@@ -1,0 +1,2518 @@
+{
+ "url": "https://www.apple.com",
+ "scannedAt": "2026-12-11 12:51",
+ "loadSeconds": 3.4,
+ "meta": {
+  "url": "https://www.apple.com/",
+  "title": "Apple",
+  "desc": "",
+  "lang": "en-US",
+  "dir": "ltr",
+  "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+  "og": [
+   "og:image = https://www.apple.com/ac/structured-data/images/open_graph_logo.png?202610011401",
+   "og:title = Apple",
+   "og:description = Discover the innovative world of Apple and shop everything iPhone, iPad, Apple Watch, Mac, and Apple TV, plus explore accessories, entertainment, and expert device support.",
+   "og:url = https://www.apple.com/",
+   "og:locale = en_US",
+   "og:site_name = Apple",
+   "og:type = website"
+  ],
+  "charset": "UTF-8",
+  "nodes": 1939,
+  "visible": 704
+ },
+ "structure": [
+  {
+   "tag": "main",
+   "id": "",
+   "cls": "main",
+   "role": "main",
+   "h": 4889,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "static",
+   "bg": "",
+   "bgImage": "",
+   "pad": "44px 0px 0px",
+   "maxW": "2560px",
+   "grid": "",
+   "flex": "",
+   "text": "iPhone Meet the most powerful iPhone lineup ever. Learn more Shop iPhone Gifts they’ll love. Find their perfec",
+   "depth": 0,
+   "children": 3
+  },
+  {
+   "tag": "section",
+   "id": "",
+   "cls": "section section-hero",
+   "role": "",
+   "h": 2100,
+   "w": 1440,
+   "top": 44,
+   "display": "grid",
+   "position": "static",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "1440px",
+   "flex": "",
+   "text": "iPhone Meet the most powerful iPhone lineup ever. Learn more Shop iPhone Gifts they’ll love. Find their perfec",
+   "depth": 1,
+   "children": 3
+  },
+  {
+   "tag": "section",
+   "id": "",
+   "cls": "section section-promo",
+   "role": "",
+   "h": 1764,
+   "w": 1440,
+   "top": 2156,
+   "display": "grid",
+   "position": "static",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px 12px",
+   "maxW": "none",
+   "grid": "702px 702px",
+   "flex": "",
+   "text": "iPad Now with the speed of the A16 chip and double the starting storage. Learn more Buy Apple Watch Series 12 ",
+   "depth": 1,
+   "children": 6
+  },
+  {
+   "tag": "section",
+   "id": "",
+   "cls": "section-endless-entertainment-gallery",
+   "role": "",
+   "h": 957,
+   "w": 1440,
+   "top": 3932,
+   "display": "block",
+   "position": "static",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "Endless entertainment. Item 1 Item 2 Item 3 Item 4 Item 5 Item 6 Item 7 Item 8 Item 9 Stream now DocumentaryJu",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "footer",
+   "id": "ac-globalfooter",
+   "cls": "js",
+   "role": "contentinfo",
+   "h": 996,
+   "w": 1440,
+   "top": 4889,
+   "display": "block",
+   "position": "relative",
+   "bg": "#f5f5f7",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "Apple Footer Based on data from an Apple-conducted study of heart rate accuracy, during July and August 2026, ",
+   "depth": 0,
+   "children": 1
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "ac-gf-content",
+   "role": "",
+   "h": 996,
+   "w": 1024,
+   "top": 4889,
+   "display": "block",
+   "position": "static",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px 22px",
+   "maxW": "980px",
+   "grid": "",
+   "flex": "",
+   "text": "Apple Footer Based on data from an Apple-conducted study of heart rate accuracy, during July and August 2026, ",
+   "depth": 1,
+   "children": 7
+  }
+ ],
+ "landmarks": [
+  "nav: 2",
+  "main: 1",
+  "section: 5",
+  "aside: 1",
+  "footer: 1",
+  "form: 1"
+ ],
+ "design": {
+  "background": [
+   {
+    "v": "#f5f5f7",
+    "n": 27
+   },
+   {
+    "v": "#000000",
+    "n": 19
+   },
+   {
+    "v": "#0071e3",
+    "n": 9
+   },
+   {
+    "v": "#ffffff",
+    "n": 1
+   },
+   {
+    "v": "#ffffff @0.8",
+    "n": 1
+   },
+   {
+    "v": "#822704",
+    "n": 1
+   },
+   {
+    "v": "#d2d2d7 @0.64",
+    "n": 1
+   },
+   {
+    "v": "#a5b8c3",
+    "n": 1
+   },
+   {
+    "v": "#f4f8fb",
+    "n": 1
+   },
+   {
+    "v": "#0c0d02",
+    "n": 1
+   },
+   {
+    "v": "#7424b5",
+    "n": 1
+   },
+   {
+    "v": "#9fc6f4",
+    "n": 1
+   },
+   {
+    "v": "#7b81ef",
+    "n": 1
+   },
+   {
+    "v": "#1246c4",
+    "n": 1
+   }
+  ],
+  "text": [
+   {
+    "v": "#1d1d1f",
+    "n": 126
+   },
+   {
+    "v": "#000000 @0.56",
+    "n": 121
+   },
+   {
+    "v": "#000000 @0.72",
+    "n": 73
+   },
+   {
+    "v": "#2997ff",
+    "n": 58
+   },
+   {
+    "v": "#f5f5f7",
+    "n": 31
+   },
+   {
+    "v": "#000000 @0.8",
+    "n": 24
+   },
+   {
+    "v": "#000000 @0.88",
+    "n": 22
+   },
+   {
+    "v": "#000000",
+    "n": 20
+   },
+   {
+    "v": "#0066cc",
+    "n": 16
+   },
+   {
+    "v": "#ffffff",
+    "n": 9
+   }
+  ],
+  "border": [
+   {
+    "v": " 1px solid",
+    "n": 27
+   },
+   {
+    "v": "#0066cc 1px solid",
+    "n": 6
+   },
+   {
+    "v": "#2997ff 1px solid",
+    "n": 1
+   }
+  ],
+  "fontFamilies": [
+   {
+    "v": "SF Pro Text",
+    "n": 465
+   },
+   {
+    "v": "SF Pro Display",
+    "n": 35
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "12px",
+    "n": 242
+   },
+   {
+    "v": "17px",
+    "n": 194
+   },
+   {
+    "v": "14px",
+    "n": 29
+   },
+   {
+    "v": "21px",
+    "n": 23
+   },
+   {
+    "v": "40px",
+    "n": 5
+   },
+   {
+    "v": "56px",
+    "n": 4
+   },
+   {
+    "v": "28px",
+    "n": 3
+   }
+  ],
+  "fontWeights": [
+   {
+    "v": "400",
+    "n": 462
+   },
+   {
+    "v": "600",
+    "n": 30
+   },
+   {
+    "v": "700",
+    "n": 8
+   }
+  ],
+  "lineHeights": [
+   {
+    "v": "16.0005px",
+    "n": 219
+   },
+   {
+    "v": "25px",
+    "n": 201
+   },
+   {
+    "v": "18.0008px",
+    "n": 29
+   },
+   {
+    "v": "12px",
+    "n": 23
+   },
+   {
+    "v": "20.0002px",
+    "n": 14
+   },
+   {
+    "v": "44px",
+    "n": 5
+   },
+   {
+    "v": "60px",
+    "n": 4
+   },
+   {
+    "v": "32px",
+    "n": 3
+   }
+  ],
+  "letterSpacing": [
+   {
+    "v": "-0.12px",
+    "n": 242
+   },
+   {
+    "v": "-0.374px",
+    "n": 193
+   },
+   {
+    "v": "-0.224px",
+    "n": 29
+   },
+   {
+    "v": "0.231px",
+    "n": 23
+   },
+   {
+    "v": "-0.28px",
+    "n": 4
+   },
+   {
+    "v": "0.196px",
+    "n": 3
+   }
+  ],
+  "radius": [
+   {
+    "v": "980px",
+    "n": 34
+   },
+   {
+    "v": "999px",
+    "n": 1
+   },
+   {
+    "v": "50%",
+    "n": 1
+   }
+  ],
+  "shadows": [],
+  "gaps": [
+   {
+    "v": "normal 14px",
+    "n": 6
+   },
+   {
+    "v": "normal 17px",
+    "n": 3
+   },
+   {
+    "v": "12px",
+    "n": 2
+   }
+  ],
+  "paddings": [
+   {
+    "v": "4px 20px 4px 0px",
+    "n": 64
+   },
+   {
+    "v": "8px 15px",
+    "n": 20
+   },
+   {
+    "v": "0px 8px",
+    "n": 14
+   },
+   {
+    "v": "11px 21px",
+    "n": 14
+   },
+   {
+    "v": "0px 48px 40px",
+    "n": 9
+   },
+   {
+    "v": "0px 0px 0px 18px",
+    "n": 9
+   },
+   {
+    "v": "15px 15px 0px 0px",
+    "n": 9
+   },
+   {
+    "v": "0px 15px 15px 19px",
+    "n": 9
+   },
+   {
+    "v": "8px",
+    "n": 7
+   },
+   {
+    "v": "53px 0px 60px",
+    "n": 6
+   },
+   {
+    "v": "0px 0px 9.6px",
+    "n": 6
+   },
+   {
+    "v": "24px 0px 0px",
+    "n": 6
+   }
+  ],
+  "bodyBg": "#ffffff",
+  "bodyColor": "#1d1d1f",
+  "bodyFont": "\"SF Pro Text\", \"SF Pro Icons\", \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+  "scrollBehavior": "auto",
+  "pageHeight": 5885
+ },
+ "cssVars": {
+  "--r-globalnav-background-opened": "#fafafc",
+  "--r-globalnav-background-opened-dark": "#161617",
+  "--sk-focus-color": "#0071e3",
+  "--sk-focus-color-alt": "rgb(0, 0, 0)",
+  "--sk-focus-offset": "1px",
+  "--sk-focus-offset-container": "3px",
+  "--r-globalnav-height": "44px",
+  "--r-globalmessage-segment-height": "0px",
+  "--r-globalnav-segmentbar-height": "0px",
+  "--r-localnav-height": "calc(52px * var(--r-localnav-text-zoom-factor))",
+  "--r-localnav-stacked-height": "calc(66px * var(--r-localnav-text-zoom-factor))",
+  "--r-localnav-gn-height": "var(--r-globalnav-height, 44px)",
+  "--r-localnav-viewport-large-min-width": "1024px",
+  "--r-localnav-viewport-large-query": "min-width(1024px)",
+  "--r-localnav-viewport-medium-min-width": "834px",
+  "--r-localnav-viewport-medium-max-width": "1023px",
+  "--r-localnav-viewport-medium-query": "min-width(834px)",
+  "--r-localnav-viewport-small-min-width": "320px",
+  "--r-localnav-viewport-small-max-width": "833px",
+  "--r-localnav-viewport-small-query": "min-width(320px)",
+  "--r-localnav-text-zoom-factor": "1",
+  "--sk-body-text-color": "rgb(29, 29, 31)",
+  "--sk-headline-text-color": "rgb(29, 29, 31)",
+  "--sk-body-background-color": "rgb(255, 255, 255)",
+  "--sk-body-font-stack": "text",
+  "--sk-default-stacked-margin": "0.4em",
+  "--sk-paragraph-plus-element-margin": "0.8em",
+  "--sk-headline-plus-first-element-margin": "0.8em",
+  "--sk-headline-plus-headline-margin": "0.4em",
+  "--sk-paragraph-plus-headline-margin": "1.6em",
+  "--sk-body-link-color": "rgb(0, 102, 204)",
+  "--sk-link-disabled-opacity": "0.42",
+  "--sk-footnote-font-size": "0.6em",
+  "--sk-footnote-offset-top": "-0.5em",
+  "--sk-glyph": "rgb(0, 0, 0)",
+  "--sk-glyph-gray": "rgb(29, 29, 31)",
+  "--sk-glyph-gray-alpha": "rgba(0, 0, 0, 0.88)",
+  "--sk-glyph-gray-secondary": "rgb(110, 110, 115)",
+  "--sk-glyph-gray-secondary-alpha": "rgba(0, 0, 0, 0.56)",
+  "--sk-glyph-gray-secondary-alt": "rgb(66, 66, 69)",
+  "--sk-glyph-gray-secondary-alt-alpha": "rgba(0, 0, 0, 0.72)",
+  "--sk-glyph-gray-tertiary": "rgb(134, 134, 139)",
+  "--sk-glyph-gray-tertiary-alpha": "rgba(0, 0, 0, 0.48)",
+  "--sk-glyph-blue": "rgb(0, 102, 204)",
+  "--sk-glyph-orange": "rgb(182, 68, 0)",
+  "--sk-glyph-green": "rgb(0, 128, 9)",
+  "--sk-glyph-red": "rgb(227, 0, 0)",
+  "--sk-fill": "rgb(255, 255, 255)",
+  "--sk-fill-secondary": "rgb(250, 250, 252)",
+  "--sk-fill-tertiary": "rgb(245, 245, 247)",
+  "--sk-fill-gray": "rgb(29, 29, 31)",
+  "--sk-fill-gray-alpha": "rgba(0, 0, 0, 0.88)",
+  "--sk-fill-gray-secondary": "rgb(134, 134, 139)",
+  "--sk-fill-gray-secondary-alpha": "rgba(0, 0, 0, 0.48)",
+  "--sk-fill-gray-tertiary": "rgb(210, 210, 215)",
+  "--sk-fill-gray-tertiary-alpha": "rgba(0, 0, 0, 0.16)",
+  "--sk-fill-gray-quaternary": "rgb(232, 232, 237)",
+  "--sk-fill-gray-quaternary-alpha": "rgba(0, 0, 0, 0.08)",
+  "--sk-fill-blue": "rgb(0, 113, 227)",
+  "--sk-fill-orange": "rgb(245, 99, 0)",
+  "--sk-fill-orange-secondary": "rgb(255, 249, 244)",
+  "--sk-fill-green": "rgb(3, 161, 14)",
+  "--sk-fill-green-secondary": "rgb(245, 255, 246)",
+  "--sk-fill-red": "rgb(227, 0, 0)",
+  "--sk-fill-red-secondary": "rgb(255, 242, 244)",
+  "--sk-fill-yellow": "rgb(255, 224, 69)",
+  "--sk-fill-yellow-secondary": "rgb(255, 254, 242)",
+  "--sk-productred": "rgb(175, 30, 45)",
+  "--sk-enviro-green": "rgb(0, 217, 89)",
+  "--sk-enviro-neutral": "rgb(232, 232, 237)",
+  "--sk-footnote-reduced-font-size": ".45em",
+  "--sk-footnote-reduced-offset-top": "-.86em",
+  "--globalnav-height": "44px",
+  "--globalnav-collective-height": "calc(var(--globalnav-height) + var(--r-localeswitcher-height",
+  "--hero-content-height": "580px",
+  "--promo-content-height": "580px",
+  "--media-gallery-section-padding-bottom": "var(--media-gallery-dotnav-gap)",
+  "--media-gallery-tile-gap": "13px",
+  "--media-gallery-dotnav-gap": "12px",
+  "--media-gallery-dotnav-iconcontrol-margin-top": "unset",
+  "--media-gallery-dotnav-iconcontrol-margin-right": "calc(12px + env(safe-area-inset-right))",
+  "--media-gallery-bottom-copy-duration": "600ms",
+  "--media-gallery-slide-duration": "800ms",
+  "--media-gallery-genre-m-dot-padding": "0.25em",
+  "--media-gallery-longnote-position-left": "18px",
+  "--media-gallery-button-margin-top": "0",
+  "--media-gallery-tile-width": "930px",
+  "--media-gallery-tile-height": "523px",
+  "--fam-gallery-tile-height": "234px",
+  "--media-gallery-headline-margin-bottom": "26px",
+  "--media-gallery-bottom-content-padding-left": "48px",
+  "--media-gallery-bottom-content-padding-bottom": "40px",
+  "--media-gallery-bottom-content-padding-right": "48px"
+ },
+ "containers": [
+  {
+   "v": "930px",
+   "n": 54
+  },
+  {
+   "v": "417px",
+   "n": 39
+  },
+  {
+   "v": "702px",
+   "n": 26
+  },
+  {
+   "v": "1440px",
+   "n": 22
+  },
+  {
+   "v": "943px",
+   "n": 10
+  },
+  {
+   "v": "430px",
+   "n": 10
+  },
+  {
+   "v": "980px",
+   "n": 7
+  },
+  {
+   "v": "580px",
+   "n": 6
+  }
+ ],
+ "components": {
+  "buttons": [
+   {
+    "text": "",
+    "bg": "",
+    "color": "#000000 @0.8",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "17px/400",
+    "shadow": "بلا",
+    "size": "22×44",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px solid ",
+    "radius": "980px",
+    "pad": "11px 21px",
+    "font": "17px/400",
+    "shadow": "بلا",
+    "size": "131×44",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "Shop iPhone",
+    "bg": "",
+    "color": "#0066cc",
+    "border": "1px solid #0066cc",
+    "radius": "980px",
+    "pad": "11px 21px",
+    "font": "17px/400",
+    "shadow": "بلا",
+    "size": "141×44",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "Learn more",
+    "bg": "#0071e3",
+    "color": "#ffffff",
+    "border": "1px solid ",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "font": "14px/400",
+    "shadow": "بلا",
+    "size": "104×36",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "Buy",
+    "bg": "",
+    "color": "#0066cc",
+    "border": "1px solid #0066cc",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "font": "14px/400",
+    "shadow": "بلا",
+    "size": "60×36",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "Buy",
+    "bg": "",
+    "color": "#2997ff",
+    "border": "1px solid #2997ff",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "font": "14px/400",
+    "shadow": "بلا",
+    "size": "60×36",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "",
+    "bg": "#d2d2d7 @0.64",
+    "color": "#000000 @0.48",
+    "border": "بلا",
+    "radius": "50%",
+    "pad": "0px",
+    "font": "17px/400",
+    "shadow": "بلا",
+    "size": "24×24",
+    "transition": "background-color 0.1s linear",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "Stream now",
+    "bg": "#f5f5f7",
+    "color": "#000000",
+    "border": "1px solid ",
+    "radius": "980px",
+    "pad": "11px 21px",
+    "font": "17px/400",
+    "shadow": "بلا",
+    "size": "135×44",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "Listen now",
+    "bg": "#f5f5f7",
+    "color": "#000000",
+    "border": "1px solid ",
+    "radius": "980px",
+    "pad": "8px 15px",
+    "font": "14px/400",
+    "shadow": "بلا",
+    "size": "101×36",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   }
+  ],
+  "links": [
+   {
+    "text": "Apple",
+    "bg": "",
+    "color": "#000000 @0.8",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px 8px",
+    "font": "17px/600",
+    "shadow": "بلا",
+    "size": "30×44",
+    "transition": "color 0.32s cubic-bezier(0.4, 0, 0.6, 1)",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Store",
+    "bg": "",
+    "color": "#000000 @0.72",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "4px 20px 4px 0px",
+    "font": "12px/400",
+    "shadow": "بلا",
+    "size": "50×24",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "inline-block"
+   },
+   {
+    "text": "Shop for State and Local Employees",
+    "bg": "",
+    "color": "#000000 @0.72",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "4px 20px 4px 0px",
+    "font": "12px/400",
+    "shadow": "بلا",
+    "size": "196×40",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "inline-block"
+   }
+  ],
+  "inputs": [],
+  "cards": [
+   {
+    "text": "Stream now DocumentaryJustin Timberlake ad",
+    "bg": "",
+    "color": "#1d1d1f",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "17px/400",
+    "shadow": "بلا",
+    "size": "943×523",
+    "transition": "all",
+    "cursor": "auto",
+    "display": "block"
+   },
+   {
+    "text": "Best Songs of 2026 Listen now Play now Hel",
+    "bg": "",
+    "color": "#1d1d1f",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "17px/400",
+    "shadow": "بلا",
+    "size": "430×234",
+    "transition": "all",
+    "cursor": "auto",
+    "display": "block"
+   },
+   {
+    "text": "To access and use all Apple Card features ",
+    "bg": "",
+    "color": "#000000 @0.56",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px 0px 9.6px",
+    "font": "12px/400",
+    "shadow": "بلا",
+    "size": "980×157",
+    "transition": "all",
+    "cursor": "auto",
+    "display": "list-item"
+   },
+   {
+    "text": "To access and use all Apple Card features ",
+    "bg": "",
+    "color": "#000000 @0.56",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "12px/400",
+    "shadow": "بلا",
+    "size": "980×147",
+    "transition": "all",
+    "cursor": "auto",
+    "display": "inline"
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "iPhone",
+    "size": "56px",
+    "weight": "600",
+    "color": "#1d1d1f",
+    "family": "SF Pro Display",
+    "lh": "60px",
+    "spacing": "-0.28px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "Gifts they’ll love.",
+    "size": "56px",
+    "weight": "600",
+    "color": "#f5f5f7",
+    "family": "SF Pro Display",
+    "lh": "60px",
+    "spacing": "-0.28px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "AirPods Pro 3",
+    "size": "56px",
+    "weight": "600",
+    "color": "#1d1d1f",
+    "family": "SF Pro Display",
+    "lh": "60px",
+    "spacing": "-0.28px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "iPad",
+    "size": "40px",
+    "weight": "600",
+    "color": "#1d1d1f",
+    "family": "SF Pro Display",
+    "lh": "44px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "MacBook Neo",
+    "size": "40px",
+    "weight": "600",
+    "color": "#1d1d1f",
+    "family": "SF Pro Display",
+    "lh": "44px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Apple HomeView",
+    "size": "40px",
+    "weight": "600",
+    "color": "#1d1d1f",
+    "family": "SF Pro Display",
+    "lh": "44px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Apple Upgrade",
+    "size": "40px",
+    "weight": "600",
+    "color": "#1d1d1f",
+    "family": "SF Pro Display",
+    "lh": "44px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Apple Card",
+    "size": "40px",
+    "weight": "600",
+    "color": "#1d1d1f",
+    "family": "SF Pro Display",
+    "lh": "44px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "Endless entertainment.",
+    "size": "56px",
+    "weight": "600",
+    "color": "#000000",
+    "family": "SF Pro Display",
+    "lh": "60px",
+    "spacing": "-0.28px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Shop and Learn",
+    "size": "12px",
+    "weight": "400",
+    "color": "#000000 @0.88",
+    "family": "SF Pro Text",
+    "lh": "16.0005px",
+    "spacing": "-0.12px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Apple Wallet",
+    "size": "12px",
+    "weight": "400",
+    "color": "#000000 @0.88",
+    "family": "SF Pro Text",
+    "lh": "16.0005px",
+    "spacing": "-0.12px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Account",
+    "size": "12px",
+    "weight": "400",
+    "color": "#000000 @0.88",
+    "family": "SF Pro Text",
+    "lh": "16.0005px",
+    "spacing": "-0.12px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Entertainment",
+    "size": "12px",
+    "weight": "400",
+    "color": "#000000 @0.88",
+    "family": "SF Pro Text",
+    "lh": "16.0005px",
+    "spacing": "-0.12px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Apple Store",
+    "size": "12px",
+    "weight": "400",
+    "color": "#000000 @0.88",
+    "family": "SF Pro Text",
+    "lh": "16.0005px",
+    "spacing": "-0.12px",
+    "transform": "none"
+   }
+  ]
+ },
+ "header": {
+  "position": "static",
+  "height": 5885,
+  "bg": "#ffffff",
+  "blur": "بلا",
+  "zIndex": "auto",
+  "shadow": "بلا",
+  "border": "0px",
+  "transition": "all",
+  "items": [
+   "Apple",
+   "Store"
+  ]
+ },
+ "media": {
+  "images": [
+   {
+    "src": "https://www.apple.com/v/homepage/images/iphone-family/a/hero_iphone_family__be5jkzxszb1e_largetall.jpg",
+    "alt": "iPhone 18 Pro Max, burgundy color (dark red). iPhone Duo, st",
+    "shown": "3008×692",
+    "natural": "3008×692",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://www.apple.com/v/homepage/images/holiday-2026/a/hero_holiday_2026_yellow__e64inaqmrbue_largetall.jpg",
+    "alt": "Montage of Apple products, centered Apple logo gift wrapped ",
+    "shown": "2560×692",
+    "natural": "2560×692",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://www.apple.com/v/homepage/images/airpods-pro-3/a/hero_airpods_pro_3__cyp3uzaya6ie_largetall.jpg",
+    "alt": "AirPods Pro 3, wireless headphones, white color, silicone ti",
+    "shown": "3008×692",
+    "natural": "3008×692",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "iPad with Apple Pencil and Magic Keyboard, displaying a colo",
+    "shown": "580×580",
+    "natural": "1×1",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "Two Apple Watch Series 12 devices, aluminum case, dark bronz",
+    "shown": "580×580",
+    "natural": "1×1",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "MacBook Neo in bright citrus color, balanced on fingertips o",
+    "shown": "580×580",
+    "natural": "1×1",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "Multiple Apple HomeView devices, shown in an assortment of c",
+    "shown": "580×580",
+    "natural": "1×1",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "",
+    "shown": "580×580",
+    "natural": "1×1",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "Apple Card, front, Apple logo in top left, cardholder name i",
+    "shown": "580×580",
+    "natural": "1×1",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "",
+    "shown": "930×930",
+    "natural": "1×1",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "",
+    "shown": "930×930",
+    "natural": "1×1",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "",
+    "shown": "930×930",
+    "natural": "1×1",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "",
+    "shown": "930×930",
+    "natural": "1×1",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "",
+    "shown": "930×930",
+    "natural": "1×1",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "",
+    "shown": "930×930",
+    "natural": "1×1",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "",
+    "shown": "930×930",
+    "natural": "1×1",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "",
+    "shown": "930×930",
+    "natural": "1×1",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "",
+    "shown": "930×930",
+    "natural": "1×1",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "",
+    "shown": "417×417",
+    "natural": "1×1",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "",
+    "shown": "417×417",
+    "natural": "1×1",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "",
+    "shown": "417×417",
+    "natural": "1×1",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "",
+    "shown": "417×417",
+    "natural": "1×1",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "",
+    "shown": "417×417",
+    "natural": "1×1",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "data:image/gif;base64,R0lGODlhAQABAHAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==",
+    "alt": "",
+    "shown": "417×417",
+    "natural": "1×1",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   }
+  ],
+  "svgInline": 88,
+  "videos": [
+   {
+    "src": "https://www.apple.com/105/media/us/homepage/2026/abb2ec52-6e62-4771-84e4-d1e689324d6d/anim/promo/large.mp4",
+    "autoplay": false,
+    "loop": false,
+    "muted": true,
+    "poster": "",
+    "size": "0×0"
+   }
+  ],
+  "canvas": [],
+  "iframes": [],
+  "bgImages": []
+ },
+ "motion": {
+  "keyframes": [
+   {
+    "name": "globalnav-chevron-slide-in-hover",
+    "steps": [
+     "0% { opacity: 0; transform: translate(-4px) }",
+     "100% { opacity: 1; transform: translate(0px) }"
+    ]
+   },
+   {
+    "name": "globalnav-chevron-hover-off",
+    "steps": [
+     "0% { opacity: 1; transform: scale(1) }",
+     "100% { opacity: 0; transform: scale(0.8) }"
+    ]
+   },
+   {
+    "name": "globalnav-flyout-slide-forward-next",
+    "steps": [
+     "0% { opacity: 0; transform: translate(8px) }",
+     "100% { opacity: 1; transform: translate(0px) }"
+    ]
+   },
+   {
+    "name": "globalnav-flyout-slide-forward-previous",
+    "steps": [
+     "0% { opacity: 1; transform: translate(0px) }",
+     "100% { opacity: 0; transform: translate(-8px) }"
+    ]
+   },
+   {
+    "name": "globalnav-flyout-slide-back-previous",
+    "steps": [
+     "0% { opacity: 1; transform: translate(0px) }",
+     "100% { opacity: 0; transform: translate(8px) }"
+    ]
+   },
+   {
+    "name": "globalnav-flyout-slide-back-next",
+    "steps": [
+     "0% { opacity: 0; transform: translate(-8px) }",
+     "100% { opacity: 1; transform: translate(0px) }"
+    ]
+   },
+   {
+    "name": "globalnav-scrim-height-change",
+    "steps": [
+     "0% { height: var(--r-globalnav-previous-flyout-height) }",
+     "100% { height: var(--r-globalnav-next-flyout-height) }"
+    ]
+   },
+   {
+    "name": "globalnav-fade-in",
+    "steps": [
+     "0% { opacity: 0 }",
+     "100% { opacity: 1 }"
+    ]
+   },
+   {
+    "name": "globalnav-search-fade",
+    "steps": [
+     "0% { opacity: 0; transform: translateY(0px) }",
+     "100% { opacity: 1; transform: translateY(0px) }"
+    ]
+   },
+   {
+    "name": "globalnav-search-fade-and-slide",
+    "steps": [
+     "0% { opacity: 0; transform: translateY(calc(var(--r-globalnav-search-shift-vertical) * -1)) }",
+     "100% { opacity: 1; transform: translateY(0px) }"
+    ]
+   },
+   {
+    "name": "globalnav-search-fade-and-slide-to-close",
+    "steps": [
+     "0% { opacity: 0; transform: translateY(calc(var(--r-globalnav-search-shift-vertical) * -1)) }",
+     "100% { opacity: 1; transform: translateY(0px) }"
+    ]
+   },
+   {
+    "name": "globalnav-search-slide-top-to-bottom",
+    "steps": [
+     "0% { transform: translateY(calc(var(--r-globalnav-suggested-links-height) * -1)) }",
+     "100% { transform: translateY(0px) }"
+    ]
+   },
+   {
+    "name": "globalnav-search-slide-bottom-to-top",
+    "steps": [
+     "0% { transform: translateY(var(--r-globalnav-suggested-links-height)) }",
+     "100% { transform: translateY(0px) }"
+    ]
+   },
+   {
+    "name": "globalnav-search-input-intro",
+    "steps": [
+     "0% { opacity: 0; transform: translateY(var(--r-globalnav-search-input-vertical-shift)) }",
+     "100% { opacity: 1; transform: translateY(0px) }"
+    ]
+   },
+   {
+    "name": "globalnav-search-input-outro",
+    "steps": [
+     "0% { opacity: 1; transform: translateY(0px) }",
+     "100% { opacity: 0; transform: translateY(var(--r-globalnav-search-input-vertical-shift)) }"
+    ]
+   },
+   {
+    "name": "segment-out",
+    "steps": [
+     "0% { top: 0px }",
+     "100% { top: calc(-1 * var(--r-globalmessage-segment-height)) }"
+    ]
+   },
+   {
+    "name": "progress-indicator-animating",
+    "steps": [
+     "0% { opacity: 1 }",
+     "12.5% { opacity: 0.9 }",
+     "25% { opacity: 0.7 }",
+     "37.5% { opacity: 0.6 }",
+     "50% { opacity: 0.4 }",
+     "62.5% { opacity: 0.3 }",
+     "75% { opacity: 0.2 }",
+     "87.5% { opacity: 0.13 }"
+    ]
+   },
+   {
+    "name": "dotnav-shift-start-1",
+    "steps": [
+     "0% { translate: calc(8px*var(--sk-dotnav-logical-factor)) }",
+     "100% { translate: 0px }"
+    ]
+   },
+   {
+    "name": "dotnav-shift-end-1",
+    "steps": [
+     "0% { translate: calc(-8px*var(--sk-dotnav-logical-factor)) }",
+     "100% { translate: 0px }"
+    ]
+   },
+   {
+    "name": "dotnav-shift-start-2",
+    "steps": [
+     "0% { translate: calc(16px*var(--sk-dotnav-logical-factor)) }",
+     "100% { translate: 0px }"
+    ]
+   },
+   {
+    "name": "dotnav-shift-end-2",
+    "steps": [
+     "0% { translate: calc(-16px*var(--sk-dotnav-logical-factor)) }",
+     "100% { translate: 0px }"
+    ]
+   },
+   {
+    "name": "dotnav-shift-start-3",
+    "steps": [
+     "0% { translate: calc(24px*var(--sk-dotnav-logical-factor)) }",
+     "100% { translate: 0px }"
+    ]
+   },
+   {
+    "name": "dotnav-shift-end-3",
+    "steps": [
+     "0% { translate: calc(-24px*var(--sk-dotnav-logical-factor)) }",
+     "100% { translate: 0px }"
+    ]
+   },
+   {
+    "name": "dotnav-shift-start-expand",
+    "steps": [
+     "0% { translate: calc(-24px*var(--sk-dotnav-logical-factor)) }",
+     "19% { translate: calc(-24px*var(--sk-dotnav-logical-factor)) }",
+     "100% { translate: 0px }"
+    ]
+   },
+   {
+    "name": "dotnav-shift-end-expand",
+    "steps": [
+     "0% { translate: calc(20px*var(--sk-dotnav-logical-factor)) }",
+     "19% { translate: calc(20px*var(--sk-dotnav-logical-factor)) }",
+     "100% { translate: 0px }"
+    ]
+   },
+   {
+    "name": "dotnav-become-visible",
+    "steps": [
+     "0% { opacity: 0; scale: 0 }",
+     "100% { opacity: 1; scale: 1 }"
+    ]
+   },
+   {
+    "name": "dotnav-become-invisible",
+    "steps": [
+     "0% { opacity: 1 }",
+     "100% { opacity: 0 }"
+    ]
+   },
+   {
+    "name": "dotnav-timed-animation",
+    "steps": [
+     "0% { width: var(--sk-dotnav-size) }",
+     "100% { width: calc(100% - var(--sk-dotnav-margin-inline)*2) }"
+    ]
+   },
+   {
+    "name": "dotnav-timed-dot-expand",
+    "steps": [
+     "0% { left: calc(50% - var(--sk-dotnav-size)/2); width: 8px }",
+     "100% { left: calc(50% - 16px); width: 32px }"
+    ]
+   },
+   {
+    "name": "dotnav-timed-dot-shrink",
+    "steps": [
+     "0% { left: calc(50% - 16px); width: 32px }",
+     "100% { left: calc(50% - var(--sk-dotnav-size)/2); width: 8px }"
+    ]
+   },
+   {
+    "name": "inline-media-spin",
+    "steps": [
+     "0% { transform: rotate(0deg) }",
+     "100% { transform: rotate(360deg) }"
+    ]
+   }
+  ],
+  "animationRules": [
+   "#globalheader  →  unset",
+   "#globalnav.globalnav-block-transitions, #globalnav.globalnav-block-transitions::before, #g  →  auto ease 0s 1 normal none running none",
+   ".globalnav-block-transitions ~ .globalnav-curtain  →  auto ease 0s 1 normal none running none",
+   "#globalnav .globalnav-link-chevron  →  0.24s cubic-bezier(0.4, 0, 0.6, 1) 0s 1 normal both running globalnav-chevron-hover-off",
+   "#globalnav.globalnav-with-submenu-open .globalnav-link-chevron  →  0.24s cubic-bezier(0.4, 0, 0.6, 1) 0s 1 normal both running globalnav-chevron-hover-off",
+   "#globalnav.globalnav-with-menu-open:not(.globalnav-animating) .globalnav-link:hover .globa  →  0.24s cubic-bezier(0.4, 0, 0.6, 1) 0s 1 normal both running globalnav-chevron-slide-in-hover",
+   ".globalnav-with-submenu-open #globalnav.globalnav-with-menu-open:not(.globalnav-animating)  →  0.24s cubic-bezier(0.4, 0, 0.6, 1) 0s 1 normal both running globalnav-chevron-hover-off",
+   "#globalnav .globalnav-menu.globalnav-item-flyout-change-next > .globalnav-flyout .globalna  →  globalnav-flyout-slide-back-next 0.24s cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-menu.globalnav-item-flyout-change-previous > .globalnav-flyout .glob  →  globalnav-flyout-slide-forward-previous 0.24s cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-item-flyout-change-previous .globalnav-item-flyout-change-next .glob  →  globalnav-flyout-slide-forward-next 0.24s cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-item-flyout-change-next .globalnav-item-flyout-change-previous .glob  →  globalnav-flyout-slide-back-previous 0.24s cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-item-flyout-change-previous .globalnav-submenu  →  globalnav-scrim-height-change 0.12s cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-item-flyout-change-previous .globalnav-submenu .globalnav-submenu-co  →  globalnav-fade-in 0.12s cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-item-flyout-change-next .globalnav-submenu  →  globalnav-scrim-height-change 0.12s cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-item-flyout-change-next .globalnav-submenu .globalnav-submenu-conten  →  globalnav-fade-in 0.12s cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-item.globalnav-item-flyout-open .globalnav-searchfield-wrapper  →  0.24s cubic-bezier(0.4, 0, 0.6, 1) 0.2s 1 normal both running globalnav-search-input-intro",
+   "#globalnav .globalnav-item:not(.globalnav-item-flyout-change-previous, .globalnav-item-fly  →  0.24s cubic-bezier(0.4, 0, 0.6, 1) 0ms 1 normal both running globalnav-search-input-outro",
+   "#globalnav.globalnav-with-flyout-closing:not(.globalnav-with-menu-open, .globalnav-with-su  →  globalnav-search-fade-and-slide-to-close min(var(--r-globalnav-search-item-base-duration) + var(--r-globalnav-search-item-reverse-index) * 20ms,.24s) ",
+   "#globalnav .globalnav-search.shift-0-1 .globalnav-searchresults-current .globalnav-searchr  →  globalnav-search-fade-and-slide  cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-search.shift-1-1 .globalnav-searchresults-previous .globalnav-search  →  globalnav-search-fade  cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-search.shift-1-1 .globalnav-searchresults-current .globalnav-searchr  →  globalnav-search-fade  cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-search.shift-1-2 .globalnav-searchresults-current .globalnav-searchr  →  globalnav-search-fade-and-slide  cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav.globalnav-with-flyout-closing:not(.globalnav-with-menu-open, .globalnav-with-su  →  globalnav-search-fade-and-slide-to-close min(var(--r-globalnav-search-item-base-duration) + var(--r-globalnav-search-item-reverse-index) * 20ms,.24s) cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-search.shift-1-2 .globalnav-searchresults-current .globalnav-searchr  →  globalnav-search-slide-top-to-bottom 0.32s cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-search.shift-1-2 .globalnav-searchresults-current .globalnav-searchr  →  globalnav-search-fade 0s cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-search.shift-2-1 .globalnav-searchresults-previous .globalnav-search  →  globalnav-search-fade min(var(--r-globalnav-search-item-base-duration) + var(--r-globalnav-search-item-reverse-index) * 20ms,.24s) cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-search.shift-2-1 .globalnav-searchresults-current .globalnav-searchr  →  globalnav-search-fade 0.32s cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-search.shift-2-1-slide .globalnav-searchresults-previous .globalnav-  →  globalnav-search-fade min(var(--r-globalnav-search-item-base-duration) + var(--r-globalnav-search-item-reverse-index) * 20ms,.24s) cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-search.shift-2-1-slide .globalnav-searchresults-current .globalnav-s  →  globalnav-search-slide-bottom-to-top 0.32s cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-search.shift-2-1-slide .globalnav-searchresults-current .globalnav-s  →  globalnav-search-fade 0s cubic-bezier(0.4, 0, 0.6, 1)",
+   "#globalnav .globalnav-search.shift-1-0 .globalnav-searchresults-previous .globalnav-search  →  globalnav-search-fade-and-slide-to-close calc(var(--r-globalnav-search-base-duration) + min(var(--r-globalnav-search-reverse-index) * 20ms,80ms)) cubic-bezier(0.4, 0, 0.6, 1)",
+   "html.globalmessage-segment-visible[data-globalnav-flyout-open=\"true\"] #globalmessage-segme  →  segment-out 0.24s ease",
+   "#globalnav-bag .progress-indicator-icon .progress-indicator-spoke  →  progress-indicator-animating 0.8s cubic-bezier(1, 0.1, 0, 0.3)",
+   ".dotnav .dotnav-becoming-visible-1 .dotnav-link  →  dotnav-become-visible var(--sk-dotnav-fade-in-out-duration) ease-in-out calc(var(--sk-dotnav-fade-in-delay) - var(--sk-dotnav-animation-stagger-duration)*2) both",
+   ".dotnav .dotnav-becoming-invisible-1 .dotnav-link  →  dotnav-become-invisible var(--sk-dotnav-fade-in-out-duration) ease-in-out calc(var(--sk-dotnav-animation-stagger-duration)*0) both",
+   ".dotnav .dotnav-becoming-visible-2 .dotnav-link  →  dotnav-become-visible var(--sk-dotnav-fade-in-out-duration) ease-in-out calc(var(--sk-dotnav-fade-in-delay) - var(--sk-dotnav-animation-stagger-duration)*1) both",
+   ".dotnav .dotnav-becoming-invisible-2 .dotnav-link  →  dotnav-become-invisible var(--sk-dotnav-fade-in-out-duration) ease-in-out calc(var(--sk-dotnav-animation-stagger-duration)*1) both",
+   ".dotnav .dotnav-becoming-visible-3 .dotnav-link  →  dotnav-become-visible var(--sk-dotnav-fade-in-out-duration) ease-in-out calc(var(--sk-dotnav-fade-in-delay) - var(--sk-dotnav-animation-stagger-duration)*0) both",
+   "balnav.globalnav-block-transitions *:before,#globalnav.globalnav-block-transitions *:after  →  animation:none!important;",
+   ".globalnav-block-transitions~.globalnav-curtain  →  animation:none!important;"
+  ],
+  "interactionRules": [
+   "#globalheader :focus-visible { outline-color: ; outline-style: ; outline-width: ; outline-offset: var(--sk-focus-offset, 1px) }",
+   "#globalnav.globalnav-text-zoom-in .globalnav-item .globalnav-submenu-trigger-gro { margin-inline-end: calc((-7px * var(--r-globalnav-text-zoom-scale) - -7px) * -1) }",
+   "#globalnav.globalnav-text-zoom-in .globalnav-item .globalnav-submenu-trigger-gro { margin-inline-end: calc(-7px * var(--r-globalnav-text-zoom-scale) - -7px) }",
+   "#globalnav .globalnav-item .globalnav-submenu-trigger-button:focus-visible { pointer-events: auto; z-index: 1 }",
+   "#globalnav .globalnav-item .globalnav-submenu-trigger-button:focus-visible .glob { opacity: 1 }",
+   "#globalnav .globalnav-item.globalnav-item-flyout-open .globalnav-submenu-trigger { margin-top: 1px; opacity: 1; transform: scaleY(-1) }",
+   "#globalnav .globalnav-menuback-button:hover { color: var(--r-globalnav-color-hover) }",
+   "#globalnav .globalnav-link:hover, #globalnav .globalnav-link:focus-visible { color: var(--r-globalnav-color-hover); text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial }",
+   "#globalnav .globalnav-link:focus { outline-color: initial; outline-style: none; outline-width: initial }",
+   "#globalnav .globalnav-link:focus-visible { --sk-focus-offset: -7px; outline-color: ; outline-style: ; outline-width: ; outline-offset: var(--sk-focus-offset, 1px) }",
+   "#globalnav .globalnav-item-menu .globalnav-link:hover, #globalnav .globalnav-ite { color: var(--r-globalnav-color-hover) }",
+   "#globalnav.globalnav-with-menu-open:not(.globalnav-animating) .globalnav-link:ho { visibility: visible; transition-behavior: normal; transition-duration: 0.24s; transition-timing-function: step-start; transition-delay: 0s; transition-property: visibilit }",
+   ".globalnav-with-submenu-open #globalnav.globalnav-with-menu-open:not(.globalnav- { animation-duration: 0.24s; animation-timing-function: cubic-bezier(0.4, 0, 0.6, 1); animation-delay: 0s; animation-iteration-count: 1; animation-direction: normal; animat }",
+   "#globalnav.globalnav-with-menu-open:not(.globalnav-animating) .globalnav-link:ho { color: var(--r-globalnav-color-hover) }",
+   "#globalnav .globalnav-menutrigger-button:hover { opacity: 1 }",
+   "#globalnav .globalnav-submenu-link:hover, #globalnav .globalnav-submenu-link:foc { color: var(--r-globalnav-color-hover); text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial }",
+   "#globalnav .globalnav-submenu-link:focus { outline-color: initial; outline-style: none; outline-width: initial }",
+   "#globalnav .globalnav-submenu-link:focus-visible { --sk-focus-offset: -7px; outline-color: ; outline-style: ; outline-width: ; outline-offset: var(--sk-focus-offset, 1px) }",
+   "#globalnav .globalnav-searchfield-submit[tabindex=\"0\"]:hover, #globalnav .global { fill: var(--r-globalnav-search-list-item-hover-color) }",
+   "#globalnav .globalnav-searchfield-reset[tabindex=\"0\"]:hover, #globalnav .globaln { fill: var(--r-globalnav-search-icon-active-fill) }",
+   "#globalnav .globalnav-searchresults-list-link:hover, #globalnav .globalnav-searc { background-color: var(--r-globalnav-search-list-item-hover-background); color: var(--r-globalnav-search-list-item-hover-color); text-decoration-line: none; text-decoratio }",
+   "#globalnav .globalnav-searchresults-list-link:hover .globalnav-searchresults-lis { fill: var(--r-globalnav-search-list-item-hover-color) }",
+   "#globalnav .globalnav-searchresults-list-link:focus-visible { outline-color: ; outline-style: ; outline-width: ; outline-offset: var(--sk-focus-offset, 1px) }",
+   "#globalmessage-segment .globalmessage-segment-link:hover { text-decoration-line: underline; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial }",
+   ".globalnav-bag-wrapper:hover .globalnav-link-bag, .globalnav-bag-wrapper:focus[d { color: var(--r-globalnav-color-hover); text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial }",
+   "#globalnav-bag .ac-bag-flyout-container .ac-gn-bagview-nav-link:hover, #globalna { color: rgb(0, 0, 0) }",
+   ".theme-dark #globalnav-bag .ac-bag-flyout-container .ac-gn-bagview-nav-link:hove { color: rgb(255, 255, 255) }",
+   "#globalnav-bag .ac-bag-flyout-container .ac-gn-bagview-button:hover { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }",
+   "#globalnav-bag .ac-bag-flyout-container .ac-gn-bagview-button:focus-visible { outline-color: ; outline-style: ; outline-width: ; outline-offset: var(--sk-focus-offset-container, 3px) }",
+   "#globalnav-bag .ac-bag-flyout-container .ac-gn-bagview-button:active { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }",
+   "#globalnav-bag .ac-bag-flyout-container .ac-gn-bagview-bagitem-wrapper .ac-gn-ba { text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial }",
+   "#globalnav-bag .ac-bag-flyout-container .ac-gn-bagview-bagitem-column2:hover { color: rgb(0, 0, 0) }",
+   ".theme-dark #globalnav-bag .ac-bag-flyout-container .ac-gn-bagview-bagitem-colum { color: rgb(255, 255, 255) }",
+   "#ac-globalfooter sup a:hover { color: rgb(0, 102, 204); text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial }",
+   "#ac-globalfooter :focus-visible { --sk-focus-color: var(--gf-focus-color); --sk-focus-color-alt: var(--gf-focus-color-alt); --sk-focus-offset: var(--gf-focus-offset); --sk-focus-offset-container: var(--gf }",
+   "#ac-globalfooter a.ac-gf-block:hover { text-decoration-line: none; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial }"
+  ],
+  "live": [
+   {
+    "el": "a.globalnav-link.globalnav-link-apple",
+    "text": "Apple",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.32s",
+     "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.globalnav-link.globalnav-submenu-trigger-link",
+    "text": "Store",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.32s",
+     "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.globalnav-link.globalnav-submenu-trigger-link",
+    "text": "Mac",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.32s",
+     "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.globalnav-link.globalnav-submenu-trigger-link",
+    "text": "iPad",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.32s",
+     "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.globalnav-link.globalnav-submenu-trigger-link",
+    "text": "iPhone",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.32s",
+     "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.globalnav-link.globalnav-submenu-trigger-link",
+    "text": "Watch",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.32s",
+     "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.globalnav-link.globalnav-submenu-trigger-link",
+    "text": "Vision",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.32s",
+     "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.globalnav-link.globalnav-submenu-trigger-link",
+    "text": "AirPods",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.32s",
+     "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.globalnav-link.globalnav-submenu-trigger-link",
+    "text": "Home",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.32s",
+     "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.globalnav-link.globalnav-submenu-trigger-link",
+    "text": "Entertainment",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.32s",
+     "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.globalnav-link.globalnav-submenu-trigger-link",
+    "text": "Accessories",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.32s",
+     "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.globalnav-link.globalnav-submenu-trigger-link",
+    "text": "Support",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.32s",
+     "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a#globalnav-menubutton-link-search.globalnav-link.globalnav-link-search",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.32s",
+     "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.globalnav-bag-wrapper",
+    "text": "0 +",
+    "animation": null,
+    "transition": {
+     "property": "opacity, visibility",
+     "duration": "0.24s, 0.24s",
+     "easing": "cubic-bezier(0.4, 0, 0.6, 1), steps(1, start)",
+     "delay": "0.08s, 0.08s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a#globalnav-menubutton-link-bag.globalnav-link.globalnav-link-bag",
+    "text": "0 +",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.32s",
+     "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "img",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -1504, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "img",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -1280, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "img",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -1504, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "img",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -290, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "img",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -290, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "img",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -290, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "img",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -290, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "img",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -290, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "video#apple-upgrade",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -150, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "img",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -290, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a#endless-entertainment-gallery-item-1-trigger.media-gallery-dotnav-link.dotnav-link",
+    "text": "Item 1",
+    "animation": null,
+    "transition": {
+     "property": "width",
+     "duration": "0.25s",
+     "easing": "linear",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a#endless-entertainment-gallery-item-2-trigger.media-gallery-dotnav-link.dotnav-link",
+    "text": "Item 2",
+    "animation": null,
+    "transition": {
+     "property": "width",
+     "duration": "0.25s",
+     "easing": "linear",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a#endless-entertainment-gallery-item-3-trigger.media-gallery-dotnav-link.dotnav-link",
+    "text": "Item 3",
+    "animation": null,
+    "transition": {
+     "property": "width",
+     "duration": "0.25s",
+     "easing": "linear",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a#endless-entertainment-gallery-item-4-trigger.media-gallery-dotnav-link.dotnav-link",
+    "text": "Item 4",
+    "animation": null,
+    "transition": {
+     "property": "width",
+     "duration": "0.25s",
+     "easing": "linear",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a#endless-entertainment-gallery-item-5-trigger.media-gallery-dotnav-link.dotnav-link",
+    "text": "Item 5",
+    "animation": null,
+    "transition": {
+     "property": "width",
+     "duration": "0.25s",
+     "easing": "linear",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a#endless-entertainment-gallery-item-6-trigger.media-gallery-dotnav-link.dotnav-link",
+    "text": "Item 6",
+    "animation": null,
+    "transition": {
+     "property": "width",
+     "duration": "0.25s",
+     "easing": "linear",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a#endless-entertainment-gallery-item-7-trigger.media-gallery-dotnav-link.dotnav-link",
+    "text": "Item 7",
+    "animation": null,
+    "transition": {
+     "property": "width",
+     "duration": "0.25s",
+     "easing": "linear",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   }
+  ],
+  "wapi": [
+   {
+    "name": "globalnav-search-fade-and-slide",
+    "target": "h2.globalnav-searchresults-header",
+    "duration": 320,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "globalnav-search-fade-and-slide",
+    "target": "li.globalnav-searchresults-list-item",
+    "duration": 320,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "globalnav-search-fade-and-slide",
+    "target": "li.globalnav-searchresults-list-item",
+    "duration": 320,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "globalnav-search-fade-and-slide",
+    "target": "li.globalnav-searchresults-list-item",
+    "duration": 320,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "globalnav-search-fade-and-slide",
+    "target": "li.globalnav-searchresults-list-item",
+    "duration": 320,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "globalnav-search-fade-and-slide",
+    "target": "li.globalnav-searchresults-list-item",
+    "duration": 320,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "dotnav-timed-animation",
+    "target": "a.media-gallery-dotnav-link",
+    "duration": 3000,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "paused"
+   }
+  ],
+  "hover": [
+   {
+    "selector": "nav a",
+    "changes": {
+     "color": [
+      "rgba(0, 0, 0, 0.8)",
+      "rgb(0, 0, 0)"
+     ],
+     "border": [
+      "rgba(0, 0, 0, 0.8)",
+      "rgb(0, 0, 0)"
+     ]
+    }
+   },
+   {
+    "selector": "[role=button]",
+    "changes": {
+     "color": [
+      "rgba(0, 0, 0, 0.8)",
+      "rgb(0, 0, 0)"
+     ],
+     "border": [
+      "rgba(0, 0, 0, 0.8)",
+      "rgb(0, 0, 0)"
+     ]
+    }
+   }
+  ],
+  "scroll": [
+   {
+    "el": "div.media-gallery-dotnav.dotnav",
+    "attr": "class",
+    "from": "media-gallery-dotnav dotnav dotnav-scrim-solid dotnav-timed dotnav-tim",
+    "to": "media-gallery-dotnav dotnav dotnav-scrim-solid dotnav-timed",
+    "y": 4153
+   },
+   {
+    "el": "li.media-gallery-dotnav-item.dotnav-item",
+    "attr": "class",
+    "from": "media-gallery-dotnav-item dotnav-item current dotnav-focused dotnav-tr",
+    "to": "media-gallery-dotnav-item dotnav-item current dotnav-focused dotnav-tr",
+    "y": 4153
+   },
+   {
+    "el": "div.media-gallery-dotnav.dotnav",
+    "attr": "style",
+    "from": "--sk-dotnav-variable-duration: 1000ms;",
+    "to": "--sk-dotnav-variable-duration: 1000ms; --sk-dotnav-timed-duration: 4.1",
+    "y": 4153
+   }
+  ],
+  "headerAfterScroll": {
+   "bg": "rgb(255, 255, 255)",
+   "height": 5885,
+   "shadow": "none",
+   "blur": "none",
+   "transform": "none",
+   "position": "static",
+   "class": "ac-nav-overlap globalheader-light globalnav-scrim"
+  }
+ },
+ "responsive": {
+  "mediaQueries": [
+   "(min-width: 834px)",
+   "(max-width: 833px)",
+   "(hover: hover)",
+   "(max-width: 640px)",
+   "(min-width: 641px) and (max-width: 833px)",
+   "(min-width: 834px) and (min-width: 834px)",
+   "(min-width: 834px) and (max-width: 833px)",
+   "only screen and (max-width: 833px)",
+   "only screen and (max-width: 640px)",
+   "only screen and (max-width: 480px)",
+   "only screen and (max-width: 734px)",
+   "only screen and (max-width: 1068px)",
+   "(min-width: 1441px)",
+   "(max-width: 1068px)",
+   "(max-width: 734px)",
+   "(inverted-colors)",
+   "print",
+   "(max-width: 480px)",
+   "(max-width: 1023px)",
+   "(max-width: 1044px)",
+   "(prefers-contrast: more)",
+   "(min-width: 834px)and (max-width: 1023px)",
+   "(max-width: 833px)and (max-width: 833px)",
+   "(max-width: 1023px)and (max-width: 833px)",
+   "(min-width:1441px)",
+   "(max-width:1068px)",
+   "(max-width:734px)",
+   "(min-width:1069px)and (min-height:776px)",
+   "(min-width:1441px)and (min-height:776px)",
+   "(min-width:735px)and (max-width:1068px)and (min-height:734px)",
+   "only screen and (max-width:833px)",
+   "(min-width:735px)",
+   "(min-width:1069px)",
+   "(min-width:735px)and (max-width:1068px)",
+   "(min-width:1441px)and (min-height: 776px)",
+   "(min-width:1070px)and (max-width: 1440px)and (min-height: 776px)",
+   "(min-width:736px)and (max-width: 1069px)and (min-height: 734px)",
+   "(min-width: 1069px)",
+   "(min-width:1069px)and (min-height: 776px)",
+   "(min-width:735px)and (max-width: 1068px)and (min-height: 734px)"
+  ],
+  "atWidth": {
+   "1440": {
+    "grids": [
+     "1440px",
+     "130.719px 140.609px",
+     "130.719px 73.2031px",
+     "702px 702px"
+    ],
+    "bodyWidth": 1440,
+    "navVisible": true,
+    "burger": true,
+    "fontBase": "17px"
+   },
+   "1024": {
+    "grids": [
+     "1024px",
+     "130.719px 140.609px",
+     "130.719px 73.2031px",
+     "494px 494px"
+    ],
+    "bodyWidth": 1024,
+    "navVisible": true,
+    "burger": true,
+    "fontBase": "17px"
+   },
+   "834": {
+    "grids": [
+     "834px",
+     "130.719px 140.609px",
+     "130.719px 73.2031px",
+     "399px 399px"
+    ],
+    "bodyWidth": 834,
+    "navVisible": true,
+    "burger": true,
+    "fontBase": "17px"
+   },
+   "390": {
+    "grids": [
+     "390px",
+     "104.25px 112.484px",
+     "390px",
+     "104.25px 98.6094px"
+    ],
+    "bodyWidth": 390,
+    "navVisible": true,
+    "burger": true,
+    "fontBase": "17px"
+   }
+  }
+ },
+ "fontFaces": [
+  "\"Apple Legacy Chevron\" · 100 · local(\"\"), url(\"../assets/ac-footer/legacy/appleicons_ultralight.woff\") format(",
+  "\"Apple Icons 100\" ·  · url(\"../assets/ac-footer/legacy/appleicons_ultralight.eot\")",
+  "\"Apple Legacy Chevron\" · 200 · local(\"\"), url(\"../assets/ac-footer/legacy/appleicons_thin.woff\") format(\"woff\"",
+  "\"Apple Icons 200\" ·  · url(\"../assets/ac-footer/legacy/appleicons_thin.eot\")",
+  "\"Apple Legacy Chevron\" · 300 · local(\"\"), url(\"../assets/ac-footer/legacy/appleicons_thin.woff\") format(\"woff\"",
+  "\"Apple Icons 300\" ·  · url(\"../assets/ac-footer/legacy/appleicons_thin.eot\")",
+  "\"Apple Legacy Chevron\" · 400 · local(\"\"), url(\"../assets/ac-footer/legacy/appleicons_text.woff\") format(\"woff\"",
+  "\"Apple Icons 400\" ·  · url(\"../assets/ac-footer/legacy/appleicons_text.eot\")",
+  "\"Apple Legacy Chevron\" · 500 · local(\"\"), url(\"../assets/ac-footer/legacy/appleicons_text.woff\") format(\"woff\"",
+  "\"Apple Icons 500\" ·  · url(\"../assets/ac-footer/legacy/appleicons_text.eot\")",
+  "\"Apple Legacy Chevron\" · 600 · local(\"\"), url(\"../assets/ac-footer/legacy/appleicons_text.woff\") format(\"woff\"",
+  "\"Apple Icons 600\" ·  · url(\"../assets/ac-footer/legacy/appleicons_text.eot\")",
+  "\"Apple Legacy Chevron\" · 700 · local(\"\"), url(\"../assets/ac-footer/legacy/appleicons_text.woff\") format(\"woff\"",
+  "\"Apple Icons 700\" ·  · url(\"../assets/ac-footer/legacy/appleicons_text.eot\")"
+ ],
+ "tech": {
+  "detected": [],
+  "generator": "",
+  "scripts": [
+   "https://www.apple.com/v/homepage/a/scripts/head.built.js",
+   "https://www.apple.com/api-www/global-elements/global-header/v1/assets/globalheader.umd.js",
+   "https://www.apple.com/metrics/ac-analytics/2.31.0/scripts/ac-analytics.js",
+   "https://www.apple.com/metrics/ac-analytics/2.31.0/scripts/auto-init.js",
+   "https://www.apple.com/ac/globalfooter/8/en_US/scripts/ac-globalfooter.built.js",
+   "https://www.apple.com/ac/localeswitcher/4/en_US/scripts/localeswitcher.built.js",
+   "https://www.apple.com/v/homepage/a/scripts/holiday2026.built.js",
+   "https://www.apple.com/autopush/us/fam-gallery/scripts/endless-entertainment-gallery.built.js",
+   "https://www.apple.com/v/homepage/a/scripts/inline-media.built.js",
+   "https://www.apple.com/v/homepage/a/scripts/main.built.js",
+   "https://www.apple.com/v/homepage/a/scripts/homepage.built.js",
+   "https://www.apple.com/metrics/data-relay/1.2.0/scripts/data-relay.js",
+   "https://www.apple.com/metrics/data-relay/1.2.0/scripts/auto-relay.js"
+  ],
+  "stylesheets": [
+   "https://www.apple.com/api-www/global-elements/global-header/v1/assets/globalheader.css",
+   "https://www.apple.com/ac/globalfooter/8/en_US/styles/ac-globalfooter.built.css",
+   "https://www.apple.com/ac/localnav/9/styles/ac-localnav.built.css",
+   "https://www.apple.com/wss/fonts?families=SF+Pro,v3|SF+Pro+Icons,v3",
+   "https://www.apple.com/v/homepage/a/styles/main.built.css",
+   "https://www.apple.com/v/homepage/a/styles/homepage.built.css",
+   "https://www.apple.com/autopush/us/fam-gallery/styles/home-gallery.built.css",
+   "https://www.apple.com/v/homepage/a/styles/inline-media.built.css",
+   "https://www.apple.com/homepage/styles/index_2ll36w50.built.css"
+  ],
+  "dataAttrs": [
+   "data-anim-scroll-group",
+   "data-anim-lazy-image-download-complete",
+   "data-anim-lazy-image"
+  ]
+ },
+ "content": {
+  "h1": [
+   "Apple"
+  ],
+  "nav": [
+   "Apple",
+   "Store",
+   "Mac",
+   "iPad",
+   "iPhone",
+   "Watch",
+   "Vision",
+   "AirPods",
+   "Home",
+   "Entertainment",
+   "Accessories",
+   "Support",
+   "0\n+",
+   "Store",
+   "Mac",
+   "iPad",
+   "iPhone",
+   "Watch"
+  ],
+  "ctas": [
+   "0\n+",
+   "Shop and Learn",
+   "Apple Wallet",
+   "Account",
+   "Entertainment",
+   "Apple Store",
+   "For Business",
+   "For Education",
+   "For Healthcare",
+   "For Government",
+   "Apple Values",
+   "About Apple"
+  ],
+  "sections": [
+   "iPhone",
+   "Gifts they’ll love.",
+   "AirPods Pro 3",
+   "Endless entertainment.",
+   "Apple Footer"
+  ],
+  "footer": "Apple Footer Based on data from an Apple-conducted study of heart rate accuracy, during July and August 2026, utilizing commercially available best-selling wearables available as of June 2026. For more information, visit apple.com/HRAccuracy. Apple Upgrade is a device leasing program available in the U.S. (excluding U.",
+  "wordCount": 863
+ },
+ "requests": {
+  "document": 1,
+  "stylesheet": 9,
+  "script": 20,
+  "image": 6,
+  "font": 5,
+  "fetch": 2,
+  "xhr": 2,
+  "media": 1
+ },
+ "consoleErrors": [],
+ "screens": {
+  "desktop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_fold.png",
+  "desktop_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_full.png",
+  "laptop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/laptop_fold.png",
+  "tablet_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/tablet_fold.png",
+  "mobile_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_fold.png",
+  "mobile_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_full.png"
+ },
+ "htmlBytes": 387444,
+ "cssBytes": 666811
+}

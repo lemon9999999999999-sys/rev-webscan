@@ -1,7 +1,7 @@
 # تشريح الموقع: Plotline — landscape design software, all in one plot
 
 الرابط: https://lemon9999999999999-sys.github.io/plotline/  
-الفحص: 2026-12-11 19:08 · زمن التحميل 2.9s · ارتفاع الصفحة 11679px · 3349 عقدة DOM (3042 ظاهرة)
+الفحص: 2026-12-11 19:13 · زمن التحميل 3.1s · ارتفاع الصفحة 11559px · 3349 عقدة DOM (3040 ظاهرة)
 
 > Plotline is the collaborative workspace for landscape architects and garden designers. Survey, plant, visualize and present in one living file.
 
@@ -19,7 +19,7 @@
 | --- | --- | --- | --- | --- | --- |
 | header#nav .nav | 1440×57 | 16 | — | row / center / normal / gap normal | Plotline Product Resources Company Pricing Downl |
 | ↳ div .nav-in | 980×57 | 16 | #eeeee9 @0.72 | row / normal / center / gap 4px | Plotline Product Resources Company Pricing Downl |
-| main#main | 1440×10811 | 0 | — | block | NEW · AI PLANTING ASSISTANT IS LIVE Design the l |
+| main#main | 1440×10691 | 0 | — | block | NEW · AI PLANTING ASSISTANT IS LIVE Design the l |
 | ↳ section#top .hero | 1440×1238 | 0 | #f7f7f3 | block | NEW · AI PLANTING ASSISTANT IS LIVE Design the l |
 | ↳ section .trust | 1440×240 | 1238 | #ffffff | block | Trusted by studios shaping real ground. Fieldwor |
 | ↳ section .projects | 1440×935 | 1478 | #ffffff | block | Made by landscape architects, drawn in Plotline. |
@@ -27,12 +27,12 @@
 | ↳ section#features .features | 1440×1856 | 4349 | #ffffff | block | More to build with Drawing, planting, light, wat |
 | ↳ section .stats | 1440×326 | 6205 | #ffffff | block | 0 projects drawn since the first public release  |
 | ↳ section#school .school | 1440×820 | 6532 | #ffffff | block | LESSON 04 · DRAWING A PLANTING PLAN · 06:42 New  |
-| ↳ section#voices .voices | 1440×1170 | 7352 | #ffffff | block | We used to redraw the planting plan four times a |
-| ↳ section#community .community | 1440×1150 | 8522 | #d8ff3d | block | Grow with the Plotline community Plans to borrow |
-| ↳ section#download .desktop | 1440×1139 | 9672 | #ffffff | block | Acer rubrum Red maple · ×3 Sun Water Fit Terrace |
-| footer .foot | 1440×868 | 10811 | #2a44ff | block | Landscape design, all in one plot. Start plantin |
-| ↳ div .foot-panel | 1376×472 | 10867 | #000000 | 520px 728px | Landscape design, all in one plot. Start plantin |
-| ↳ div .foot-mark | 1440×340 | 11339 | — | 1440px | — |
+| ↳ section#voices .voices | 1440×1050 | 7352 | #ffffff | block | We used to redraw the planting plan four times a |
+| ↳ section#community .community | 1440×1150 | 8402 | #d8ff3d | block | Grow with the Plotline community Plans to borrow |
+| ↳ section#download .desktop | 1440×1139 | 9552 | #ffffff | block | Acer rubrum Red maple · ×3 Sun Water Fit Terrace |
+| footer .foot | 1440×868 | 10691 | #2a44ff | block | Landscape design, all in one plot. Start plantin |
+| ↳ div .foot-panel | 1376×472 | 10747 | #000000 | 520px 728px | Landscape design, all in one plot. Start plantin |
+| ↳ div .foot-mark | 1440×340 | 11219 | — | 1440px | — |
 | div#cookie .cookie | 572×64 | 812 | #ffffff | row / normal / center / gap 10px | We use cookies to see which pages help. Nothing  |
 | ↳ button .btn-c | 82×40 | 824 | #eeeee9 | block | Decline |
 | ↳ button .btn-c | 79×40 | 824 | #0a0c1c | block | Accept |
@@ -47,7 +47,7 @@
 | --- | --- |
 | #eeeee9 | 57 |
 | #ffffff | 34 |
-| #0a0c1c | 31 |
+| #0a0c1c | 30 |
 | #d8ff3d | 19 |
 | #2a44ff | 14 |
 | #f7f7f3 | 7 |
@@ -131,7 +131,7 @@
 
 - `rgba(10, 12, 28, 0.08) 0px 4px 24px 0px, rgba(10, 12, 28, 0.1) 0px 0px 0px 1px` × 7
 - `rgba(10, 12, 28, 0.08) 0px 4px 24px 0px` × 2
-- `rgba(42, 68, 255, 0.176) 0px 0px 0px 4.11646px` × 1
+- `rgba(42, 68, 255, 0.15) 0px 0px 0px 4.68892px` × 1
 - `rgba(42, 68, 255, 0.55) 0px 50px 100px -40px` × 1
 - `rgba(10, 12, 28, 0.6) 0px 20px 40px -14px` × 1
 - `rgba(10, 12, 28, 0.5) 0px 20px 40px -14px` × 1
@@ -414,22 +414,22 @@
 | العنصر | السمة | قبل | بعد | عند y |
 | --- | --- | --- | --- | --- |
 | div.trust-box.in | class | trust-box | trust-box in | 565 |
-| h2.h-l.m-split | class | h-l m-split | h-l m-split in | 819 |
-| p.sub.sub-s | class | sub sub-s | sub sub-s in | 985 |
-| a.btn.btn-ink | class | btn btn-ink | btn btn-ink in | 1057 |
-| button.tab | class | tab on | tab | 1167 |
-| button.tab.on | class | tab | tab on | 1167 |
-| svg | class | hs on | — | 1167 |
-| span.tab-ind | style | width: 88px; transform: transl | width: 112px; transform: translate | 1167 |
-| div.iso | style | transform: translate3d(0px, -1 | transform: translate3d(0px, -36.1p | 1900 |
-| article.slab.slab-cob | class | slab slab-cob | slab slab-cob in | 2871 |
-| article.fcard.in | class | fcard | fcard in | 4039 |
-| div.st.in | class | st | st in | 5473 |
-| b.num.in | class | num | num in | 5473 |
-| div.school-panel.in | class | school-panel | school-panel in | 5829 |
-| h2.h-xxl.m-split | class | h-xxl m-split | h-xxl m-split in | 5849 |
-| figure.vq | style | --x:4%;--y:5%;--w:280px;--rot: | --x: 4%; --y: 5%; --w: 280px; --ro | 6486 |
-| div.vq-in.in | class | vq-in | vq-in in | 6696 |
+| h2.h-l.m-split | class | h-l m-split | h-l m-split in | 814 |
+| p.sub.sub-s | class | sub sub-s | sub sub-s in | 977 |
+| a.btn.btn-ink | class | btn btn-ink | btn btn-ink in | 1066 |
+| button.tab | class | tab on | tab | 1081 |
+| button.tab.on | class | tab | tab on | 1081 |
+| svg | class | hs on | — | 1081 |
+| span.tab-ind | style | width: 88px; transform: transl | width: 112px; transform: translate | 1095 |
+| div.iso | style | transform: translate3d(0px, -1 | transform: translate3d(0px, -36.7p | 1885 |
+| article.slab.slab-cob | class | slab slab-cob | slab slab-cob in | 2957 |
+| article.fcard.in | class | fcard | fcard in | 4003 |
+| div.st.in | class | st | st in | 5420 |
+| b.num.in | class | num | num in | 5475 |
+| div.school-panel.in | class | school-panel | school-panel in | 5830 |
+| h2.h-xxl.m-split | class | h-xxl m-split | h-xxl m-split in | 5871 |
+| figure.vq | style | --x:62%;--y:2%;--w:250px;--rot | --x: 62%; --y: 2%; --w: 250px; --r | 6425 |
+| div.vq-in.in | class | vq-in | vq-in in | 6676 |
 
 سلوك التمرير: `auto`
 

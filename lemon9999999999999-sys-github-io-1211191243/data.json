@@ -1,7 +1,7 @@
 {
  "url": "https://lemon9999999999999-sys.github.io/plotline/",
- "scannedAt": "2026-12-11 19:08",
- "loadSeconds": 2.9,
+ "scannedAt": "2026-12-11 19:13",
+ "loadSeconds": 3.1,
  "meta": {
   "url": "https://lemon9999999999999-sys.github.io/plotline/",
   "title": "Plotline — landscape design software, all in one plot",
@@ -15,7 +15,7 @@
   ],
   "charset": "UTF-8",
   "nodes": 3349,
-  "visible": 3042
+  "visible": 3040
  },
  "structure": [
   {
@@ -63,7 +63,7 @@
    "id": "main",
    "cls": "",
    "role": "",
-   "h": 10811,
+   "h": 10691,
    "w": 1440,
    "top": 0,
    "display": "block",
@@ -223,14 +223,14 @@
    "id": "voices",
    "cls": "voices",
    "role": "",
-   "h": 1170,
+   "h": 1050,
    "w": 1440,
    "top": 7352,
    "display": "block",
    "position": "relative",
    "bg": "#ffffff",
    "bgImage": "",
-   "pad": "150px 0px 120px",
+   "pad": "140px 0px 90px",
    "maxW": "none",
    "grid": "",
    "flex": "",
@@ -245,7 +245,7 @@
    "role": "",
    "h": 1150,
    "w": 1440,
-   "top": 8522,
+   "top": 8402,
    "display": "block",
    "position": "relative",
    "bg": "#d8ff3d",
@@ -265,7 +265,7 @@
    "role": "",
    "h": 1139,
    "w": 1440,
-   "top": 9672,
+   "top": 9552,
    "display": "block",
    "position": "relative",
    "bg": "#ffffff",
@@ -285,7 +285,7 @@
    "role": "",
    "h": 868,
    "w": 1440,
-   "top": 10811,
+   "top": 10691,
    "display": "block",
    "position": "relative",
    "bg": "#2a44ff",
@@ -305,7 +305,7 @@
    "role": "",
    "h": 472,
    "w": 1376,
-   "top": 10867,
+   "top": 10747,
    "display": "grid",
    "position": "relative",
    "bg": "#000000",
@@ -325,7 +325,7 @@
    "role": "",
    "h": 340,
    "w": 1440,
-   "top": 11339,
+   "top": 11219,
    "display": "grid",
    "position": "relative",
    "bg": "",
@@ -419,7 +419,7 @@
    },
    {
     "v": "#0a0c1c",
-    "n": 31
+    "n": 30
    },
    {
     "v": "#d8ff3d",
@@ -748,7 +748,7 @@
     "n": 2
    },
    {
-    "v": "rgba(42, 68, 255, 0.176) 0px 0px 0px 4.11646px",
+    "v": "rgba(42, 68, 255, 0.15) 0px 0px 0px 4.68892px",
     "n": 1
    },
    {
@@ -868,7 +868,7 @@
   "bodyColor": "#0a0c1c",
   "bodyFont": "\"Instrument Sans\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
   "scrollBehavior": "auto",
-  "pageHeight": 11679
+  "pageHeight": 11559
  },
  "cssVars": {
   "--p": "0",
@@ -919,7 +919,7 @@
   },
   {
    "v": "1088px",
-   "n": 6
+   "n": 5
   }
  ],
  "components": {
@@ -2591,112 +2591,112 @@
     "attr": "class",
     "from": "h-l m-split",
     "to": "h-l m-split in",
-    "y": 819
+    "y": 814
    },
    {
     "el": "p.sub.sub-s",
     "attr": "class",
     "from": "sub sub-s",
     "to": "sub sub-s in",
-    "y": 985
+    "y": 977
    },
    {
     "el": "a.btn.btn-ink",
     "attr": "class",
     "from": "btn btn-ink",
     "to": "btn btn-ink in",
-    "y": 1057
+    "y": 1066
    },
    {
     "el": "button.tab",
     "attr": "class",
     "from": "tab on",
     "to": "tab",
-    "y": 1167
+    "y": 1081
    },
    {
     "el": "button.tab.on",
     "attr": "class",
     "from": "tab",
     "to": "tab on",
-    "y": 1167
+    "y": 1081
    },
    {
     "el": "svg",
     "attr": "class",
     "from": "hs on",
     "to": "",
-    "y": 1167
+    "y": 1081
    },
    {
     "el": "span.tab-ind",
     "attr": "style",
     "from": "width: 88px; transform: translateX(107px);",
     "to": "width: 112px; transform: translateX(197px);",
-    "y": 1167
+    "y": 1095
    },
    {
     "el": "div.iso",
     "attr": "style",
     "from": "transform: translate3d(0px, -1.9px, 0px);",
-    "to": "transform: translate3d(0px, -36.1px, 0px);",
-    "y": 1900
+    "to": "transform: translate3d(0px, -36.7px, 0px);",
+    "y": 1885
    },
    {
     "el": "article.slab.slab-cob",
     "attr": "class",
     "from": "slab slab-cob",
     "to": "slab slab-cob in",
-    "y": 2871
+    "y": 2957
    },
    {
     "el": "article.fcard.in",
     "attr": "class",
     "from": "fcard",
     "to": "fcard in",
-    "y": 4039
+    "y": 4003
    },
    {
     "el": "div.st.in",
     "attr": "class",
     "from": "st",
     "to": "st in",
-    "y": 5473
+    "y": 5420
    },
    {
     "el": "b.num.in",
     "attr": "class",
     "from": "num",
     "to": "num in",
-    "y": 5473
+    "y": 5475
    },
    {
     "el": "div.school-panel.in",
     "attr": "class",
     "from": "school-panel",
     "to": "school-panel in",
-    "y": 5829
+    "y": 5830
    },
    {
     "el": "h2.h-xxl.m-split",
     "attr": "class",
     "from": "h-xxl m-split",
     "to": "h-xxl m-split in",
-    "y": 5849
+    "y": 5871
    },
    {
     "el": "figure.vq",
     "attr": "style",
-    "from": "--x:4%;--y:5%;--w:280px;--rot:-3deg",
-    "to": "--x: 4%; --y: 5%; --w: 280px; --rot: -3deg; transform: translate3d(0px",
-    "y": 6486
+    "from": "--x:62%;--y:2%;--w:250px;--rot:2deg",
+    "to": "--x: 62%; --y: 2%; --w: 250px; --rot: 2deg; transform: translate3d(0px",
+    "y": 6425
    },
    {
     "el": "div.vq-in.in",
     "attr": "class",
     "from": "vq-in",
     "to": "vq-in in",
-    "y": 6696
+    "y": 6676
    }
   ],
   "headerAfterScroll": {
@@ -2843,6 +2843,6 @@
   "mobile_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_fold.png",
   "mobile_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_full.png"
  },
- "htmlBytes": 445906,
- "cssBytes": 50399
+ "htmlBytes": 445913,
+ "cssBytes": 50299
 }

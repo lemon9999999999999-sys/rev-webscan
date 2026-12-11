@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "url": "https://raw.githubusercontent.com/rdev/liquid-glass-react/master/src/shader-utils.ts",
+ "shots": [
+  "s0.jpg"
+ ],
+ "status": 200,
+ "title": "",
+ "text": "// Adapted from https://github.com/shuding/liquid-glass\n\nexport interface Vec2 {\n  x: number\n  y: number\n}\n\nexport interface ShaderOptions {\n  width: number\n  height: number\n  fragment: (uv: Vec2, mouse?: Vec2) => Vec2\n  mousePosition?: Vec2\n}\n\nfunction smoothStep(a: number, b: number, t: number): number {\n  t = Math.max(0, Math.min(1, (t - a) / (b - a)))\n  return t * t * (3 - 2 * t)\n}\n\nfunction length(x: number, y: number): number {\n  return Math.sqrt(x * x + y * y)\n}\n\nfunction roundedRectSDF(x: number, y: number, width: number, height: number, radius: number): number {\n  const qx = Math.abs(x) - width + radius\n  const qy = Math.abs(y) - height + radius\n  return Math.min(Math.max(qx, qy), 0) + length(Math.max(qx, 0), Math.max(qy, 0)) - radius\n}\n\nfunction texture(x: number, y: number): Vec2 {\n  return { x, y }\n}\n\n// Shader fragment functions for different effects\nexport const fragmentShaders = {\n  liquidGlass: (uv: Vec2): Vec2 => {\n    const ix = uv.x - 0.5\n    const iy = uv.y - 0.5\n    const distanceToEdge = roundedRectSDF(ix, iy, 0.3, 0.2, 0.6)\n    const displacement = smoothStep(0.8, 0, distanceToEdge - 0.15)\n    const scaled = smoothStep(0, 1, displacement)\n    return texture(ix * scaled + 0.5, iy * scaled + 0.5)\n  },\n}\n\nexport type FragmentShaderType = keyof typeof fragmentShaders\n\nexport class ShaderDisplacementGenerator {\n  private canvas: HTMLCanvasElement\n  private context: CanvasRenderingContext2D\n  private canvasDPI = 1\n\n  constructor(private options: ShaderOptions) {\n    this.canvas = document.createElement(\"canvas\")\n    this.canvas.width = options.width * this.canvasDPI\n    this.canvas.height = options.height * this.canvasDPI\n    this.canvas.style.display = \"none\"\n\n    const context = this.canvas.getContext(\"2d\")\n    if (!context) {\n      throw new Error(\"Could not get 2D context\")\n    }\n    this.context = context\n  }\n\n  updateShader(mousePosition?: Vec2): string {\n    const w = this.options.width * this.canvasDPI\n    const h = this.options.height * this.canvasDPI\n\n    let maxScale = 0\n    const rawValues: number[] = []\n\n    // Calculate displacement values\n    for (let y = 0; y < h; y++) {\n      for (let x = 0; x < w; x++) {\n        const uv: Vec2 = { x: x / w, y: y / h }\n\n        const pos = this.options.fragment(uv, mousePosition)\n        const dx = pos.x * w - x\n        const dy = pos.y * h - y\n\n        maxScale = Math.max(maxScale, Math.abs(dx), Math.abs(dy))\n        rawValues.push(dx, dy)\n      }\n    }\n\n    // Improved normalization to prevent artifacts while maintaining intensity\n    if (maxScale > 0) {\n      maxScale = Math.max(maxScale, 1) // Ensure minimum scale to prevent over-normalization\n    } else {\n      maxScale = 1\n    }\n\n    // Create ImageData and fill it\n    const imageData = this.context.createImageData(w, h)\n    const data = imageData.data\n\n    // Convert to image data with smoother normalization\n    let rawIndex = 0\n    for (let y = 0; y < h; y++) {\n      for (let x = 0; x < w; x++) {\n        const dx = rawValues[rawIndex++]\n        const dy = rawValues[rawIndex++]\n\n        // Smooth the displacement values at edges to prevent hard transitions\n        const edgeDistance = Math.min(x, y, w - x - 1, h - y - 1)\n        const edgeFactor = Math.min(1, edgeDistance / 2) // Smooth within 2 pixels of edge\n\n        const smoothedDx = dx * edgeFactor\n        const smoothedDy = dy * edgeFactor\n\n        const r = smoothedDx / maxScale + 0.5\n        const g = smoothedDy / maxScale + 0.5\n\n        const pixelIndex = (y * w + x) * 4\n        data[pixelIndex] = Math.max(0, Math.min(255, r * 255)) // Red channel (X displacement)\n        data[pixelIndex + 1] = Math.max(0, Math.min(255, g * 255)) // Green channel (Y displacement)\n        data[pixelIndex + 2] = Math.max(0, Math.min(255, g * 255)) // Blue channel (Y displacement for SVG filter compatibility)\n        data[pixelIndex + 3] = 255 // Alpha channel\n      }\n    }\n\n    this.context.putImageData(imageData, 0, 0)\n    return this.canvas.toDataURL()\n  }\n\n  destroy(): void {\n    this.canvas.remove()\n  }\n\n  getScale(): number {\n    return this.canvasDPI\n  }\n}\n",
+ "chars": 4102,
+ "nodes": 5,
+ "height": 2036,
+ "width": 1440,
+ "links": [],
+ "imgs": [],
+ "heads": [],
+ "brokenImg": 0,
+ "lang": "",
+ "desc": "",
+ "scrollStops": [
+  0
+ ],
+ "html": 4274,
+ "console": []
+}

@@ -1,0 +1,362 @@
+{
+ "ok": true,
+ "url": "https://bruno-simon.com/",
+ "shots": [
+  "s0.jpg"
+ ],
+ "status": 200,
+ "title": "Bruno's",
+ "text": " \n \n ",
+ "chars": 5,
+ "nodes": 546,
+ "height": 900,
+ "width": 1440,
+ "links": [
+  {
+   "t": "Three.js",
+   "h": "https://threejs.org/"
+  },
+  {
+   "t": "X",
+   "h": "https://x.com/mrdoob"
+  },
+  {
+   "t": "GitHub",
+   "h": "http://github.com/mrdoob"
+  },
+  {
+   "t": "X",
+   "h": "https://x.com/sea3dformat"
+  },
+  {
+   "t": "GitHub",
+   "h": "https://github.com/sunag"
+  },
+  {
+   "t": "TSL",
+   "h": "https://github.com/mrdoob/three.js/wiki/Three.js-Shading-Language"
+  },
+  {
+   "t": "huge course",
+   "h": "https://threejs-journey.com/"
+  },
+  {
+   "t": "Youtube channel",
+   "h": "https://www.youtube.com/playlist?list=PL5nApUt6Z8sTZxEsEMd8x89OCKCAAfNL0"
+  },
+  {
+   "t": "GitHub",
+   "h": "https://github.com/brunosimon/folio-2025"
+  },
+  {
+   "t": "MIT license",
+   "h": "https://choosealicense.com/licenses/mit/"
+  },
+  {
+   "t": "Linktree",
+   "h": "https://linktr.ee/Kounine"
+  },
+  {
+   "t": "CC0 license",
+   "h": "https://choosealicense.com/licenses/cc0-1.0/"
+  },
+  {
+   "t": "here",
+   "h": "https://github.com/brunosimon/folio-2025/tree/main/static/sounds/musics"
+  },
+  {
+   "t": "Rapier",
+   "h": "https://rapier.rs/"
+  },
+  {
+   "t": "Howler.js",
+   "h": "https://howlerjs.com/"
+  },
+  {
+   "t": "Amatic SC",
+   "h": "https://fonts.google.com/specimen/Amatic+SC"
+  },
+  {
+   "t": "Nunito",
+   "h": "https://fonts.google.com/specimen/Nunito?query=Nunito"
+  },
+  {
+   "t": "Join server",
+   "h": "https://discord.com/channels/769928116701233152/1445064878384480288"
+  },
+  {
+   "t": "Start chating",
+   "h": "https://discord.com/users/202907325722263553"
+  }
+ ],
+ "imgs": [
+  {
+   "src": "https://bruno-simon.com/ui/map.svg",
+   "w": 26,
+   "h": 26,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/close.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/home.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/gear.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/controls/gamepad.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/medal.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/wheel.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/whispers/whisper-fill.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/question.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/previews/home.webp",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/previews/options.webp",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/previews/controls.webp",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/previews/achievements.webp",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/previews/circuit.webp",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/previews/whispers.webp",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/previews/behindTheScene.webp",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/audio/audioOn.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/audio/audioOff.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/achievements/rewards/red.webp",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/lock.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/achievements/rewards/orange.webp",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/lock.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/achievements/rewards/white.webp",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/lock.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/achievements/rewards/black.webp",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/lock.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/achievements/rewards/flames.webp",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/lock.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/achievements/rewards/abyssal.webp",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/lock.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/warning.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/warning.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/flags/fr.webp",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/close-mini.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/remove.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/close.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/warning.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/flags/fr.webp",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/close-mini.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  },
+  {
+   "src": "https://bruno-simon.com/ui/remove.svg",
+   "w": 0,
+   "h": 0,
+   "alt": ""
+  }
+ ],
+ "heads": [
+  "H2: Three.js",
+  "H2: Three.js Journey",
+  "H2: Devlogs",
+  "H2: Source code",
+  "H2: Musics",
+  "H2: Some more links"
+ ],
+ "brokenImg": 1,
+ "lang": "en",
+ "desc": "Bruno Simon's creative portfolio",
+ "scrollStops": [
+  0
+ ],
+ "html": 82064,
+ "console": [
+  "warning: Failed to create WebGPU Context Provider",
+  "warning: THREE.WebGPURenderer: WebGPU is not available, running under WebGL2 backend.",
+  "warning: [.WebGL-0x60400a2b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+  "warning: The AudioContext was not allowed to start. It must be resumed (or created) after a user gesture on the page. https://goo.gl/7K7WLu",
+  "warning: [.WebGL-0x60400a2b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+  "warning: [.WebGL-0x60400a2b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+  "warning: [.WebGL-0x60400a2b800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+  "warning: The resource https://bruno-simon.com/respawns/respawnsReferences-compressed.glb was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has",
+  "warning: The resource https://bruno-simon.com/behindTheScene/stars.ktx was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `a",
+  "warning: The resource https://bruno-simon.com/palette.ktx was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and ",
+  "warning: The resource https://bruno-simon.com/intro/sound.ktx was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value "
+ ]
+}

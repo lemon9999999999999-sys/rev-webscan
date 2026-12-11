@@ -1,0 +1,187 @@
+name: see
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: الرابط المطلوب رؤيته
+        required: true
+      tag:
+        description: معرّف الطلب
+        required: true
+      shots:
+        description: عدد اللقطات عبر الصفحة
+        required: false
+        default: "6"
+      wait:
+        description: ثوانٍ إضافية بعد التحميل
+        required: false
+        default: "3"
+
+permissions:
+  contents: write
+
+jobs:
+  see:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: تثبيت المتصفح
+        run: |
+          pip install playwright==1.47.0 >/dev/null 2>&1
+          python -m playwright install --with-deps chromium >/dev/null 2>&1
+
+      - name: الرؤية
+        id: see
+        env:
+          URL: ${{ inputs.url }}
+          TAG: ${{ inputs.tag }}
+          NSHOTS: ${{ inputs.shots }}
+          EXTRA: ${{ inputs.wait }}
+        run: |
+          mkdir -p "out/$TAG/shots"
+          python - <<'PY' 2>&1 | tee "out/$TAG/log.txt"
+          import json, os, re, time
+          from playwright.sync_api import sync_playwright
+
+          url = os.environ["URL"]
+          tag = os.environ["TAG"]
+          n = max(1, min(12, int(os.environ.get("NSHOTS") or 6)))
+          extra = max(0, min(20, int(os.environ.get("EXTRA") or 3)))
+          out = "out/%s" % tag
+          res = {"ok": False, "url": url, "shots": []}
+          errs = []
+
+          with sync_playwright() as p:
+              br = p.chromium.launch(args=["--no-sandbox", "--disable-dev-shm-usage"])
+              ctx = br.new_context(viewport={"width": 1440, "height": 900},
+                                   device_scale_factor=1,
+                                   user_agent=("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
+                                               "AppleWebKit/537.36 (KHTML, like Gecko) "
+                                               "Chrome/127.0.0.0 Safari/537.36"))
+              pg = ctx.new_page()
+              pg.on("console", lambda m: errs.append("%s: %s" % (m.type, m.text[:200]))
+                    if m.type in ("error", "warning") else None)
+              pg.on("pageerror", lambda e: errs.append("pageerror: %s" % str(e)[:200]))
+              try:
+                  r = pg.goto(url, wait_until="domcontentloaded", timeout=60000)
+                  res["status"] = r.status if r else 0
+                  try:
+                      pg.wait_for_load_state("networkidle", timeout=20000)
+                  except Exception:
+                      pass
+                  time.sleep(extra)
+
+                  res["title"] = (pg.title() or "")[:300]
+                  info = pg.evaluate("""() => {
+                    const d = document, b = d.body;
+                    const t = (b ? b.innerText : '') || '';
+                    const links = [].slice.call(d.querySelectorAll('a[href]'))
+                      .map(a => ({ t: (a.innerText||'').trim().slice(0,60), h: a.href }))
+                      .filter(x => x.t).slice(0, 60);
+                    const imgs = [].slice.call(d.querySelectorAll('img'))
+                      .map(i => ({ src: i.currentSrc || i.src, w: i.naturalWidth, h: i.naturalHeight,
+                                   alt: (i.alt||'').slice(0,80) })).slice(0, 40);
+                    const heads = [].slice.call(d.querySelectorAll('h1,h2,h3'))
+                      .map(h => h.tagName + ': ' + (h.innerText||'').trim().slice(0,90))
+                      .filter(x => x.length > 4).slice(0, 40);
+                    const brokenImg = [].slice.call(d.querySelectorAll('img'))
+                      .filter(i => i.complete && i.naturalWidth === 0).length;
+                    return {
+                      text: t.replace(/\\n{3,}/g, '\\n\\n').slice(0, 16000),
+                      chars: t.length, nodes: d.querySelectorAll('*').length,
+                      height: d.documentElement.scrollHeight,
+                      width: d.documentElement.scrollWidth,
+                      links: links, imgs: imgs, heads: heads, brokenImg: brokenImg,
+                      lang: d.documentElement.lang || '',
+                      desc: (d.querySelector('meta[name=description]')||{}).content || ''
+                    };
+                  }""")
+                  res.update(info)
+
+                  H = int(info.get("height") or 900)
+                  vh = 900
+                  stops = []
+                  if H <= vh * 1.2:
+                      stops = [0]
+                  else:
+                      maxy = H - vh
+                      for i in range(n):
+                          stops.append(int(maxy * i / float(n - 1 if n > 1 else 1)))
+                  seen = set()
+                  k = 0
+                  for y in stops:
+                      if y in seen:
+                          continue
+                      seen.add(y)
+                      pg.evaluate("window.scrollTo(0,%d)" % y)
+                      time.sleep(1.2)
+                      name = "s%d.jpg" % k
+                      pg.screenshot(path=os.path.join(out, "shots", name),
+                                    type="jpeg", quality=74)
+                      res["shots"].append(name)
+                      k += 1
+                  res["scrollStops"] = sorted(seen)
+                  res["ok"] = True
+              except Exception as e:
+                  res["error"] = str(e)[:500]
+                  try:
+                      pg.screenshot(path=os.path.join(out, "shots", "err.jpg"),
+                                    type="jpeg", quality=70)
+                      res["shots"].append("err.jpg")
+                  except Exception:
+                      pass
+              finally:
+                  try:
+                      html = pg.content()
+                      open(os.path.join(out, "page.html"), "w", encoding="utf-8").write(html[:900000])
+                      res["html"] = len(html)
+                  except Exception:
+                      pass
+                  br.close()
+
+          res["console"] = errs[:40]
+          open(os.path.join(out, "see.json"), "w", encoding="utf-8").write(
+              json.dumps(res, ensure_ascii=False, indent=1))
+          open(os.path.join(out, "text.txt"), "w", encoding="utf-8").write(res.get("text") or "")
+          print("shots=%d ok=%s" % (len(res["shots"]), res["ok"]))
+          PY
+
+      - name: دفع النتيجة
+        if: always()
+        env:
+          TAG: ${{ inputs.tag }}
+        run: |
+          python - <<'PY'
+          import json, os
+          tag = os.environ["TAG"]
+          out = "out/%s" % tag
+          p = os.path.join(out, "see.json")
+          d = {}
+          if os.path.exists(p):
+              d = json.load(open(p, encoding="utf-8"))
+          done = {"ok": bool(d.get("ok")), "shots": d.get("shots", []),
+                  "error": d.get("error", ""), "status": d.get("status", 0)}
+          try:
+              done["log"] = open(os.path.join(out, "log.txt"), encoding="utf-8").read()[-2000:]
+          except Exception:
+              done["log"] = ""
+          os.makedirs(out, exist_ok=True)
+          open(os.path.join(out, "done.json"), "w", encoding="utf-8").write(
+              json.dumps(done, ensure_ascii=False))
+          PY
+
+          git config user.name "rev-eyes"
+          git config user.email "rev-eyes@users.noreply.github.com"
+          git fetch origin results:results 2>/dev/null || git checkout --orphan results
+          git checkout results 2>/dev/null || true
+          mkdir -p "$TAG"
+          cp -r "out/$TAG/." "$TAG/"
+          git add "$TAG"
+          git commit -m "see $TAG" || true
+          git push origin results || git push --set-upstream origin results

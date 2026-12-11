@@ -1,7 +1,7 @@
 {
  "url": "https://bruno-simon.com/",
- "scannedAt": "2026-12-11 18:53",
- "loadSeconds": 4.2,
+ "scannedAt": "2026-12-11 18:57",
+ "loadSeconds": 7.1,
  "meta": {
   "url": "https://bruno-simon.com/",
   "title": "Bruno's",
@@ -425,9 +425,9 @@
   "document": 1,
   "stylesheet": 2,
   "other": 4,
-  "script": 7,
+  "script": 12,
+  "fetch": 50,
   "font": 3,
-  "fetch": 49,
   "image": 1,
   "xhr": 1
  },

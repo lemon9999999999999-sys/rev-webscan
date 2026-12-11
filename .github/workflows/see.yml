@@ -16,6 +16,10 @@ on:
         description: ثوانٍ إضافية بعد التحميل
         required: false
         default: "3"
+      actions:
+        description: 'خطوات تفاعل بصيغة JSON مثل [{"click":"تسجيل الدخول"},{"type":["#q","نص"]},{"wait":2}]'
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -43,6 +47,7 @@ jobs:
           TAG: ${{ inputs.tag }}
           NSHOTS: ${{ inputs.shots }}
           EXTRA: ${{ inputs.wait }}
+          ACTIONS: ${{ inputs.actions }}
         run: |
           mkdir -p "out/$TAG/shots"
           python - <<'PY' 2>&1 | tee "out/$TAG/log.txt"
@@ -78,6 +83,60 @@ jobs:
                   time.sleep(extra)
 
                   res["title"] = (pg.title() or "")[:300]
+
+                  acts = []
+                  raw_acts = (os.environ.get("ACTIONS") or "").strip()
+                  if raw_acts:
+                      try:
+                          acts = json.loads(raw_acts)
+                          if isinstance(acts, dict):
+                              acts = [acts]
+                      except Exception as e:
+                          res["actionsError"] = "JSON غير صالح: %s" % e
+                  log = []
+                  ai = 0
+                  for step in (acts or [])[:20]:
+                      if not isinstance(step, dict):
+                          continue
+                      k = list(step.keys())[0]
+                      v = step[k]
+                      try:
+                          if k == "click":
+                              try:
+                                  pg.click(v, timeout=8000)
+                              except Exception:
+                                  pg.get_by_text(str(v), exact=False).first.click(timeout=8000)
+                          elif k == "type":
+                              sel, txt = (v if isinstance(v, (list, tuple)) else [v, ""])[:2]
+                              pg.fill(sel, str(txt), timeout=8000)
+                          elif k == "press":
+                              pg.keyboard.press(str(v))
+                          elif k == "goto":
+                              pg.goto(str(v), wait_until="domcontentloaded", timeout=45000)
+                          elif k == "scroll":
+                              pg.evaluate("window.scrollBy(0,%d)" % int(v))
+                          elif k == "wait":
+                              time.sleep(max(0, min(15, float(v))))
+                          elif k == "waitfor":
+                              pg.wait_for_selector(str(v), timeout=15000)
+                          elif k == "eval":
+                              res.setdefault("evals", []).append(str(pg.evaluate(str(v)))[:2000])
+                          log.append("%s: %s ✓" % (k, str(v)[:60]))
+                      except Exception as e:
+                          log.append("%s: %s ✗ %s" % (k, str(v)[:40], str(e)[:90]))
+                      try:
+                          time.sleep(0.9)
+                          nm = "a%d.jpg" % ai
+                          pg.screenshot(path=os.path.join(out, "shots", nm),
+                                        type="jpeg", quality=74)
+                          res["shots"].append(nm)
+                          ai += 1
+                      except Exception:
+                          pass
+                  if acts:
+                      res["actionLog"] = log
+                      res["finalUrl"] = pg.url
+
                   info = pg.evaluate("""() => {
                     const d = document, b = d.body;
                     const t = (b ? b.innerText : '') || '';

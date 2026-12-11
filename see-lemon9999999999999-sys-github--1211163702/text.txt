@@ -1,0 +1,413 @@
+VANTYR
+LOADING THE STUDIO
+1
+0
+0
+VANTYR
+INTRO
+INTRO
+SOUND OFF
+LET’S TALK
+LET’S TALK
+MENU
+CLOSE
+
+INDEPENDENT 3D DESIGN STUDIO — BOOKING Q3
+
+Objects that
+make screens
+feel physical.
+
+Vantyr models, lights and animates worlds for brands, products and the web, then ships them as real-time experiences that move with the visitor.
+
+LOCAL TIME
+16:39:37
+BASED IN
+Lisbon, PT
+SINCE
+2015
+SCROLL TO EXPLORE
++
++
+
+( 01 ) — THE STUDIO
+
+Every project starts as clay. We push, fold and polish an idea until it casts a shadow, then give it a camera, a soundtrack and a reason to move. The result is work people lean toward, not scroll past.
+
+00
+100
+MODELLING
+LOOK-DEV
+REAL-TIME
+MOTION
+SOUND
+
+( 02 ) — WHAT WE MAKE
+
+Five crafts, one studio.
+01
+Brand Worlds
+02
+Real-time 3D
+03
+Product Visualization
+04
+Immersive Websites
+05
+Motion & Film
+
+01 / 05
+
+Brand Worlds
+
+Identity you can walk around.
+
+We build identity systems in three dimensions: marks that turn, materials that carry a signature, and spaces that remember who built them.
+
+SPATIAL IDENTITY
+MATERIAL LIBRARIES
+BRAND MOTION
+ART DIRECTION
+
+OUTPUT: A LIVING KIT, NOT A PDF
+
+Brand worlds
+✦
+Real-time 3D
+✦
+Product viz
+✦
+Immersive web
+✦
+Brand worlds
+✦
+Real-time 3D
+✦
+Product viz
+✦
+Immersive web
+✦
+
+Eleven years, one belief: a screen is only flat until someone decides it isn’t.
+
+Look-dev
+✺
+Shaders
+✺
+Motion
+✺
+Sound
+✺
+Look-dev
+✺
+Shaders
+✺
+Motion
+✺
+Sound
+✺
+
+( 03 ) — SELECTED WORK
+
+Eight projects, 2023—26.
+
+A short list from a long list. Drag the page sideways with your scroll and meet the things we are proudest of.
+
+KEEP SCROLLING →
+01
+Halden Audio
+
+Resonance — Spatial speaker launch
+
+2026
+IMMERSIVE WEB
+REAL-TIME 3D
+02
+Orbital Pantry
+
+Modular — Kitchen configurator
+
+2025
+CONFIGURATOR
+PRODUCT VIZ
+03
+Nuvem Bank
+
+Soft Ledger — Motion identity system
+
+2025
+BRAND WORLDS
+MOTION
+04
+Kiln & Co.
+
+Fired Twice — Tableware launch film
+
+2025
+FILM
+CGI STILLS
+05
+Atlas Run
+
+Long Stride — Footwear story site
+
+2024
+IMMERSIVE WEB
+MOTION
+06
+Mirelle
+
+Liquid Glass — Fragrance experience
+
+2024
+REAL-TIME 3D
+PRODUCT VIZ
+07
+Tessellate
+
+Load Bearing — Architecture portfolio
+
+2024
+IMMERSIVE WEB
+BRAND WORLDS
+08
+Polar Grid
+
+Data Sculpture — Energy dashboard
+
+2023
+REAL-TIME 3D
+CREATIVE DEV
+
+( 04 ) — YOUR TURN
+
+Have a project that deserves a shadow?
+START A CONVERSATION
+START A CONVERSATION
+→
+PROJECT
+01
+/ 08
+
+( 05 ) — IN NUMBERS
+
+The studio, measured.
+11
+0
+
+YEARS
+
+Eleven years of making things that don't exist yet look inevitable.
+
+186
+0
+
+LAUNCHES
+
+Sites, films, configurators and installations shipped, each with its own bespoke rig.
+
+38
+0
+
+AWARDS
+
+Industry honours and jury mentions, mostly for the details nobody asked for.
+
+2.7
+0
+M
+
+FRAMES RENDERED
+
+Offline and real-time frames, from a render farm that mostly runs at night.
+
+( 06 ) — HOW IT UNFOLDS
+
+Five moves, no mystery.
+01
+
+STEP 01 — 1 WEEK
+
+Listen & sketch
+
+We read your brief twice, then ignore half of it. Rough boards, reference reels and a one-page point of view.
+
+POINT OF VIEW
+MOOD REEL
+SCOPE MAP
+
+( 07 ) — THE LAB
+
+Experiments we cannot stop making.
+
+Between client work we build small, strange things. Some become tools, some become scenes in your next site, a few stay delightfully useless.
+
+LAB 01
+Soft Body Choir
+
+Jelly spheres that hum back at your cursor.
+
+PHYSICS
+AUDIO
+LAB 02
+Caustics Garden
+
+Light bending through a pond of glass stems.
+
+SHADER
+REFRACTION
+LAB 03
+Paper Tide
+
+A sea of folded sheets reacting to scroll speed.
+
+CLOTH
+SCROLL
+LAB 04
+Glass Lung
+
+An inhaling transmissive form, tuned by breath.
+
+MATERIAL
+MOTION
+LAB 05
+Static Orchard
+
+Instanced bloom grown from a noise seed.
+
+INSTANCING
+NOISE
+LAB 06
+Ferro Rain
+
+Magnetic filings falling into a typeset sentence.
+
+PARTICLES
+TYPE
+
+( 08 ) — PEOPLE
+
+A small crew, one shared render queue.
+VALUE 01
+Make it physical
+
+If a pixel can feel heavy, it should. Weight, friction and light direction are decisions, not defaults.
+
+VALUE 02
+Budget the magic
+
+Wonder is a number: milliseconds, megabytes, minutes of attention. We spend each one on purpose.
+
+VALUE 03
+Stay curious in public
+
+We publish our experiments and share the shaders. A studio that hoards tricks stops finding new ones.
+
+Ilsa Verhoeven
+FOUNDER · CREATIVE DIRECTOR
+Tomas Okafor
+TECHNICAL DIRECTOR
+Meera Castellanos
+LEAD 3D ARTIST
+Jun Aoyama
+MOTION DIRECTOR
+Dara Lindqvist
+EXECUTIVE PRODUCER
+Kofi Anand
+CREATIVE DEVELOPER
+Noor Haddad
+SHADER ARTIST
+Pia Brandt
+SOUND DESIGNER
+
+OPEN ROLES
+
+Join the render queue
+jobs@vantyr.studio →
+
+( 09 ) — KIND WORDS
+
+“
+
+They treated our product like a character. By the second review the render had more personality than half our team.
+
+Anneke Roos
+HEAD OF BRAND, HALDEN AUDIO
+
+TRUSTED BY TEAMS WHO SWEAT THE DETAILS
+
+HALDEN
+orbital/pantry
+Nuvem
+KILN&CO
+atlas·run
+Mirelle
+TESSELLATE
+polar grid
+Quill
+SABLE
+Fernwood
+ONDA
+Make it feel physical
+●
+Make it feel physical
+●
+Make it feel physical
+●
+Make it feel physical
+●
+
+( 10 ) — START SOMETHING
+
+Let’s build
+something
+that hums.
+NEW BUSINESS
+hello@vantyr.studio
+CAREERS
+jobs@vantyr.studio
+TYPICAL RESPONSE
+
+Within two working days, usually sooner.
+
+YOUR NAME
+EMAIL
+WHAT DO YOU NEED?
+BRAND WORLD
+REAL-TIME 3D
+PRODUCT VIZ
+IMMERSIVE SITE
+FILM
+NOT SURE YET
+BUDGET RANGE
+€30–60K
+€60–120K
+€120K+
+TELL US ABOUT IT
+SEND
+→
+
+EXPLORE
+Services
+Work
+Process
+Lab
+STUDIO
+People
+Careers
+Contact
+ELSEWHERE
+Instagram
+Vimeo
+Read.cv
+STUDIO NOTES, MONTHLY
+JOIN
+
+V
+A
+N
+T
+Y
+R
+© 2026 Vantyr Studio Lda. A fictional studio, drawn with care.
+BACK TO TOP ↑

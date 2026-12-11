@@ -1,0 +1,3 @@
+يفحص: https://bruno-simon.com/
+
+{"ok": true, "report": "/home/runner/work/rev-webscan/rev-webscan/out/report.md", "data": "/home/runner/work/rev-webscan/rev-webscan/out/data.json", "shots": {"desktop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_fold.png", "desktop_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_full.png", "laptop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/laptop_fold.png", "tablet_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/tablet_fold.png", "mobile_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_fold.png", "mobile_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_full.png"}, "chars": 6779, "keyframes": 1, "animated": 2}

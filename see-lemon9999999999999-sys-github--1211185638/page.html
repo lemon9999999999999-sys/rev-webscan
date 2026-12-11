@@ -1,0 +1,833 @@
+<!DOCTYPE html><html lang="en" dir="ltr" data-scroll="native" class="m-hascur gl-ready loaded" style="--p: 1.0000;"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AURELIS — Silence, engineered.</title>
+  <meta name="description" content="AURELIS makes wireless headphones with adaptive noise cancelling, drivers tuned by ear, and a shell machined from one block of aluminium.">
+  <meta name="theme-color" content="#0d0f12">
+  <link rel="preload" href="fonts/syne-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="stylesheet" href="assets/base.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script type="importmap">
+  { "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }
+  </script>
+</head>
+<body>
+
+<!-- ═══════════ SVG library ═══════════ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="g-silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"></stop>
+      <stop offset=".45" stop-color="#8b919b"></stop>
+      <stop offset=".6" stop-color="#2a2e35"></stop>
+      <stop offset="1" stop-color="#e8eaed"></stop>
+    </linearGradient>
+    <linearGradient id="g-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".9"></stop>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".05"></stop>
+    </linearGradient>
+    <linearGradient id="g-sheen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".35"></stop>
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"></stop>
+      <stop offset="1" stop-color="#000" stop-opacity=".4"></stop>
+    </linearGradient>
+  </defs>
+
+  <symbol id="ic-arrow" viewBox="0 0 24 24"><path d="M5 12 H19 M13 6 L19 12 L13 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+  <symbol id="ic-plus" viewBox="0 0 24 24"><path d="M12 5 V19 M5 12 H19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></symbol>
+  <symbol id="ic-spark" viewBox="0 0 24 24"><path d="M12 1 C12.6 7 17 11.4 23 12 C17 12.6 12.6 17 12 23 C11.4 17 7 12.6 1 12 C7 11.4 11.4 7 12 1 Z" fill="currentColor"></path></symbol>
+  <symbol id="ic-star" viewBox="0 0 24 24"><path d="M12 2 L14.6 8.6 L21.6 9.2 L16.3 13.8 L17.9 20.7 L12 17 L6.1 20.7 L7.7 13.8 L2.4 9.2 L9.4 8.6 Z" fill="currentColor"></path></symbol>
+  <symbol id="ic-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"></rect><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"></circle><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"></circle></symbol>
+  <symbol id="ic-yt" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"></rect><path d="M10 9.2 L15 12 L10 14.8 Z" fill="currentColor"></path></symbol>
+  <symbol id="ic-x" viewBox="0 0 24 24"><path d="M4 4 L20 20 M20 4 L4 20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path></symbol>
+  <symbol id="ic-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"></rect><path d="M8 10 V17 M8 7 V7.2 M12 17 V10 M12 13 C12 10 16 10 16 13 V17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></symbol>
+
+  <symbol id="logo-mark" viewBox="0 0 40 40">
+    <circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="2"></circle>
+    <circle cx="20" cy="20" r="9" fill="none" stroke="currentColor" stroke-width="2"></circle>
+    <circle cx="20" cy="20" r="2.6" fill="currentColor"></circle>
+  </symbol>
+
+  <!-- Model emblems: abstract signatures, not product drawings -->
+  <symbol id="em-one" viewBox="0 0 240 240">
+    <g fill="none" stroke="url(#g-silver)">
+      <circle cx="120" cy="120" r="104" stroke-width="3"></circle>
+      <circle cx="120" cy="120" r="90" stroke-width="1.5"></circle>
+      <circle cx="120" cy="120" r="76" stroke-width="7"></circle>
+      <circle cx="120" cy="120" r="60" stroke-width="1.5"></circle>
+      <circle cx="120" cy="120" r="48" stroke-width="3"></circle>
+      <circle cx="120" cy="120" r="34" stroke-width="1.5"></circle>
+      <circle cx="120" cy="120" r="20" stroke-width="10"></circle>
+    </g>
+    <path d="M120 16 A104 104 0 0 1 224 120" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"></path>
+    <circle cx="120" cy="120" r="5" fill="#fff"></circle>
+  </symbol>
+  <symbol id="em-studio" viewBox="0 0 240 240">
+    <g fill="none" stroke="url(#g-silver)">
+      <circle cx="120" cy="120" r="100" stroke-width="30" stroke-dasharray="1.6 7.4"></circle>
+      <circle cx="120" cy="120" r="66" stroke-width="22" stroke-dasharray="1.4 5.6"></circle>
+      <circle cx="120" cy="120" r="40" stroke-width="2"></circle>
+      <circle cx="120" cy="120" r="116" stroke-width="2"></circle>
+    </g>
+    <circle cx="120" cy="120" r="22" fill="url(#g-silver)"></circle>
+    <path d="M120 4 A116 116 0 0 1 236 120" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"></path>
+  </symbol>
+  <symbol id="em-air" viewBox="0 0 240 240">
+    <g fill="none" stroke="url(#g-silver)" stroke-linecap="round">
+      <path d="M32 150 A90 90 0 0 1 208 150" stroke-width="14"></path>
+      <path d="M58 150 A64 64 0 0 1 182 150" stroke-width="3"></path>
+      <path d="M80 150 A42 42 0 0 1 160 150" stroke-width="1.5"></path>
+    </g>
+    <circle cx="32" cy="164" r="16" fill="url(#g-silver)"></circle>
+    <circle cx="208" cy="164" r="16" fill="url(#g-silver)"></circle>
+    <path d="M32 150 A90 90 0 0 1 120 60" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"></path>
+  </symbol>
+</svg>
+
+<canvas id="gl" class="gl-bg" aria-hidden="true" data-engine="three.js r169" width="1440" height="900" style="width: 1440px; height: 900px;" data-fps="0.7"></canvas>
+<div class="m-bar" aria-hidden="true"></div>
+
+<!-- ═══════════ Intro curtain ═══════════ -->
+<div class="curtain" id="curtain" aria-hidden="true">
+  <div class="curtain-in">
+    <svg class="curtain-mark" width="46" height="46"><use href="#logo-mark"></use></svg>
+    <span class="curtain-word">AURELIS</span>
+    <span class="curtain-bar"><i></i></span>
+  </div>
+</div>
+
+<!-- ═══════════ Header ═══════════ -->
+<header class="top stuck" id="top">
+  <a class="brand" href="#hero" data-hot="" aria-label="AURELIS — home">
+    <svg width="26" height="26"><use href="#logo-mark"></use></svg>
+    <span>AURELIS</span>
+  </a>
+  <nav class="nav" aria-label="Primary">
+    <a href="#manifesto" class="ul">Philosophy</a>
+    <a href="#anatomy" class="ul">Anatomy</a>
+    <a href="#lineup" class="ul">Models</a>
+    <a href="#craft" class="ul">Craft</a>
+    <a href="#config" class="ul">Configure</a>
+    <a href="#sound" class="ul">Sound</a>
+    <a href="#faq" class="ul">FAQ</a>
+  </nav>
+  <a class="btn btn-sm" href="#reserve" data-magnet="0.3">
+    <span>Reserve</span>
+    <svg width="16" height="16"><use href="#ic-arrow"></use></svg>
+  </a>
+  <button class="burger" aria-label="Menu" aria-expanded="false" id="burger"><i></i><i></i></button>
+</header>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <a href="#manifesto">Philosophy</a>
+  <a href="#anatomy">Anatomy</a>
+  <a href="#lineup">Models</a>
+  <a href="#craft">Craft</a>
+  <a href="#config">Configure</a>
+  <a href="#sound">Sound</a>
+  <a href="#faq">FAQ</a>
+  <a href="#reserve" class="drawer-cta">Reserve yours</a>
+</aside>
+
+<main class="content">
+
+  <!-- ═══════════ 01 Hero ═══════════ -->
+  <section class="hero" id="hero" data-stage="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="label in" data-reveal=""><i class="dot"></i> Aurelis One · First edition 2027</p>
+        <h1 class="display m-split in" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">Silence,</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">engineered.</span></span></h1>
+        <p class="lead in" data-reveal="" data-d="2">
+          Wireless headphones that dissolve the noise around you and leave only the detail.
+          Machined from a single block of aluminium. Tuned by ear, one pair at a time.
+        </p>
+        <div class="cta-row in" data-reveal="" data-d="3">
+          <a class="btn" href="#lineup" data-magnet="0.3">
+            <span>Explore the range</span>
+            <svg width="18" height="18"><use href="#ic-arrow"></use></svg>
+          </a>
+          <a class="btn btn-ghost" href="#anatomy" data-magnet="0.3"><span>See inside</span></a>
+        </div>
+        <ul class="mini-stats in" data-reveal="" data-d="4">
+          <li><b>48<small>h</small></b><span>Battery life</span></li>
+          <li><b>42<small>dB</small></b><span>Noise reduction</span></li>
+          <li><b>285<small>g</small></b><span>Total weight</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="hero-index" aria-hidden="true"><span>01</span><i></i><span>13</span></div>
+    <div class="scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <svg width="14" height="40" viewBox="0 0 14 40"><rect x="1" y="1" width="12" height="38" rx="6" fill="none" stroke="currentColor" stroke-width="1.4"></rect><circle class="sh-dot" cx="7" cy="10" r="2.4" fill="currentColor"></circle></svg>
+    </div>
+  </section>
+
+  <!-- Marquee 1 -->
+  <div class="band" data-marquee="40" aria-hidden="true" data-mq-done="1">
+    <div class="band-row m-mq-row" style="animation-duration: 40s;">
+      <span>Adaptive noise cancelling</span><svg width="18" height="18"><use href="#ic-spark"></use></svg>
+      <span>Spatial audio with head tracking</span><svg width="18" height="18"><use href="#ic-spark"></use></svg>
+      <span>48-hour battery</span><svg width="18" height="18"><use href="#ic-spark"></use></svg>
+      <span>Machined aluminium</span><svg width="18" height="18"><use href="#ic-spark"></use></svg>
+      <span>Eight-microphone array</span><svg width="18" height="18"><use href="#ic-spark"></use></svg>
+      <span>Multipoint pairing</span><svg width="18" height="18"><use href="#ic-spark"></use></svg>
+    </div>
+  <div class="band-row m-mq-row" aria-hidden="true" style="animation-duration: 40s;">
+      <span>Adaptive noise cancelling</span><svg width="18" height="18"><use href="#ic-spark"></use></svg>
+      <span>Spatial audio with head tracking</span><svg width="18" height="18"><use href="#ic-spark"></use></svg>
+      <span>48-hour battery</span><svg width="18" height="18"><use href="#ic-spark"></use></svg>
+      <span>Machined aluminium</span><svg width="18" height="18"><use href="#ic-spark"></use></svg>
+      <span>Eight-microphone array</span><svg width="18" height="18"><use href="#ic-spark"></use></svg>
+      <span>Multipoint pairing</span><svg width="18" height="18"><use href="#ic-spark"></use></svg>
+    </div></div>
+
+  <!-- ═══════════ 02 Philosophy ═══════════ -->
+  <section class="manifesto veil-r" id="manifesto" data-stage="manifesto">
+    <div class="wrap">
+      <p class="label" data-reveal=""><i class="dot"></i> Philosophy</p>
+      <h2 class="statement" id="scrub"><span class="w">The</span> <span class="w">best</span> <span class="w">headphones</span> <span class="w">are</span> <span class="w">the</span> <span class="w">ones</span> <span class="w">you</span> <span class="w">forget</span> <span class="w">you</span> <span class="w">are</span> <span class="w">wearing.</span> <span class="w">So</span> <span class="w">we</span> <span class="w">engineered</span> <span class="w">every</span> <span class="w">gram</span> <span class="w">to</span> <span class="w">disappear:</span> <span class="w">weight</span> <span class="w">that</span> <span class="w">spreads</span> <span class="w">instead</span> <span class="w">of</span> <span class="w">presses,</span> <span class="w">isolation</span> <span class="w">that</span> <span class="w">never</span> <span class="w">feels</span> <span class="w">sealed,</span> <span class="w">and</span> <span class="w">sound</span> <span class="w">that</span> <span class="w">seems</span> <span class="w">to</span> <span class="w">arrive</span> <span class="w">from</span> <span class="w">the</span> <span class="w">room</span> <span class="w">rather</span> <span class="w">than</span> <span class="w">from</span> <span class="w">your</span> <span class="w">ears.</span></h2>
+      <div class="principles">
+
+        <article class="pcard" data-reveal="" data-d="1">
+          <svg class="pviz" viewBox="0 0 200 70" aria-hidden="true">
+            <g fill="url(#g-fade)">
+              <rect x="6" y="40" width="14" height="26" rx="3"></rect>
+              <rect x="30" y="28" width="14" height="38" rx="3"></rect>
+              <rect x="54" y="16" width="14" height="50" rx="3"></rect>
+              <rect x="78" y="8" width="14" height="58" rx="3"></rect>
+              <rect x="102" y="8" width="14" height="58" rx="3"></rect>
+              <rect x="126" y="16" width="14" height="50" rx="3"></rect>
+              <rect x="150" y="28" width="14" height="38" rx="3"></rect>
+              <rect x="174" y="40" width="14" height="26" rx="3"></rect>
+            </g>
+          </svg>
+          <b class="big">285<small>g</small></b>
+          <h3>Weightless by design</h3>
+          <p>Load is spread across the whole band, so nothing concentrates at the ear.</p>
+        </article>
+
+        <article class="pcard" data-reveal="" data-d="2">
+          <svg class="pviz" viewBox="0 0 200 70" aria-hidden="true">
+            <path d="M4 44 C30 20 50 56 80 36 S130 10 160 34 S190 40 196 30" fill="none" stroke="#fff" stroke-width="2"></path>
+            <path d="M4 46 C30 24 50 58 80 39 S130 14 160 36 S190 42 196 32" fill="none" stroke="#8b919b" stroke-width="2" stroke-dasharray="3 4"></path>
+          </svg>
+          <b class="big">±0.5<small>dB</small></b>
+          <h3>Matched pairs</h3>
+          <p>Every unit is measured against a reference curve and trimmed until the two sides agree.</p>
+        </article>
+
+        <article class="pcard" data-reveal="" data-d="3">
+          <svg class="pviz" viewBox="0 0 200 70" aria-hidden="true">
+            <g fill="none" stroke="#fff" stroke-width="1.6">
+              <ellipse cx="100" cy="14" rx="62" ry="9"></ellipse>
+              <ellipse cx="100" cy="30" rx="62" ry="9" stroke="#8b919b"></ellipse>
+              <ellipse cx="100" cy="46" rx="62" ry="9" stroke="#8b919b"></ellipse>
+              <ellipse cx="100" cy="62" rx="62" ry="9"></ellipse>
+            </g>
+          </svg>
+          <b class="big">5<small>yr</small></b>
+          <h3>Built to be repaired</h3>
+          <p>Pads, battery and band are separate parts that swap with one screwdriver.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 03 Anatomy (pinned stage) ═══════════ -->
+  <section class="anatomy" id="anatomy" data-stage="anatomy" data-pin="" style="height: 520vh; --sp: 1.0000;">
+    <div class="stage">
+      <div class="a-head">
+        <p class="label"><i class="dot"></i> Anatomy</p>
+        <h2 class="h2 m-split in" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">Inside</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">the</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">driver.</span></span></h2>
+      </div>
+
+      <div class="a-rail" aria-hidden="true">
+        <span class=""><b>01</b>Housing</span>
+        <span><b>02</b>Diaphragm</span>
+        <span><b>03</b>Magnet</span>
+        <span class="on"><b>04</b>Frame</span>
+        <i class="a-fill"></i>
+      </div>
+
+      <div class="scene a-scene" data-i="0">
+        <article class="a-card">
+          <span class="a-num">01</span>
+          <h3>One block, three passes</h3>
+          <p>The housing is turned from a single billet, then polished, anodised and sealed with a clear coat that resists scratches. The rim is radiused to the curve of your palm.</p>
+          <ul class="a-specs">
+            <li><b>6063</b><span>Alloy</span></li>
+            <li><b>0.4<small>mm</small></b><span>Wall thickness</span></li>
+          </ul>
+        </article>
+      </div>
+      <div class="scene a-scene" data-i="1">
+        <article class="a-card">
+          <span class="a-num">02</span>
+          <h3>A diaphragm that keeps up</h3>
+          <p>A 40 mm dome with a vapour-deposited beryllium skin. Light enough to follow a signal in microseconds, stiff enough to stay clean when the bass gets deep.</p>
+          <ul class="a-specs">
+            <li><b>40<small>mm</small></b><span>Dome diameter</span></li>
+            <li><b>0.06<small>%</small></b><span>Harmonic distortion</span></li>
+          </ul>
+        </article>
+      </div>
+      <div class="scene a-scene" data-i="2">
+        <article class="a-card">
+          <span class="a-num">03</span>
+          <h3>Magnets in a ring</h3>
+          <p>A neodymium ring concentrates the field exactly where the voice coil moves, wasting nothing and keeping the driver slim enough to disappear inside the shell.</p>
+          <ul class="a-specs">
+            <li><b>N52</b><span>Magnet grade</span></li>
+            <li><b>1.2<small>T</small></b><span>Flux density</span></li>
+          </ul>
+        </article>
+      </div>
+      <div class="scene a-scene on" data-i="3">
+        <article class="a-card">
+          <span class="a-num">04</span>
+          <h3>A frame that flexes, never fatigues</h3>
+          <p>Spring steel inside a stitched sleeve. We opened and closed the band more than a hundred thousand times before we let anyone wear it.</p>
+          <ul class="a-specs">
+            <li><b>100k<small>+</small></b><span>Test cycles</span></li>
+            <li><b>285<small>g</small></b><span>Finished weight</span></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 04 Numbers ═══════════ -->
+  <section class="numbers veil-l" id="numbers" data-stage="numbers">
+    <div class="wrap">
+      <p class="label" data-reveal=""><i class="dot"></i> By the numbers</p>
+      <h2 class="h2 m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">Measured,</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">not</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">claimed.</span></span></h2>
+      <div class="num-grid">
+
+        <div class="num" data-reveal="" data-d="1">
+          <svg class="num-viz" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="6"></circle>
+            <circle class="ring-fill" cx="60" cy="60" r="50" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 60 60)" data-fill="88"></circle>
+          </svg>
+          <b><span data-count="48">0</span><small>h</small></b>
+          <h3>Battery</h3>
+          <p>Continuous playback with noise cancelling on. Ten minutes on a charger buys five more hours.</p>
+        </div>
+
+        <div class="num" data-reveal="" data-d="2">
+          <svg class="num-viz" viewBox="0 0 120 120" aria-hidden="true">
+            <g fill="#fff">
+              <rect x="8" y="70" width="6" height="40" rx="3" opacity=".25"></rect>
+              <rect x="22" y="58" width="6" height="52" rx="3" opacity=".3"></rect>
+              <rect x="36" y="44" width="6" height="66" rx="3" opacity=".4"></rect>
+              <rect x="50" y="26" width="6" height="84" rx="3" opacity=".6"></rect>
+              <rect x="64" y="14" width="6" height="96" rx="3"></rect>
+              <rect x="78" y="30" width="6" height="80" rx="3" opacity=".7"></rect>
+              <rect x="92" y="52" width="6" height="58" rx="3" opacity=".4"></rect>
+              <rect x="106" y="74" width="6" height="36" rx="3" opacity=".25"></rect>
+            </g>
+          </svg>
+          <b><span data-count="42">0</span><small>dB</small></b>
+          <h3>Noise reduction</h3>
+          <p>Strongest in the low rumble of engines and air conditioning, where it matters most.</p>
+        </div>
+
+        <div class="num" data-reveal="" data-d="3">
+          <svg class="num-viz" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="44" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1.4" stroke-dasharray="2 4"></circle>
+            <g fill="#fff">
+              <circle cx="60" cy="16" r="5"></circle><circle cx="91" cy="29" r="5" opacity=".7"></circle>
+              <circle cx="104" cy="60" r="5"></circle><circle cx="91" cy="91" r="5" opacity=".7"></circle>
+              <circle cx="60" cy="104" r="5"></circle><circle cx="29" cy="91" r="5" opacity=".7"></circle>
+              <circle cx="16" cy="60" r="5"></circle><circle cx="29" cy="29" r="5" opacity=".7"></circle>
+            </g>
+            <circle cx="60" cy="60" r="9" fill="url(#g-silver)"></circle>
+          </svg>
+          <b><span data-count="8">0</span><small>mics</small></b>
+          <h3>Microphone array</h3>
+          <p>Six listen for your voice; two read the wind and cancel it before it reaches the call.</p>
+        </div>
+
+        <div class="num" data-reveal="" data-d="4">
+          <svg class="num-viz" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="42" cy="60" r="32" fill="none" stroke="#fff" stroke-width="2"></circle>
+            <circle cx="78" cy="60" r="32" fill="none" stroke="#8b919b" stroke-width="2"></circle>
+            <circle cx="42" cy="60" r="4" fill="#fff"></circle><circle cx="78" cy="60" r="4" fill="#fff"></circle>
+          </svg>
+          <b><span data-count="2">0</span><small>devices</small></b>
+          <h3>Multipoint</h3>
+          <p>Move from laptop to phone mid-sentence without opening a single settings menu.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 05 Models ═══════════ -->
+  <section class="lineup" id="lineup" data-stage="lineup">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label" data-reveal=""><i class="dot"></i> The range</p>
+        <h2 class="h2 m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">Three</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">ways</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">to</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">listen.</span></span></h2>
+        <p class="sub" data-reveal="" data-d="1">Each model has its own character. Choose the one that fits your room, your commute and your hours of focus.</p>
+      </div>
+      <div class="cards">
+
+        <article class="prod in" data-reveal="" data-d="1">
+          <span class="prod-no">01</span>
+          <div class="prod-art"><svg viewBox="0 0 240 240" role="img" aria-label="Aurelis One emblem"><use href="#em-one"></use></svg></div>
+          <div class="prod-body">
+            <header><h3>One</h3><span class="price">$489</span></header>
+            <p>Closed-back with adaptive noise cancelling. Made for planes, cafés and open offices.</p>
+            <dl class="rows">
+              <div><dt>Isolation</dt><dd>42 dB</dd></div>
+              <div><dt>Battery</dt><dd>48 h</dd></div>
+              <div><dt>Weight</dt><dd>285 g</dd></div>
+            </dl>
+            <a class="prod-link" href="#config" data-hot=""><span>Configure</span><svg width="18" height="18"><use href="#ic-arrow"></use></svg></a>
+          </div>
+        </article>
+
+        <article class="prod in" data-reveal="" data-d="2">
+          <span class="prod-no">02</span>
+          <div class="prod-art"><svg viewBox="0 0 240 240" role="img" aria-label="Aurelis Studio emblem"><use href="#em-studio"></use></svg></div>
+          <div class="prod-body">
+            <header><h3>Studio</h3><span class="price">$549</span></header>
+            <p>Open-back for a wide, airy stage. Made for mixing desks and long evenings at home.</p>
+            <dl class="rows">
+              <div><dt>Driver</dt><dd>50 mm</dd></div>
+              <div><dt>Battery</dt><dd>36 h</dd></div>
+              <div><dt>Weight</dt><dd>310 g</dd></div>
+            </dl>
+            <a class="prod-link" href="#config" data-hot=""><span>Configure</span><svg width="18" height="18"><use href="#ic-arrow"></use></svg></a>
+          </div>
+        </article>
+
+        <article class="prod in" data-reveal="" data-d="3">
+          <span class="prod-no">03</span>
+          <div class="prod-art"><svg viewBox="0 0 240 240" role="img" aria-label="Aurelis Air emblem"><use href="#em-air"></use></svg></div>
+          <div class="prod-body">
+            <header><h3>Air</h3><span class="price">$329</span></header>
+            <p>On-ear and foldable. Slips into a coat pocket and lasts for days between charges.</p>
+            <dl class="rows">
+              <div><dt>Isolation</dt><dd>30 dB</dd></div>
+              <div><dt>Battery</dt><dd>60 h</dd></div>
+              <div><dt>Weight</dt><dd>198 g</dd></div>
+            </dl>
+            <a class="prod-link" href="#config" data-hot=""><span>Configure</span><svg width="18" height="18"><use href="#ic-arrow"></use></svg></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee 2 -->
+  <div class="band band-big" data-marquee="56" data-dir="rtl" aria-hidden="true" data-mq-done="1">
+    <div class="band-row m-mq-row" style="animation-duration: 56s; animation-direction: reverse;">
+      <span>AURELIS</span><i class="band-dot"></i>
+      <span class="outline">LISTEN CLOSER</span><i class="band-dot"></i>
+      <span>AURELIS</span><i class="band-dot"></i>
+      <span class="outline">LISTEN CLOSER</span><i class="band-dot"></i>
+    </div>
+  <div class="band-row m-mq-row" aria-hidden="true" style="animation-duration: 56s; animation-direction: reverse;">
+      <span>AURELIS</span><i class="band-dot"></i>
+      <span class="outline">LISTEN CLOSER</span><i class="band-dot"></i>
+      <span>AURELIS</span><i class="band-dot"></i>
+      <span class="outline">LISTEN CLOSER</span><i class="band-dot"></i>
+    </div></div>
+
+  <!-- ═══════════ 06 Craft (horizontal) ═══════════ -->
+  <section class="craft" id="craft" data-stage="craft">
+    <div class="hwrap" id="hwrap">
+      <div class="hpin">
+        <div class="craft-head">
+          <p class="label"><i class="dot"></i> Craft</p>
+          <h2 class="h2 m-split in" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">Six</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">materials.</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">No</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">shortcuts.</span></span></h2>
+          <p class="sub">Every material is chosen for what it does to the sound and to the hand, never for what it does to a brochure.</p>
+        </div>
+        <div class="hrow" id="hrow" style="transform: translate3d(-804.3px, 0px, 0px);">
+
+          <article class="mat">
+            <div class="mat-art">
+              <svg viewBox="0 0 300 220" aria-hidden="true">
+                <defs><pattern id="p-alu" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#7d838d"></rect><path d="M0 2 H4" stroke="#c9ced6" stroke-width=".6"></path></pattern></defs>
+                <rect width="300" height="220" fill="url(#p-alu)"></rect>
+                <circle cx="150" cy="110" r="72" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2"></circle>
+                <circle cx="150" cy="110" r="44" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"></circle>
+                <rect width="300" height="220" fill="url(#g-sheen)"></rect>
+              </svg>
+            </div>
+            <h3>Aluminium 6063</h3>
+            <p>Turned and anodised. It absorbs unwanted vibration before it can colour the sound.</p>
+            <dl class="rows"><div><dt>Density</dt><dd>2.70 g/cm³</dd></div><div><dt>Finish</dt><dd>Satin</dd></div></dl>
+            <span class="mat-no">01</span>
+          </article>
+
+          <article class="mat">
+            <div class="mat-art">
+              <svg viewBox="0 0 300 220" aria-hidden="true">
+                <defs><pattern id="p-ti" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="12" height="12" fill="#4a4e57"></rect><path d="M0 0 H12" stroke="#9aa0ab" stroke-width="1"></path></pattern></defs>
+                <rect width="300" height="220" fill="url(#p-ti)"></rect>
+                <circle cx="80" cy="110" r="22" fill="none" stroke="#14161a" stroke-width="3"></circle>
+                <circle cx="150" cy="110" r="22" fill="none" stroke="#14161a" stroke-width="3"></circle>
+                <circle cx="220" cy="110" r="22" fill="none" stroke="#14161a" stroke-width="3"></circle>
+                <rect width="300" height="220" fill="url(#g-sheen)"></rect>
+              </svg>
+            </div>
+            <h3>Titanium hinges</h3>
+            <p>The small parts that carry the load are Grade 5 titanium: lighter than steel, harder than aluminium.</p>
+            <dl class="rows"><div><dt>Grade</dt><dd>5 (Ti-6Al-4V)</dd></div><div><dt>Hardness</dt><dd>36 HRC</dd></div></dl>
+            <span class="mat-no">02</span>
+          </article>
+
+          <article class="mat">
+            <div class="mat-art">
+              <svg viewBox="0 0 300 220" aria-hidden="true">
+                <defs><pattern id="p-cer" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#e4e6ea"></rect><circle cx="3" cy="3" r=".8" fill="#b9bdc4"></circle><circle cx="8" cy="7" r=".6" fill="#c9cdd3"></circle></pattern></defs>
+                <rect width="300" height="220" fill="url(#p-cer)"></rect>
+                <ellipse cx="150" cy="110" rx="96" ry="54" fill="none" stroke="#0d0f12" stroke-opacity=".5" stroke-width="2"></ellipse>
+                <rect width="300" height="220" fill="url(#g-sheen)"></rect>
+              </svg>
+            </div>
+            <h3>Ceramic ring</h3>
+            <p>A zirconia ring frames each cup. It never scratches, never fades and always feels cool to the touch.</p>
+            <dl class="rows"><div><dt>Hardness</dt><dd>8.5 Mohs</dd></div><div><dt>Colour</dt><dd>Pearl</dd></div></dl>
+            <span class="mat-no">03</span>
+          </article>
+
+          <article class="mat">
+            <div class="mat-art">
+              <svg viewBox="0 0 300 220" aria-hidden="true">
+                <defs><pattern id="p-cf" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#15171b"></rect><rect width="8" height="8" fill="#252930"></rect><rect x="8" y="8" width="8" height="8" fill="#252930"></rect></pattern></defs>
+                <rect width="300" height="220" fill="url(#p-cf)"></rect>
+                <path d="M0 220 L300 0" stroke="#fff" stroke-opacity=".25" stroke-width="2"></path>
+                <rect width="300" height="220" fill="url(#g-sheen)"></rect>
+              </svg>
+            </div>
+            <h3>Carbon spring band</h3>
+            <p>Woven carbon gives the band its memory. It flexes to fit, then returns to shape every single time.</p>
+            <dl class="rows"><div><dt>Weave</dt><dd>2×2 twill</dd></div><div><dt>Weight</dt><dd>14 g</dd></div></dl>
+            <span class="mat-no">04</span>
+          </article>
+
+          <article class="mat">
+            <div class="mat-art">
+              <svg viewBox="0 0 300 220" aria-hidden="true">
+                <defs><linearGradient id="gr-sa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"></stop><stop offset=".4" stop-color="#5b616b"></stop><stop offset=".6" stop-color="#14161a"></stop><stop offset="1" stop-color="#9aa0ab"></stop></linearGradient></defs>
+                <rect width="300" height="220" fill="url(#gr-sa)"></rect>
+                <circle cx="110" cy="90" r="50" fill="#fff" fill-opacity=".1"></circle>
+                <circle cx="200" cy="140" r="70" fill="#fff" fill-opacity=".06"></circle>
+              </svg>
+            </div>
+            <h3>Sapphire glass</h3>
+            <p>The light ring on each shell is cut from synthetic sapphire and pulses gently with the music.</p>
+            <dl class="rows"><div><dt>Hardness</dt><dd>9 Mohs</dd></div><div><dt>Thickness</dt><dd>0.8 mm</dd></div></dl>
+            <span class="mat-no">05</span>
+          </article>
+
+          <article class="mat">
+            <div class="mat-art">
+              <svg viewBox="0 0 300 220" aria-hidden="true">
+                <defs><pattern id="p-lea" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#1c1f24"></rect><circle cx="3" cy="3" r="1.5" fill="#101215"></circle><circle cx="10" cy="9" r="1.2" fill="#2a2e35"></circle><circle cx="6" cy="12" r="1" fill="#101215"></circle></pattern></defs>
+                <rect width="300" height="220" fill="url(#p-lea)"></rect>
+                <path d="M0 150 C80 112 160 188 300 140" fill="none" stroke="#e8eaed" stroke-opacity=".5" stroke-width="2" stroke-dasharray="7 6"></path>
+                <rect width="300" height="220" fill="url(#g-sheen)"></rect>
+              </svg>
+            </div>
+            <h3>Memory foam, vegan leather</h3>
+            <p>Dual-density foam under a plant-based leather. It settles in five minutes and never presses on glasses.</p>
+            <dl class="rows"><div><dt>Densities</dt><dd>2</dd></div><div><dt>Depth</dt><dd>11 mm</dd></div></dl>
+            <span class="mat-no">06</span>
+          </article>
+
+        </div>
+        <div class="h-progress" aria-hidden="true"><i id="hbar" style="transform: scaleX(0.8396);"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 07 Configurator ═══════════ -->
+  <section class="config veil-l" id="config" data-stage="config">
+    <div class="wrap">
+      <div class="cfg-panel" data-reveal="">
+        <p class="label"><i class="dot"></i> Configure</p>
+        <h2 class="h2 sm m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">Choose</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">your</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">finish.</span></span></h2>
+        <p class="sub">Try each finish on the live form beside you. The same treatments ship on the headphone shells.</p>
+
+        <div class="cfg-group">
+          <h4>Finish <output id="paintName">Mirror</output></h4>
+          <div class="swatches" id="paints" role="radiogroup" aria-label="Finish">
+            <button class="sw on" role="radio" aria-checked="true" data-color="#e6e9ee" data-name="Mirror" style="--sw:#e6e9ee"></button>
+            <button class="sw" role="radio" aria-checked="false" data-color="#3b3f46" data-name="Graphite" style="--sw:#3b3f46"></button>
+            <button class="sw" role="radio" aria-checked="false" data-color="#f4f5f7" data-name="Pearl" style="--sw:#f4f5f7"></button>
+            <button class="sw" role="radio" aria-checked="false" data-color="#0e0f12" data-name="Obsidian" style="--sw:#0e0f12"></button>
+            <button class="sw" role="radio" aria-checked="false" data-color="#9aa1ab" data-name="Steel" style="--sw:#9aa1ab"></button>
+          </div>
+        </div>
+
+        <div class="cfg-group">
+          <h4>Surface <output id="surfName">Polished</output></h4>
+          <div class="seg" id="surfaces" role="radiogroup" aria-label="Surface">
+            <button class="seg-b on" role="radio" aria-checked="true" data-rough="0.1" data-name="Polished">Polished</button>
+            <button class="seg-b" role="radio" aria-checked="false" data-rough="0.32" data-name="Satin">Satin</button>
+            <button class="seg-b" role="radio" aria-checked="false" data-rough="0.52" data-name="Brushed">Brushed</button>
+          </div>
+        </div>
+
+        <div class="cfg-total">
+          <div>
+            <span>Your configuration</span>
+            <b id="cfgSummary">One · Mirror · Polished</b>
+          </div>
+          <a class="btn" href="#reserve" data-magnet="0.3"><span>Reserve</span><svg width="18" height="18"><use href="#ic-arrow"></use></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 08 Sound ═══════════ -->
+  <section class="sound veil-r" id="sound" data-stage="sound">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label" data-reveal=""><i class="dot"></i> Sound signature</p>
+        <h2 class="h2 m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">One</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">curve.</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">Three</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">moods.</span></span></h2>
+        <p class="sub" data-reveal="" data-d="1">Switch the voicing from the app or the side button. Watch the curve respond, and the floor pulse with it.</p>
+      </div>
+
+      <div class="snd in" data-reveal="">
+        <div class="seg" id="modes" role="tablist">
+          <button class="seg-b mode" role="tab" aria-selected="false" data-mode="warm">Warm</button>
+          <button class="seg-b mode on" role="tab" aria-selected="true" data-mode="flat">Neutral</button>
+          <button class="seg-b mode" role="tab" aria-selected="false" data-mode="bright">Bright</button>
+        </div>
+
+        <figure class="graph in">
+          <svg viewBox="0 0 800 320" role="img" aria-label="Frequency response curves">
+            <g stroke="rgba(255,255,255,.08)">
+              <path d="M40 40 H780 M40 100 H780 M40 160 H780 M40 220 H780 M40 280 H780"></path>
+              <path d="M40 40 V280 M190 40 V280 M340 40 V280 M490 40 V280 M640 40 V280 M780 40 V280"></path>
+            </g>
+            <g fill="rgba(232,234,237,.5)" font-size="12" text-anchor="middle">
+              <text x="40" y="304">20</text><text x="190" y="304">100</text><text x="340" y="304">1k</text>
+              <text x="490" y="304">5k</text><text x="640" y="304">10k</text><text x="780" y="304">20k Hz</text>
+            </g>
+            <path class="curve" data-c="warm" pathLength="1" d="M40 170 C100 120 150 120 200 140 S320 170 400 160 S560 190 640 210 S740 250 780 262" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"></path>
+            <path class="curve on" data-c="flat" pathLength="1" d="M40 160 C120 150 180 158 240 160 S380 158 460 160 S620 150 700 160 S760 190 780 215" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"></path>
+            <path class="curve" data-c="bright" pathLength="1" d="M40 200 C100 190 170 180 230 168 S360 150 440 130 S600 80 680 70 S750 100 780 150" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"></path>
+            <circle class="probe" r="6" cx="400" cy="160" fill="#fff"></circle>
+          </svg>
+          <figcaption>Frequency response measured on a head-and-torso simulator · vertical axis ±12 dB</figcaption>
+        </figure>
+
+        <canvas id="viz" width="900" height="140" aria-label="Level meter"></canvas>
+
+        <div class="snd-notes">
+          <p><b>Warm</b>Lifts the low end by about four decibels and softens the top. For evenings and slow records.</p>
+          <p><b>Neutral</b>The factory reference. For editing, mixing and attentive listening.</p>
+          <p><b>Bright</b>Opens the treble a little so fine detail steps forward. For podcasts and live takes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 09 Sessions ═══════════ -->
+  <section class="sessions" id="sessions" data-stage="sessions">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label in" data-reveal=""><i class="dot"></i> Listening sessions</p>
+        <h2 class="h2 m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">Six</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">tracks</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">to</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">test</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.22s;">them</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.275s;">with.</span></span></h2>
+        <p class="sub" data-reveal="" data-d="1">Chosen because they expose differences: depth of bass, clarity of the midrange, the softness of the top end. Every cover is drawn by code, live, in your browser.</p>
+      </div>
+      <div class="covers">
+        <figure class="cover" data-reveal="" data-d="1"><canvas data-cover="0" width="560" height="560"></canvas><figcaption><b>Night Balcony</b><span>Quiet jazz · 6:42</span></figcaption></figure>
+        <figure class="cover" data-reveal="" data-d="2"><canvas data-cover="1" width="560" height="560"></canvas><figcaption><b>3 A.M. Pulse</b><span>Deep electronic · 8:10</span></figcaption></figure>
+        <figure class="cover" data-reveal="" data-d="3"><canvas data-cover="2" width="560" height="560"></canvas><figcaption><b>Echo Room</b><span>Ambient · 11:25</span></figcaption></figure>
+        <figure class="cover" data-reveal="" data-d="1"><canvas data-cover="3" width="560" height="560"></canvas><figcaption><b>Iron Fields</b><span>Soft industrial · 5:03</span></figcaption></figure>
+        <figure class="cover" data-reveal="" data-d="2"><canvas data-cover="4" width="560" height="560"></canvas><figcaption><b>After the Rain</b><span>Modern classical · 7:48</span></figcaption></figure>
+        <figure class="cover" data-reveal="" data-d="3"><canvas data-cover="5" width="560" height="560"></canvas><figcaption><b>Quiet Dawn</b><span>Live recording · 9:31</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 10 Compare ═══════════ -->
+  <section class="compare veil-l" id="compare" data-stage="compare">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label" data-reveal=""><i class="dot"></i> Compare</p>
+        <h2 class="h2 m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">Which</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">one</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">is</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">yours?</span></span></h2>
+      </div>
+      <div class="tbl-wrap in" data-reveal="">
+        <table class="tbl">
+          <thead>
+            <tr><th></th><th>One</th><th>Studio</th><th>Air</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>Design</th><td>Closed, over-ear</td><td>Open-back</td><td>On-ear, foldable</td></tr>
+            <tr><th>Noise cancelling</th><td>42 dB adaptive</td><td>—</td><td>30 dB</td></tr>
+            <tr><th>Driver</th><td>40 mm beryllium</td><td>50 mm dynamic</td><td>32 mm titanium</td></tr>
+            <tr><th>Battery</th><td>48 h</td><td>36 h</td><td>60 h</td></tr>
+            <tr><th>Weight</th><td>285 g</td><td>310 g</td><td>198 g</td></tr>
+            <tr><th>Connection</th><td>Bluetooth 5.4 + USB-C</td><td>4.4 mm wired + Bluetooth</td><td>Bluetooth 5.4</td></tr>
+            <tr><th>Best for</th><td>Travel and office</td><td>Studio and home</td><td>Daily commute</td></tr>
+            <tr class="tr-price"><th>Price</th><td>$489</td><td>$549</td><td>$329</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 11 Voices ═══════════ -->
+  <section class="voices" id="voices" data-stage="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="label in" data-reveal=""><i class="dot"></i> Early listeners</p>
+        <h2 class="h2 m-split in" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">Three</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">pairs</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">of</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">ears.</span></span></h2>
+        <p class="sub" data-reveal="" data-d="1">Sample feedback, written for this fictional brand.</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote" data-reveal="" data-d="1">
+          <span class="qnum">“</span>
+          <p>On the first morning train the rumble of the wheels vanished. What stayed was the cello, as if it were playing in the next seat.</p>
+          <footer>
+            <svg class="avatar" width="44" height="44" viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#2a2e35"></circle><text x="22" y="28" text-anchor="middle" fill="#fff" font-size="16" font-weight="600">LM</text></svg>
+            <div><b>Layla Moore</b><span>Mixing engineer</span></div>
+            <span class="stars"><svg width="13" height="13"><use href="#ic-star"></use></svg><svg width="13" height="13"><use href="#ic-star"></use></svg><svg width="13" height="13"><use href="#ic-star"></use></svg><svg width="13" height="13"><use href="#ic-star"></use></svg><svg width="13" height="13"><use href="#ic-star"></use></svg></span>
+          </footer>
+        </blockquote>
+        <blockquote class="quote" data-reveal="" data-d="2">
+          <span class="qnum">“</span>
+          <p>I edited for five hours straight and only noticed them on my head when I took them off to make tea. That has never happened before.</p>
+          <footer>
+            <svg class="avatar" width="44" height="44" viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#3b3f46"></circle><text x="22" y="28" text-anchor="middle" fill="#fff" font-size="16" font-weight="600">KS</text></svg>
+            <div><b>Karim Sayed</b><span>Film editor</span></div>
+            <span class="stars"><svg width="13" height="13"><use href="#ic-star"></use></svg><svg width="13" height="13"><use href="#ic-star"></use></svg><svg width="13" height="13"><use href="#ic-star"></use></svg><svg width="13" height="13"><use href="#ic-star"></use></svg><svg width="13" height="13"><use href="#ic-star"></use></svg></span>
+          </footer>
+        </blockquote>
+        <blockquote class="quote" data-reveal="" data-d="3">
+          <span class="qnum">“</span>
+          <p>I know these recordings by heart, and still the Studio revealed an instrument in the background I had missed for ten years.</p>
+          <footer>
+            <svg class="avatar" width="44" height="44" viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#575c66"></circle><text x="22" y="28" text-anchor="middle" fill="#fff" font-size="16" font-weight="600">RH</text></svg>
+            <div><b>Ryan Hale</b><span>Session guitarist</span></div>
+            <span class="stars"><svg width="13" height="13"><use href="#ic-star"></use></svg><svg width="13" height="13"><use href="#ic-star"></use></svg><svg width="13" height="13"><use href="#ic-star"></use></svg><svg width="13" height="13"><use href="#ic-star"></use></svg><svg width="13" height="13"><use href="#ic-star"></use></svg></span>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 12 FAQ ═══════════ -->
+  <section class="faq veil-r" id="faq" data-stage="faq">
+    <div class="wrap">
+      <div class="faq-col">
+        <p class="label" data-reveal=""><i class="dot"></i> Questions</p>
+        <h2 class="h2 m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">Before</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">you</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">ask.</span></span></h2>
+        <div class="acc">
+          <details class="qa" data-reveal="">
+            <summary><span>Does noise cancelling work without Bluetooth?</span><svg width="20" height="20"><use href="#ic-plus"></use></svg></summary>
+            <div class="qa-body"><p>Yes. Cancelling runs on the onboard processor alone, and you can listen over the cable even when the battery is empty.</p></div>
+          </details>
+          <details class="qa" data-reveal="">
+            <summary><span>How long do the pads last, and how do I replace them?</span><svg width="20" height="20"><use href="#ic-plus"></use></svg></summary>
+            <div class="qa-body"><p>About three years of daily use. They twist off and a new pair clicks on with magnets. No tools required.</p></div>
+          </details>
+          <details class="qa" data-reveal="">
+            <summary><span>Do they fit glasses and larger heads?</span><svg width="20" height="20"><use href="#ic-plus"></use></svg></summary>
+            <div class="qa-body"><p>The pads have a side channel that clears glasses frames, and the band extends by 28 mm on each side.</p></div>
+          </details>
+          <details class="qa" data-reveal="">
+            <summary><span>What comes in the box?</span><svg width="20" height="20"><use href="#ic-plus"></use></svg></summary>
+            <div class="qa-body"><p>The headphones, a padded hard case, a USB-C cable, a 3.5 mm audio cable, an airline adapter and a spare set of pads.</p></div>
+          </details>
+          <details class="qa" data-reveal="">
+            <summary><span>When do orders ship?</span><svg width="20" height="20"><use href="#ic-plus"></use></svg></summary>
+            <div class="qa-body"><p>The first edition is limited and ships in reservation order. This site is a design exercise for a fictional brand, so nothing actually ships.</p></div>
+          </details>
+          <details class="qa" data-reveal="">
+            <summary><span>Is there a warranty?</span><svg width="20" height="20"><use href="#ic-plus"></use></svg></summary>
+            <div class="qa-body"><p>Five years on the electronics and a lifetime guarantee on the metal shell against manufacturing defects.</p></div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 13 Reserve ═══════════ -->
+  <section class="reserve" id="reserve" data-stage="cta">
+    <div class="wrap reserve-in">
+      <p class="label" data-reveal=""><i class="dot"></i> First edition</p>
+      <h2 class="display sm m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">Start</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">listening</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">properly.</span></span></h2>
+      <p class="lead in" data-reveal="" data-d="1">Leave your email and you will be among the first to hear. One message, on the day reservations open.</p>
+      <form class="rsv in" id="rsv" data-reveal="" data-d="2" novalidate="">
+        <label class="fld">
+          <span>Email address</span>
+          <input type="email" id="email" placeholder="name@example.com" autocomplete="email" required="" style="">
+        </label>
+        <label class="fld">
+          <span>Model</span>
+          <select id="model">
+            <option>One — $489</option>
+            <option>Studio — $549</option>
+            <option>Air — $329</option>
+          </select>
+        </label>
+        <button class="btn" type="submit" data-magnet="0.3"><span>Join the list</span><svg width="18" height="18"><use href="#ic-arrow"></use></svg></button>
+        <p class="fine" id="rsvMsg" role="status">Demo form: your address is not sent anywhere.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="foot" data-stage="foot">
+    <div class="wrap foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#hero"><svg width="30" height="30"><use href="#logo-mark"></use></svg><span>AURELIS</span></a>
+        <p>A fictional headphone brand. Every pixel of this site, including the 3D form and the covers, is generated by code.</p>
+        <div class="social">
+          <a href="#hero" aria-label="Instagram"><svg width="20" height="20"><use href="#ic-ig"></use></svg></a>
+          <a href="#hero" aria-label="YouTube"><svg width="20" height="20"><use href="#ic-yt"></use></svg></a>
+          <a href="#hero" aria-label="X"><svg width="20" height="20"><use href="#ic-x"></use></svg></a>
+          <a href="#hero" aria-label="LinkedIn"><svg width="20" height="20"><use href="#ic-in"></use></svg></a>
+        </div>
+      </div>
+      <nav class="foot-col" aria-label="Products">
+        <h5>Products</h5>
+        <a href="#lineup" class="ul">One</a>
+        <a href="#lineup" class="ul">Studio</a>
+        <a href="#lineup" class="ul">Air</a>
+        <a href="#config" class="ul">Configurator</a>
+      </nav>
+      <nav class="foot-col" aria-label="Company">
+        <h5>Company</h5>
+        <a href="#manifesto" class="ul">Philosophy</a>
+        <a href="#craft" class="ul">Craft</a>
+        <a href="#sound" class="ul">Sound signature</a>
+        <a href="#faq" class="ul">FAQ</a>
+      </nav>
+      <nav class="foot-col" aria-label="Support">
+        <h5>Support</h5>
+        <a href="#faq" class="ul">Warranty</a>
+        <a href="#faq" class="ul">Spare parts</a>
+        <a href="#reserve" class="ul">Reservations</a>
+        <a href="#hero" class="ul">Back to top</a>
+      </nav>
+    </div>
+    <div class="foot-mark" aria-hidden="true">AURELIS</div>
+    <div class="wrap foot-legal">
+      <span>© 2027 AURELIS. A fictional brand for demonstration.</span>
+      <span>Built with three.js, SVG and canvas.</span>
+    </div>
+  </footer>
+
+</main>
+
+<noscript><style>[data-reveal],.m-split .m-c{opacity:1!important;transform:none!important}.curtain{display:none}</style></noscript>
+
+<script src="assets/engine.js"></script>
+<script src="assets/motion.js"></script>
+<script src="js/main.js"></script><div class="m-cur"></div><div class="m-cur2" style="transform: translate(700px, 430px);"></div><div class="m-grain"></div>
+<script type="module" src="js/boot.js"></script>
+
+
+</body></html>

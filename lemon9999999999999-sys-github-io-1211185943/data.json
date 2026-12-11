@@ -1,0 +1,2850 @@
+{
+ "url": "https://lemon9999999999999-sys.github.io/aurelis-headphones/",
+ "scannedAt": "2026-12-11 19:00",
+ "loadSeconds": 3.5,
+ "meta": {
+  "url": "https://lemon9999999999999-sys.github.io/aurelis-headphones/",
+  "title": "AURELIS — Silence, engineered.",
+  "desc": "AURELIS makes wireless headphones with adaptive noise cancelling, drivers tuned by ear, and a shell machined from one block of aluminium.",
+  "lang": "en",
+  "dir": "ltr",
+  "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+  "og": [],
+  "charset": "UTF-8",
+  "nodes": 1083,
+  "visible": 903
+ },
+ "structure": [
+  {
+   "tag": "canvas",
+   "id": "gl",
+   "cls": "gl-bg",
+   "role": "",
+   "h": 900,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "100%",
+   "grid": "",
+   "flex": "",
+   "text": "",
+   "depth": 0,
+   "children": 0
+  },
+  {
+   "tag": "div",
+   "id": "curtain",
+   "cls": "curtain",
+   "role": "",
+   "h": 900,
+   "w": 1440,
+   "top": 0,
+   "display": "grid",
+   "position": "fixed",
+   "bg": "#0d0f12",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "1440px",
+   "flex": "",
+   "text": "AURELIS",
+   "depth": 0,
+   "children": 1
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "curtain-in",
+   "role": "",
+   "h": 104,
+   "w": 140,
+   "top": 398,
+   "display": "grid",
+   "position": "static",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "140px",
+   "flex": "",
+   "text": "AURELIS",
+   "depth": 1,
+   "children": 3
+  },
+  {
+   "tag": "header",
+   "id": "top",
+   "cls": "top",
+   "role": "",
+   "h": 78,
+   "w": 1440,
+   "top": 0,
+   "display": "flex",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "",
+   "pad": "20px 86.4px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "row / space-between / center / gap 32px",
+   "text": "AURELIS Philosophy Anatomy Models Craft Configure Sound FAQ Reserve",
+   "depth": 0,
+   "children": 4
+  },
+  {
+   "tag": "main",
+   "id": "",
+   "cls": "content",
+   "role": "",
+   "h": 21573,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "AURELIS ONE · FIRST EDITION 2027 Silence, engineered. Wireless headphones that dissolve the noise around you a",
+   "depth": 0,
+   "children": 16
+  },
+  {
+   "tag": "section",
+   "id": "hero",
+   "cls": "hero",
+   "role": "",
+   "h": 900,
+   "w": 1440,
+   "top": 0,
+   "display": "flex",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "130px 0px 90px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "row / normal / center / gap normal",
+   "text": "AURELIS ONE · FIRST EDITION 2027 Silence, engineered. Wireless headphones that dissolve the noise around you a",
+   "depth": 1,
+   "children": 3
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "band",
+   "role": "",
+   "h": 64,
+   "w": 1440,
+   "top": 900,
+   "display": "flex",
+   "position": "relative",
+   "bg": "#0d0f12 @0.78",
+   "bgImage": "",
+   "pad": "20.8px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "row / normal / normal / gap normal",
+   "text": "ADAPTIVE NOISE CANCELLING SPATIAL AUDIO WITH HEAD TRACKING 48-HOUR BATTERY MACHINED ALUMINIUM EIGHT-MICROPHONE",
+   "depth": 1,
+   "children": 2
+  },
+  {
+   "tag": "section",
+   "id": "manifesto",
+   "cls": "manifesto veil-r",
+   "role": "",
+   "h": 1098,
+   "w": 1440,
+   "top": 964,
+   "display": "grid",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "162px 0px",
+   "maxW": "none",
+   "grid": "1440px",
+   "flex": "",
+   "text": "PHILOSOPHY The best headphones are the ones you forget you are wearing. So we engineered every gram to disappe",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "anatomy",
+   "cls": "anatomy",
+   "role": "",
+   "h": 4680,
+   "w": 1440,
+   "top": 2062,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "ANATOMY Inside the driver. 01 HOUSING 02 DIAPHRAGM 03 MAGNET 04 FRAME 01 One block, three passes The housing i",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "numbers",
+   "cls": "numbers veil-l",
+   "role": "",
+   "h": 1189,
+   "w": 1440,
+   "top": 6742,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "162px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "BY THE NUMBERS Measured, not claimed. 0 h BATTERY Continuous playback with noise cancelling on. Ten minutes on",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "lineup",
+   "cls": "lineup",
+   "role": "",
+   "h": 1265,
+   "w": 1440,
+   "top": 7931,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "162px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "THE RANGE Three ways to listen. Each model has its own character. Choose the one that fits your room, your com",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "band band-big",
+   "role": "",
+   "h": 214,
+   "w": 1440,
+   "top": 9196,
+   "display": "flex",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "38.4px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "row / normal / normal / gap normal",
+   "text": "AURELIS LISTEN CLOSER AURELIS LISTEN CLOSER AURELIS LISTEN CLOSER AURELIS LISTEN CLOSER",
+   "depth": 1,
+   "children": 2
+  },
+  {
+   "tag": "section",
+   "id": "craft",
+   "cls": "craft",
+   "role": "",
+   "h": 3780,
+   "w": 1440,
+   "top": 9410,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "linear-gradient(rgba(0, 0, 0, 0), rgba(13, 15, 18, 0.86) 8%, rgba(13, 15, 18, 0.86) 92%, rgba(0, 0, 0, 0))",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "CRAFT Six materials. No shortcuts. Every material is chosen for what it does to the sound and to the hand, nev",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "config",
+   "cls": "config veil-l",
+   "role": "",
+   "h": 935,
+   "w": 1440,
+   "top": 13190,
+   "display": "grid",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "162px 0px",
+   "maxW": "none",
+   "grid": "1440px",
+   "flex": "",
+   "text": "CONFIGURE Choose your finish. Try each finish on the live form beside you. The same treatments ship on the hea",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "sound",
+   "cls": "sound veil-r",
+   "role": "",
+   "h": 1290,
+   "w": 1440,
+   "top": 14125,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "162px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "SOUND SIGNATURE One curve. Three moods. Switch the voicing from the app or the side button. Watch the curve re",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "sessions",
+   "cls": "sessions",
+   "role": "",
+   "h": 1646,
+   "w": 1440,
+   "top": 15414,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "162px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "LISTENING SESSIONS Six tracks to test them with. Chosen because they expose differences: depth of bass, clarit",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "compare",
+   "cls": "compare veil-l",
+   "role": "",
+   "h": 1167,
+   "w": 1440,
+   "top": 17060,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "162px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "COMPARE Which one is yours? One Studio Air Design Closed, over-ear Open-back On-ear, foldable Noise cancelling",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "voices",
+   "cls": "voices",
+   "role": "",
+   "h": 858,
+   "w": 1440,
+   "top": 18227,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "162px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "EARLY LISTENERS Three pairs of ears. Sample feedback, written for this fictional brand. “ On the first morning",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "faq",
+   "cls": "faq veil-r",
+   "role": "",
+   "h": 900,
+   "w": 1440,
+   "top": 19085,
+   "display": "grid",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "162px 0px",
+   "maxW": "none",
+   "grid": "1440px",
+   "flex": "",
+   "text": "QUESTIONS Before you ask. Does noise cancelling work without Bluetooth? How long do the pads last, and how do ",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "reserve",
+   "cls": "reserve",
+   "role": "",
+   "h": 1027,
+   "w": 1440,
+   "top": 19985,
+   "display": "grid",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "linear-gradient(rgba(0, 0, 0, 0) 0%, rgba(13, 15, 18, 0.6) 40%, rgba(13, 15, 18, 0.92))",
+   "pad": "414px 0px 108px",
+   "maxW": "none",
+   "grid": "1440px",
+   "flex": "",
+   "text": "FIRST EDITION Start listening properly. Leave your email and you will be among the first to hear. One message,",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "footer",
+   "id": "",
+   "cls": "foot",
+   "role": "",
+   "h": 561,
+   "w": 1440,
+   "top": 21011,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "linear-gradient(rgba(13, 15, 18, 0.92), rgb(10, 11, 13) 18%)",
+   "pad": "88px 0px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "AURELIS A fictional headphone brand. Every pixel of this site, including the 3D form and the covers, is genera",
+   "depth": 1,
+   "children": 3
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "m-cur",
+   "role": "",
+   "h": 7,
+   "w": 7,
+   "top": 0,
+   "display": "block",
+   "position": "fixed",
+   "bg": "#ffffff",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "",
+   "depth": 0,
+   "children": 0
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "m-cur2",
+   "role": "",
+   "h": 40,
+   "w": 40,
+   "top": 430,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "",
+   "depth": 0,
+   "children": 0
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "m-grain",
+   "role": "",
+   "h": 1980,
+   "w": 3168,
+   "top": -535,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequenc",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "",
+   "depth": 0,
+   "children": 0
+  }
+ ],
+ "landmarks": [
+  "header: 4",
+  "nav: 4",
+  "main: 1",
+  "section: 13",
+  "article: 16",
+  "aside: 1",
+  "footer: 4",
+  "form: 1"
+ ],
+ "design": {
+  "background": [
+   {
+    "v": "#ffffff",
+    "n": 28
+   },
+   {
+    "v": "#0d0f12",
+    "n": 3
+   },
+   {
+    "v": "#ffffff @0.05",
+    "n": 2
+   },
+   {
+    "v": "#ffffff @0.06",
+    "n": 2
+   },
+   {
+    "v": "#0d0f12 @0.78",
+    "n": 1
+   },
+   {
+    "v": "#e6e9ee",
+    "n": 1
+   },
+   {
+    "v": "#3b3f46",
+    "n": 1
+   },
+   {
+    "v": "#f4f5f7",
+    "n": 1
+   },
+   {
+    "v": "#0e0f12",
+    "n": 1
+   },
+   {
+    "v": "#9aa1ab",
+    "n": 1
+   }
+  ],
+  "text": [
+   {
+    "v": "#ffffff",
+    "n": 276
+   },
+   {
+    "v": "#e8eaed",
+    "n": 193
+   },
+   {
+    "v": "#e8eaed @0.58",
+    "n": 126
+   },
+   {
+    "v": "#0d0f12",
+    "n": 10
+   },
+   {
+    "v": "#ffffff @0.12",
+    "n": 4
+   },
+   {
+    "v": "#e8eaed @0.16",
+    "n": 4
+   },
+   {
+    "v": "#000000",
+    "n": 1
+   },
+   {
+    "v": "#e8eaed @0.07",
+    "n": 1
+   }
+  ],
+  "border": [
+   {
+    "v": "#ffffff @0.1 1px solid",
+    "n": 33
+   },
+   {
+    "v": "#ffffff @0.8 1px solid",
+    "n": 1
+   }
+  ],
+  "fontFamilies": [
+   {
+    "v": "Inter",
+    "n": 453
+   },
+   {
+    "v": "Syne",
+    "n": 161
+   },
+   {
+    "v": "Times New Roman",
+    "n": 1
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "18px",
+    "n": 117
+   },
+   {
+    "v": "14.4px",
+    "n": 65
+   },
+   {
+    "v": "74.88px",
+    "n": 63
+   },
+   {
+    "v": "37.44px",
+    "n": 44
+   },
+   {
+    "v": "12.48px",
+    "n": 42
+   },
+   {
+    "v": "13.76px",
+    "n": 41
+   },
+   {
+    "v": "12.8px",
+    "n": 23
+   },
+   {
+    "v": "11.52px",
+    "n": 21
+   },
+   {
+    "v": "12px",
+    "n": 18
+   },
+   {
+    "v": "14.72px",
+    "n": 18
+   },
+   {
+    "v": "63.36px",
+    "n": 16
+   },
+   {
+    "v": "28.8px",
+    "n": 12
+   },
+   {
+    "v": "16.64px",
+    "n": 12
+   },
+   {
+    "v": "11.2px",
+    "n": 10
+   },
+   {
+    "v": "57.6px",
+    "n": 10
+   },
+   {
+    "v": "144px",
+    "n": 10
+   }
+  ],
+  "fontWeights": [
+   {
+    "v": "400",
+    "n": 313
+   },
+   {
+    "v": "700",
+    "n": 118
+   },
+   {
+    "v": "500",
+    "n": 100
+   },
+   {
+    "v": "600",
+    "n": 43
+   },
+   {
+    "v": "800",
+    "n": 37
+   },
+   {
+    "v": "300",
+    "n": 4
+   }
+  ],
+  "lineHeights": [
+   {
+    "v": "28.8px",
+    "n": 114
+   },
+   {
+    "v": "23.04px",
+    "n": 65
+   },
+   {
+    "v": "70.3872px",
+    "n": 63
+   },
+   {
+    "v": "52.416px",
+    "n": 44
+   },
+   {
+    "v": "19.968px",
+    "n": 42
+   },
+   {
+    "v": "22.016px",
+    "n": 41
+   },
+   {
+    "v": "18.432px",
+    "n": 23
+   },
+   {
+    "v": "20.48px",
+    "n": 23
+   }
+  ],
+  "letterSpacing": [
+   {
+    "v": "-2.6208px",
+    "n": 63
+   },
+   {
+    "v": "-0.3744px",
+    "n": 44
+   },
+   {
+    "v": "-2.2176px",
+    "n": 16
+   },
+   {
+    "v": "1.68px",
+    "n": 15
+   },
+   {
+    "v": "2.048px",
+    "n": 14
+   },
+   {
+    "v": "1.6128px",
+    "n": 13
+   }
+  ],
+  "radius": [
+   {
+    "v": "50%",
+    "n": 32
+   },
+   {
+    "v": "999px",
+    "n": 13
+   },
+   {
+    "v": "28px",
+    "n": 10
+   },
+   {
+    "v": "20px",
+    "n": 6
+   },
+   {
+    "v": "22px",
+    "n": 6
+   },
+   {
+    "v": "14px",
+    "n": 2
+   },
+   {
+    "v": "12px",
+    "n": 1
+   }
+  ],
+  "shadows": [
+   {
+    "v": "rgba(0, 0, 0, 0) 0px 0px 0px 12px",
+    "n": 13
+   },
+   {
+    "v": "rgba(0, 0, 0, 0.7) 0px 24px 60px -24px, rgba(255, 255, 255, 0.05) 0px 1px 0px 0px inset",
+    "n": 10
+   },
+   {
+    "v": "rgba(0, 0, 0, 0.8) 0px 24px 60px -24px",
+    "n": 6
+   },
+   {
+    "v": "rgba(255, 255, 255, 0.2) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.3) 0px -10px 16px 0px inse",
+    "n": 5
+   },
+   {
+    "v": "rgba(255, 255, 255, 0.1) 0px 0px 0px 1px inset",
+    "n": 4
+   },
+   {
+    "v": "rgba(255, 255, 255, 0.28) 0px 0px 0px 1px inset",
+    "n": 1
+   }
+  ],
+  "gaps": [
+   {
+    "v": "16px",
+    "n": 14
+   },
+   {
+    "v": "9.6px",
+    "n": 10
+   },
+   {
+    "v": "41.6px",
+    "n": 8
+   },
+   {
+    "v": "1.6px",
+    "n": 6
+   },
+   {
+    "v": "11.2px",
+    "n": 5
+   },
+   {
+    "v": "2px",
+    "n": 5
+   },
+   {
+    "v": "11.776px",
+    "n": 4
+   },
+   {
+    "v": "12.8px",
+    "n": 3
+   },
+   {
+    "v": "3.2px",
+    "n": 3
+   },
+   {
+    "v": "28.8px",
+    "n": 3
+   }
+  ],
+  "paddings": [
+   {
+    "v": "16.8px 17.6px",
+    "n": 36
+   },
+   {
+    "v": "0px 0px 7.488px",
+    "n": 28
+   },
+   {
+    "v": "0px 86.4px",
+    "n": 14
+   },
+   {
+    "v": "7.2px 0px",
+    "n": 12
+   },
+   {
+    "v": "162px 0px",
+    "n": 9
+   },
+   {
+    "v": "9.6px 0px",
+    "n": 9
+   },
+   {
+    "v": "20.8px 0px",
+    "n": 7
+   },
+   {
+    "v": "0px 0px 6.336px",
+    "n": 7
+   },
+   {
+    "v": "16px 16px 24px",
+    "n": 6
+   },
+   {
+    "v": "8.256px 20.64px",
+    "n": 6
+   },
+   {
+    "v": "16px 3.2px 0px",
+    "n": 6
+   },
+   {
+    "v": "0px 0px 22.4px",
+    "n": 6
+   }
+  ],
+  "bodyBg": "#0d0f12",
+  "bodyColor": "#e8eaed",
+  "bodyFont": "Inter, system-ui, sans-serif",
+  "scrollBehavior": "auto",
+  "pageHeight": 21573
+ },
+ "cssVars": {
+  "--p": "0",
+  "--ease": "cubic-bezier(.16, 1, .3, 1)",
+  "--bg": "#0d0f12",
+  "--bg2": "#1a1d22",
+  "--card": "#15181c",
+  "--ink": "#e8eaed",
+  "--white": "#ffffff",
+  "--mute": "rgba(232, 234, 237, .58)",
+  "--line": "rgba(255, 255, 255, .1)",
+  "--pad": "clamp(22px, 6vw, 96px)",
+  "--radius": "28px",
+  "--spring": "cubic-bezier(.22, 1, .36, 1)"
+ },
+ "containers": [
+  {
+   "v": "1440px",
+   "n": 40
+  },
+  {
+   "v": "314px",
+   "n": 24
+  },
+  {
+   "v": "700px",
+   "n": 21
+  },
+  {
+   "v": "403px",
+   "n": 18
+  },
+  {
+   "v": "411px",
+   "n": 13
+  },
+  {
+   "v": "346px",
+   "n": 12
+  },
+  {
+   "v": "674px",
+   "n": 7
+  },
+  {
+   "v": "480px",
+   "n": 6
+  }
+ ],
+ "components": {
+  "buttons": [
+   {
+    "text": "Reserve",
+    "bg": "#ffffff",
+    "color": "#0d0f12",
+    "border": "بلا",
+    "radius": "999px",
+    "pad": "8.528px 15.744px",
+    "font": "13.12px/600",
+    "shadow": "بلا",
+    "size": "110×38",
+    "transition": "transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), color 0.3s",
+    "cursor": "none",
+    "display": "flex"
+   },
+   {
+    "text": "Explore the range",
+    "bg": "#ffffff",
+    "color": "#0d0f12",
+    "border": "بلا",
+    "radius": "999px",
+    "pad": "14.72px 26.496px",
+    "font": "14.72px/600",
+    "shadow": "بلا",
+    "size": "208×53",
+    "transition": "transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), color 0.3s",
+    "cursor": "none",
+    "display": "flex"
+   },
+   {
+    "text": "See inside",
+    "bg": "",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "999px",
+    "pad": "14.72px 26.496px",
+    "font": "14.72px/600",
+    "shadow": "rgba(255, 255, 255, 0.28) 0px 0px 0px 1px inset",
+    "size": "126×53",
+    "transition": "transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), color 0.3s",
+    "cursor": "none",
+    "display": "flex"
+   },
+   {
+    "text": "",
+    "bg": "#e6e9ee",
+    "color": "#e8eaed",
+    "border": "بلا",
+    "radius": "50%",
+    "pad": "1px 6px",
+    "font": "18px/400",
+    "shadow": "rgba(255, 255, 255, 0.2) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.3) 0px",
+    "size": "48×48",
+    "transition": "transform 0.4s cubic-bezier(0.22, 1, 0.36, 1)",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "",
+    "bg": "#3b3f46",
+    "color": "#e8eaed",
+    "border": "بلا",
+    "radius": "50%",
+    "pad": "1px 6px",
+    "font": "18px/400",
+    "shadow": "rgba(255, 255, 255, 0.2) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.3) 0px",
+    "size": "48×48",
+    "transition": "transform 0.4s cubic-bezier(0.22, 1, 0.36, 1)",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "",
+    "bg": "#f4f5f7",
+    "color": "#e8eaed",
+    "border": "بلا",
+    "radius": "50%",
+    "pad": "1px 6px",
+    "font": "18px/400",
+    "shadow": "rgba(255, 255, 255, 0.2) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.3) 0px",
+    "size": "48×48",
+    "transition": "transform 0.4s cubic-bezier(0.22, 1, 0.36, 1)",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "",
+    "bg": "#0e0f12",
+    "color": "#e8eaed",
+    "border": "بلا",
+    "radius": "50%",
+    "pad": "1px 6px",
+    "font": "18px/400",
+    "shadow": "rgba(255, 255, 255, 0.2) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.3) 0px",
+    "size": "48×48",
+    "transition": "transform 0.4s cubic-bezier(0.22, 1, 0.36, 1)",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "",
+    "bg": "#9aa1ab",
+    "color": "#e8eaed",
+    "border": "بلا",
+    "radius": "50%",
+    "pad": "1px 6px",
+    "font": "18px/400",
+    "shadow": "rgba(255, 255, 255, 0.2) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.3) 0px",
+    "size": "48×48",
+    "transition": "transform 0.4s cubic-bezier(0.22, 1, 0.36, 1)",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "Polished",
+    "bg": "#ffffff",
+    "color": "#0d0f12",
+    "border": "بلا",
+    "radius": "999px",
+    "pad": "8.256px 20.64px",
+    "font": "13.76px/600",
+    "shadow": "بلا",
+    "size": "98×39",
+    "transition": "background 0.4s, color 0.4s",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "Satin",
+    "bg": "",
+    "color": "#e8eaed @0.58",
+    "border": "بلا",
+    "radius": "999px",
+    "pad": "8.256px 20.64px",
+    "font": "13.76px/400",
+    "shadow": "بلا",
+    "size": "74×39",
+    "transition": "background 0.4s, color 0.4s",
+    "cursor": "none",
+    "display": "block"
+   }
+  ],
+  "links": [
+   {
+    "text": "AURELIS",
+    "bg": "",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "14.4px/700",
+    "shadow": "بلا",
+    "size": "128×26",
+    "transition": "all",
+    "cursor": "none",
+    "display": "flex"
+   },
+   {
+    "text": "Philosophy",
+    "bg": "",
+    "color": "#e8eaed",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "13.76px/400",
+    "shadow": "بلا",
+    "size": "71×22",
+    "transition": "background-size 0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "Reserve",
+    "bg": "#ffffff",
+    "color": "#0d0f12",
+    "border": "بلا",
+    "radius": "999px",
+    "pad": "8.528px 15.744px",
+    "font": "13.12px/600",
+    "shadow": "بلا",
+    "size": "110×38",
+    "transition": "transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), color 0.3s",
+    "cursor": "none",
+    "display": "flex"
+   },
+   {
+    "text": "One",
+    "bg": "",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "14.4px/400",
+    "shadow": "بلا",
+    "size": "28×23",
+    "transition": "background-size 0.5s cubic-bezier(0.22, 1, 0.36, 1)",
+    "cursor": "none",
+    "display": "block"
+   }
+  ],
+  "inputs": [
+   {
+    "text": "",
+    "bg": "#ffffff @0.06",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "14px",
+    "pad": "14.4px 16px",
+    "font": "15.2px/400",
+    "shadow": "بلا",
+    "size": "429×53",
+    "transition": "background 0.3s, box-shadow 0.3s",
+    "cursor": "text",
+    "display": "block"
+   },
+   {
+    "text": "One — $489 Studio — $549 Air — $329",
+    "bg": "#ffffff @0.06",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "14px",
+    "pad": "14.4px 16px",
+    "font": "15.2px/400",
+    "shadow": "بلا",
+    "size": "306×50",
+    "transition": "background 0.3s, box-shadow 0.3s",
+    "cursor": "default",
+    "display": "block"
+   }
+  ],
+  "cards": [
+   {
+    "text": "01 One block, three passes The housing is ",
+    "bg": "",
+    "color": "#e8eaed",
+    "border": "بلا",
+    "radius": "28px",
+    "pad": "34.56px",
+    "font": "18px/400",
+    "shadow": "rgba(0, 0, 0, 0.7) 0px 24px 60px -24px, rgba(255, 255, 255, 0.05) 0px ",
+    "size": "480×366",
+    "transition": "all",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "04 A frame that flexes, never fatigues Spr",
+    "bg": "",
+    "color": "#e8eaed",
+    "border": "بلا",
+    "radius": "28px",
+    "pad": "34.56px",
+    "font": "18px/400",
+    "shadow": "rgba(0, 0, 0, 0.7) 0px 24px 60px -24px, rgba(255, 255, 255, 0.05) 0px ",
+    "size": "480×396",
+    "transition": "all",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "01 One $489 Closed-back with adaptive nois",
+    "bg": "",
+    "color": "#e8eaed",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "18px/400",
+    "shadow": "بلا",
+    "size": "1267×681",
+    "transition": "all",
+    "cursor": "none",
+    "display": "grid"
+   },
+   {
+    "text": "Aluminium 6063 Turned and anodised. It abs",
+    "bg": "",
+    "color": "#e8eaed",
+    "border": "بلا",
+    "radius": "28px",
+    "pad": "16px 16px 24px",
+    "font": "18px/400",
+    "shadow": "rgba(0, 0, 0, 0.7) 0px 24px 60px -24px, rgba(255, 255, 255, 0.05) 0px ",
+    "size": "346×471",
+    "transition": "transform 0.6s cubic-bezier(0.22, 1, 0.36, 1)",
+    "cursor": "none",
+    "display": "block"
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Silence, engineered.",
+    "size": "106.56px",
+    "weight": "800",
+    "color": "#ffffff",
+    "family": "Syne",
+    "lh": "98.0352px",
+    "spacing": "-3.7296px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "The best headphones are the ones you forget you are wearing. So we eng",
+    "size": "37.44px",
+    "weight": "500",
+    "color": "#ffffff",
+    "family": "Inter",
+    "lh": "52.416px",
+    "spacing": "-0.3744px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Weightless by design",
+    "size": "16px",
+    "weight": "600",
+    "color": "#ffffff",
+    "family": "Inter",
+    "lh": "25.6px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Matched pairs",
+    "size": "16px",
+    "weight": "600",
+    "color": "#ffffff",
+    "family": "Inter",
+    "lh": "25.6px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Built to be repaired",
+    "size": "16px",
+    "weight": "600",
+    "color": "#ffffff",
+    "family": "Inter",
+    "lh": "25.6px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "Inside the driver.",
+    "size": "63.36px",
+    "weight": "700",
+    "color": "#ffffff",
+    "family": "Syne",
+    "lh": "59.5584px",
+    "spacing": "-2.2176px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "One block, three passes",
+    "size": "28.8px",
+    "weight": "700",
+    "color": "#ffffff",
+    "family": "Syne",
+    "lh": "30.24px",
+    "spacing": "-0.864px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "A diaphragm that keeps up",
+    "size": "28.8px",
+    "weight": "700",
+    "color": "#ffffff",
+    "family": "Syne",
+    "lh": "30.24px",
+    "spacing": "-0.864px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Magnets in a ring",
+    "size": "28.8px",
+    "weight": "700",
+    "color": "#ffffff",
+    "family": "Syne",
+    "lh": "30.24px",
+    "spacing": "-0.864px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "A frame that flexes, never fatigues",
+    "size": "28.8px",
+    "weight": "700",
+    "color": "#ffffff",
+    "family": "Syne",
+    "lh": "30.24px",
+    "spacing": "-0.864px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "Measured, not claimed.",
+    "size": "74.88px",
+    "weight": "700",
+    "color": "#ffffff",
+    "family": "Syne",
+    "lh": "70.3872px",
+    "spacing": "-2.6208px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "BATTERY",
+    "size": "12px",
+    "weight": "500",
+    "color": "#e8eaed @0.58",
+    "family": "Inter",
+    "lh": "19.2px",
+    "spacing": "1.68px",
+    "transform": "uppercase"
+   },
+   {
+    "tag": "h3",
+    "text": "NOISE REDUCTION",
+    "size": "12px",
+    "weight": "500",
+    "color": "#e8eaed @0.58",
+    "family": "Inter",
+    "lh": "19.2px",
+    "spacing": "1.68px",
+    "transform": "uppercase"
+   },
+   {
+    "tag": "h3",
+    "text": "MICROPHONE ARRAY",
+    "size": "12px",
+    "weight": "500",
+    "color": "#e8eaed @0.58",
+    "family": "Inter",
+    "lh": "19.2px",
+    "spacing": "1.68px",
+    "transform": "uppercase"
+   }
+  ]
+ },
+ "header": {
+  "position": "fixed",
+  "height": 78,
+  "bg": "",
+  "blur": "بلا",
+  "zIndex": "50",
+  "shadow": "بلا",
+  "border": "0px",
+  "transition": "transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.4s",
+  "items": [
+   "AURELIS",
+   "Philosophy",
+   "Anatomy",
+   "Models",
+   "Craft",
+   "Configure",
+   "Sound",
+   "FAQ",
+   "Reserve"
+  ]
+ },
+ "media": {
+  "images": [],
+  "svgInline": 69,
+  "videos": [],
+  "canvas": [
+   {
+    "size": "1440×900",
+    "webgl": true
+   },
+   {
+    "size": "900×140",
+    "webgl": false
+   },
+   {
+    "size": "560×560",
+    "webgl": false
+   },
+   {
+    "size": "560×560",
+    "webgl": false
+   },
+   {
+    "size": "560×560",
+    "webgl": false
+   },
+   {
+    "size": "560×560",
+    "webgl": false
+   },
+   {
+    "size": "560×560",
+    "webgl": false
+   },
+   {
+    "size": "560×560",
+    "webgl": false
+   }
+  ],
+  "iframes": [],
+  "bgImages": [
+   "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' ba"
+  ]
+ },
+ "motion": {
+  "keyframes": [
+   {
+    "name": "m-run",
+    "steps": [
+     "100% { transform: translateX(-100%) }"
+    ]
+   },
+   {
+    "name": "m-grain",
+    "steps": [
+     "0% { transform: translate(0px, 0px) }",
+     "50% { transform: translate(-2%, 1.5%) }",
+     "100% { transform: translate(1.5%, -1%) }"
+    ]
+   },
+   {
+    "name": "ping",
+    "steps": [
+     "0% { box-shadow: rgba(255, 255, 255, 0.5) 0px 0px 0px 0px }",
+     "70%, 100% { box-shadow: rgba(255, 255, 255, 0) 0px 0px 0px 12px }"
+    ]
+   },
+   {
+    "name": "spin",
+    "steps": [
+     "100% { transform: rotate(360deg) }"
+    ]
+   },
+   {
+    "name": "load",
+    "steps": [
+     "0% { transform: scaleX(0) }",
+     "100% { transform: scaleX(1) }"
+    ]
+   },
+   {
+    "name": "drop",
+    "steps": [
+     "0% { transform: translateY(0px); opacity: 1 }",
+     "70% { transform: translateY(18px); opacity: 0 }",
+     "100% { transform: translateY(0px); opacity: 0 }"
+    ]
+   },
+   {
+    "name": "draw",
+    "steps": [
+     "100% { stroke-dashoffset: 0 }"
+    ]
+   },
+   {
+    "name": "open",
+    "steps": [
+     "0% { opacity: 0; transform: translateY(-8px) }",
+     "100% { opacity: 1; transform: none }"
+    ]
+   }
+  ],
+  "animationRules": [
+   ".m-mq-row  →  26s linear 0s infinite normal none running m-run",
+   ".m-grain  →  0.6s steps(2) 0s infinite normal none running m-grain",
+   ".label .dot  →  ping 2.6s var(--spring) infinite",
+   ".curtain-mark  →  6s linear 0s infinite normal none running spin",
+   ".curtain-bar i  →  load 1.2s var(--spring) forwards",
+   ".sh-dot  →  drop 1.8s var(--spring) infinite",
+   ".graph.in .curve  →  draw 2.2s var(--spring) forwards",
+   ".qa[open] .qa-body  →  open .55s var(--spring)",
+   ".label .dot, .curtain-mark, .sh-dot  →  auto ease 0s 1 normal none running none",
+   ".m-mq-row  →  display: flex; flex: 0 0 auto; align-items: center; animation: m-run 26s linear infinite;",
+   "/* ── طبقة الحُبيبات ─────────────────────────────────────────── */ .m-grain  →  position: fixed; inset: -60%; pointer-events: none; z-index: 60; opacity: .055; background-image: url(\"data:image/svg+xm",
+   ".label .dot  →  width: 6px; height: 6px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 0 rgba(255, 255, 255, .5); animation: p",
+   ".curtain-mark  →  animation: spin 6s linear infinite;",
+   ".curtain-bar i  →  position: absolute; inset: 0; background: #fff; transform-origin: left; animation: load 1.2s var(--spring) forwards;",
+   ".sh-dot  →  animation: drop 1.8s var(--spring) infinite;",
+   ".graph.in .curve  →  animation: draw 2.2s var(--spring) forwards;",
+   ".qa[open] .qa-body  →  animation: open .55s var(--spring);",
+   ".label .dot, .curtain-mark, .sh-dot  →  animation: none;"
+  ],
+  "interactionRules": [
+   "[data-marquee]:hover .m-mq-row { animation-play-state: paused }",
+   ".ul:hover { background-size: 100% 1px }",
+   ".zoom:hover > img, .zoom:hover > video { transform: scale(1.07) }",
+   ".btn:hover::before { transform: none }",
+   ".btn:hover svg { transform: translateX(5px) }",
+   ".btn-ghost:hover { color: rgb(13, 15, 18) }",
+   ".pcard:hover { transform: translateY(-8px) }",
+   ".num:hover { transform: translateY(-6px) }",
+   ".prod:hover { transform: translateY(-12px); box-shadow: rgba(255, 255, 255, 0.12) 0px 40px 80px -30px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset }",
+   ".prod:hover .prod-art svg { transform: rotate(40deg) scale(1.08) }",
+   ".prod-link:hover svg { transform: translateX(6px) }",
+   ".mat:hover { transform: translateY(-10px) }",
+   ".mat:hover .mat-art svg { transform: scale(1.12) }",
+   ".sw:hover { transform: scale(1.1) }",
+   ".cover:hover canvas { transform: perspective(900px) rotateX(5deg) rotateY(-6deg) translateY(-8px) scale(1.02); box-shadow: rgba(255, 255, 255, 0.16) 0px 40px 80px -24px }",
+   ".tbl tbody tr:hover { background-image: initial; background-position-x: initial; background-position-y: initial; background-size: initial; background-repeat: initial; background-attachment: in }",
+   ".quote:hover { transform: translateY(-8px) }",
+   ".fld input:focus, .fld select:focus { background-image: initial; background-position-x: initial; background-position-y: initial; background-size: initial; background-repeat: initial; background-attachment: in }",
+   ".social a:hover { background-image: initial; background-position-x: initial; background-position-y: initial; background-size: initial; background-repeat: initial; background-attachment: in }",
+   "[data-marquee]:hover .m-mq-row { animation-play-state: paused; }",
+   ".ul:hover { background-size: 100% 1px; }",
+   ".zoom:hover > img, .zoom:hover > video { transform: scale(1.07); }",
+   ".btn:hover::before { transform: none; }",
+   ".btn:hover svg { transform: translateX(5px); }",
+   ".btn-ghost:hover { color: #0d0f12; }",
+   ".pcard:hover { transform: translateY(-8px); }",
+   ".num:hover { transform: translateY(-6px); }",
+   ".prod:hover { transform: translateY(-12px); box-shadow: 0 40px 80px -30px rgba(255, 255, 255, .12), inset 0 1px 0 rgba(255, 255, 255, .08); }",
+   ".prod:hover .prod-art svg { transform: rotate(40deg) scale(1.08); }",
+   ".prod-link:hover svg { transform: translateX(6px); }",
+   ".mat:hover { transform: translateY(-10px); }",
+   ".mat:hover .mat-art svg { transform: scale(1.12); }",
+   ".sw:hover { transform: scale(1.1); }",
+   ".cover:hover canvas { transform: perspective(900px) rotateX(5deg) rotateY(-6deg) translateY(-8px) scale(1.02); box-shadow: 0 40px 80px -24px rgba(255, 255, 255, .16); }",
+   ".tbl tbody tr:hover { background: rgba(255, 255, 255, .04); }",
+   ".quote:hover { transform: translateY(-8px); }"
+  ],
+  "live": [
+   {
+    "el": "div#curtain.curtain",
+    "text": "AURELIS",
+    "animation": null,
+    "transition": {
+     "property": "opacity, visibility",
+     "duration": "0.9s, 0s",
+     "easing": "cubic-bezier(0.22, 1, 0.36, 1), ease",
+     "delay": "0s, 0.9s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": {
+     "name": "spin",
+     "duration": "6s",
+     "easing": "linear",
+     "delay": "0s",
+     "count": "infinite",
+     "direction": "normal",
+     "fill": "none",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "matrix(0.207765, -0.978179, 0.978179, 0.207765, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "header#top.top",
+    "text": "AURELIS Philosophy Anatomy Models ",
+    "animation": null,
+    "transition": {
+     "property": "transform, background-color",
+     "duration": "0.5s, 0.4s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "Philosophy",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "Anatomy",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "Models",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "Craft",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "Configure",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "Sound",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "FAQ",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.btn.btn-sm",
+    "text": "Reserve",
+    "animation": null,
+    "transition": {
+     "property": "transform, color",
+     "duration": "0.4s, 0.3s",
+     "easing": "cubic-bezier(0.22, 1, 0.36, 1), ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.4s",
+     "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "p.label.in",
+    "text": "AURELIS ONE · FIRST EDITION 2027",
+    "animation": null,
+    "transition": {
+     "property": "opacity, transform",
+     "duration": "0.85s, 0.85s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i.dot",
+    "text": "",
+    "animation": {
+     "name": "ping",
+     "duration": "2.6s",
+     "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "delay": "0s",
+     "count": "infinite",
+     "direction": "normal",
+     "fill": "none",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "Silence,",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "engineered.",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.055s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "p.lead.in",
+    "text": "Wireless headphones that dissolve ",
+    "animation": null,
+    "transition": {
+     "property": "opacity, transform",
+     "duration": "0.85s, 0.85s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.16s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.cta-row.in",
+    "text": "Explore the range See inside",
+    "animation": null,
+    "transition": {
+     "property": "opacity, transform",
+     "duration": "0.85s, 0.85s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.24s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.btn",
+    "text": "Explore the range",
+    "animation": null,
+    "transition": {
+     "property": "transform, color",
+     "duration": "0.4s, 0.3s",
+     "easing": "cubic-bezier(0.22, 1, 0.36, 1), ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.4s",
+     "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.btn.btn-ghost",
+    "text": "See inside",
+    "animation": null,
+    "transition": {
+     "property": "transform, color",
+     "duration": "0.4s, 0.3s",
+     "easing": "cubic-bezier(0.22, 1, 0.36, 1), ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "ul.mini-stats.in",
+    "text": "48h BATTERY LIFE 42dB NOISE REDUCT",
+    "animation": null,
+    "transition": {
+     "property": "opacity, transform",
+     "duration": "0.85s, 0.85s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.32s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.band-row.m-mq-row",
+    "text": "ADAPTIVE NOISE CANCELLING SPATIAL ",
+    "animation": {
+     "name": "m-run",
+     "duration": "40s",
+     "easing": "linear",
+     "delay": "0s",
+     "count": "infinite",
+     "direction": "normal",
+     "fill": "none",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -220.805, 0)",
+    "opacity": "1",
+    "willChange": "transform",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.band-row.m-mq-row",
+    "text": "ADAPTIVE NOISE CANCELLING SPATIAL ",
+    "animation": {
+     "name": "m-run",
+     "duration": "40s",
+     "easing": "linear",
+     "delay": "0s",
+     "count": "infinite",
+     "direction": "normal",
+     "fill": "none",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -220.805, 0)",
+    "opacity": "1",
+    "willChange": "transform",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i.dot",
+    "text": "",
+    "animation": {
+     "name": "ping",
+     "duration": "2.6s",
+     "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+     "delay": "0s",
+     "count": "infinite",
+     "direction": "normal",
+     "fill": "none",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "The",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "best",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "headphones",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "are",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "the",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "ones",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "you",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "forget",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "you",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "are",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "wearing.",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "So",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "we",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "engineered",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "every",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "gram",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "to",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "disappear:",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "weight",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "that",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "spreads",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.35s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.2",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   }
+  ],
+  "wapi": [
+   {
+    "name": "keyframes",
+    "target": "div.curtain",
+    "duration": 900,
+    "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "div.curtain",
+    "duration": 0,
+    "easing": "ease",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "spin",
+    "target": "svg",
+    "duration": 6000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "load",
+    "target": "i",
+    "duration": 1200,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2600,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "drop",
+    "target": "circle",
+    "duration": 1800,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "m-run",
+    "target": "div.band-row",
+    "duration": 40000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "m-run",
+    "target": "div.band-row",
+    "duration": 40000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2600,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2600,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2600,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2600,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "m-run",
+    "target": "div.band-row",
+    "duration": 56000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "m-run",
+    "target": "div.band-row",
+    "duration": 56000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2600,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2600,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2600,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2600,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2600,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2600,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2600,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2600,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "m-grain",
+    "target": "div.m-grain",
+    "duration": 600,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   }
+  ],
+  "hover": [],
+  "scroll": [
+   {
+    "el": "header.top.stuck",
+    "attr": "class",
+    "from": "top",
+    "to": "top stuck up",
+    "y": 2157
+   },
+   {
+    "el": "section.anatomy",
+    "attr": "style",
+    "from": "height: 520vh; --sp: 0.0000;",
+    "to": "height: 520vh; --sp: 0.0251;",
+    "y": 2157
+   },
+   {
+    "el": "h2.h2.m-split",
+    "attr": "class",
+    "from": "h2 m-split",
+    "to": "h2 m-split in",
+    "y": 2157
+   },
+   {
+    "el": "div.scene.a-scene",
+    "attr": "class",
+    "from": "scene on a-scene",
+    "to": "scene a-scene",
+    "y": 4314
+   },
+   {
+    "el": "span",
+    "attr": "class",
+    "from": "on",
+    "to": "",
+    "y": 4314
+   },
+   {
+    "el": "span.on",
+    "attr": "class",
+    "from": "",
+    "to": "on",
+    "y": 4314
+   },
+   {
+    "el": "p.label.in",
+    "attr": "class",
+    "from": "label",
+    "to": "label in",
+    "y": 6471
+   },
+   {
+    "el": "div.num.in",
+    "attr": "class",
+    "from": "num",
+    "to": "num in",
+    "y": 6471
+   },
+   {
+    "el": "span.in",
+    "attr": "class",
+    "from": "",
+    "to": "in",
+    "y": 6471
+   },
+   {
+    "el": "circle",
+    "attr": "style",
+    "from": "",
+    "to": "stroke-dashoffset: 12;",
+    "y": 6471
+   },
+   {
+    "el": "div.hrow",
+    "attr": "style",
+    "from": "",
+    "to": "transform: translate3d(0px, 0px, 0px);",
+    "y": 8629
+   },
+   {
+    "el": "i",
+    "attr": "style",
+    "from": "",
+    "to": "transform: scaleX(0);",
+    "y": 8629
+   },
+   {
+    "el": "article.prod.in",
+    "attr": "class",
+    "from": "prod",
+    "to": "prod in",
+    "y": 8629
+   },
+   {
+    "el": "div.cfg-panel.in",
+    "attr": "class",
+    "from": "cfg-panel",
+    "to": "cfg-panel in",
+    "y": 12943
+   },
+   {
+    "el": "h2.h2.sm",
+    "attr": "class",
+    "from": "h2 sm m-split",
+    "to": "h2 sm m-split in",
+    "y": 12943
+   },
+   {
+    "el": "div.snd.in",
+    "attr": "class",
+    "from": "snd",
+    "to": "snd in",
+    "y": 15101
+   },
+   {
+    "el": "p.sub.in",
+    "attr": "class",
+    "from": "sub",
+    "to": "sub in",
+    "y": 15101
+   },
+   {
+    "el": "div.tbl-wrap.in",
+    "attr": "class",
+    "from": "tbl-wrap",
+    "to": "tbl-wrap in",
+    "y": 17258
+   },
+   {
+    "el": "details.qa.in",
+    "attr": "class",
+    "from": "qa",
+    "to": "qa in",
+    "y": 19415
+   },
+   {
+    "el": "p.lead.in",
+    "attr": "class",
+    "from": "lead",
+    "to": "lead in",
+    "y": 20673
+   },
+   {
+    "el": "form.rsv.in",
+    "attr": "class",
+    "from": "rsv",
+    "to": "rsv in",
+    "y": 20673
+   }
+  ],
+  "headerAfterScroll": {
+   "bg": "rgba(13, 15, 18, 0.7)",
+   "height": 78,
+   "shadow": "none",
+   "blur": "blur(16px)",
+   "transform": "none",
+   "position": "fixed",
+   "class": "top stuck"
+  }
+ },
+ "responsive": {
+  "mediaQueries": [
+   "(hover: none)",
+   "(prefers-reduced-motion: reduce)",
+   "(max-width: 1100px)",
+   "(max-width: 820px)",
+   "(max-width: 420px)"
+  ],
+  "atWidth": {
+   "1440": {
+    "grids": [
+     "1440px",
+     "1440px",
+     "302.656px 302.672px 302.656px",
+     "none"
+    ],
+    "bodyWidth": 1440,
+    "navVisible": true,
+    "burger": true,
+    "fontBase": "18px"
+   },
+   "1024": {
+    "grids": [
+     "1024px",
+     "1024px",
+     "289.703px 289.703px 289.719px",
+     "none"
+    ],
+    "bodyWidth": 1024,
+    "navVisible": false,
+    "burger": true,
+    "fontBase": "17.584px"
+   },
+   "834": {
+    "grids": [
+     "834px",
+     "834px",
+     "233.969px 233.984px 233.984px",
+     "none"
+    ],
+    "bodyWidth": 834,
+    "navVisible": false,
+    "burger": true,
+    "fontBase": "16.919px"
+   },
+   "390": {
+    "grids": [
+     "390px",
+     "390px",
+     "343.219px",
+     "none"
+    ],
+    "bodyWidth": 390,
+    "navVisible": false,
+    "burger": true,
+    "fontBase": "15.365px"
+   }
+  }
+ },
+ "fontFaces": [
+  "Syne · 400 800 · url(\"../fonts/syne-latin-wght-normal.woff2\") format(\"woff2\")",
+  "Inter · 100 900 · url(\"../fonts/inter-latin-wght-normal.woff2\") format(\"woff2\")"
+ ],
+ "tech": {
+  "detected": [
+   "Motion One"
+  ],
+  "generator": "",
+  "scripts": [
+   "https://lemon9999999999999-sys.github.io/aurelis-headphones/assets/engine.js",
+   "https://lemon9999999999999-sys.github.io/aurelis-headphones/assets/motion.js",
+   "https://lemon9999999999999-sys.github.io/aurelis-headphones/js/main.js",
+   "https://lemon9999999999999-sys.github.io/aurelis-headphones/js/boot.js"
+  ],
+  "stylesheets": [
+   "https://lemon9999999999999-sys.github.io/aurelis-headphones/assets/base.css",
+   "https://lemon9999999999999-sys.github.io/aurelis-headphones/css/site.css"
+  ],
+  "dataAttrs": [
+   "data-scroll",
+   "data-reveal"
+  ]
+ },
+ "content": {
+  "h1": [
+   "Silence, engineered."
+  ],
+  "nav": [
+   "AURELIS",
+   "Philosophy",
+   "Anatomy",
+   "Models",
+   "Craft",
+   "Configure",
+   "Sound",
+   "FAQ",
+   "Reserve",
+   "One",
+   "Studio",
+   "Air",
+   "Configurator",
+   "Philosophy",
+   "Craft",
+   "Sound signature",
+   "FAQ",
+   "Warranty"
+  ],
+  "ctas": [
+   "Reserve",
+   "Explore the range",
+   "See inside",
+   "Polished",
+   "Satin",
+   "Brushed",
+   "Reserve",
+   "Warm",
+   "Neutral",
+   "Bright",
+   "Join the list"
+  ],
+  "sections": [
+   "The best headphones are the ones you forget you are wearing. So we engineered every gram to disappear: weight that spreads instead of presses, isolation that never feels sealed, and sound that seems to arrive from the room rather than from your ears.",
+   "Inside the driver.",
+   "Measured, not claimed.",
+   "Three ways to listen.",
+   "Six materials. No shortcuts.",
+   "Choose your finish.",
+   "One curve. Three moods.",
+   "Six tracks to test them with.",
+   "Which one is yours?",
+   "Three pairs of ears.",
+   "Before you ask.",
+   "Start listening properly."
+  ],
+  "footer": "LM Layla Moore Mixing engineer",
+  "wordCount": 1262
+ },
+ "requests": {
+  "document": 1,
+  "font": 2,
+  "stylesheet": 2,
+  "script": 16
+ },
+ "consoleErrors": [
+  "error: THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Canvas has an existing context of a different type"
+ ],
+ "screens": {
+  "desktop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_fold.png",
+  "desktop_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_full.png",
+  "laptop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/laptop_fold.png",
+  "tablet_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/tablet_fold.png",
+  "mobile_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_fold.png",
+  "mobile_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_full.png"
+ },
+ "htmlBytes": 55068,
+ "cssBytes": 36299
+}

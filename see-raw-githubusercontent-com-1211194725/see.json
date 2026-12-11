@@ -1,0 +1,27 @@
+{
+ "ok": true,
+ "url": "https://raw.githubusercontent.com/rdev/liquid-glass-react/master/src/glass.tsx",
+ "shots": [
+  "s0.jpg"
+ ],
+ "status": 404,
+ "title": "",
+ "text": "404: Not Found",
+ "chars": 14,
+ "nodes": 5,
+ "height": 900,
+ "width": 1440,
+ "links": [],
+ "imgs": [],
+ "heads": [],
+ "brokenImg": 0,
+ "lang": "",
+ "desc": "",
+ "scrollStops": [
+  0
+ ],
+ "html": 165,
+ "console": [
+  "error: Failed to load resource: the server responded with a status of 404 ()"
+ ]
+}

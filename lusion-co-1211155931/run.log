@@ -1,0 +1,3 @@
+يفحص: https://lusion.co/
+
+{"ok": true, "report": "/home/runner/work/rev-webscan/rev-webscan/out/report.md", "data": "/home/runner/work/rev-webscan/rev-webscan/out/data.json", "shots": {"desktop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_fold.png", "mobile_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_fold.png"}, "chars": 15486, "keyframes": 2, "animated": 46}

@@ -1,0 +1,1734 @@
+{
+ "url": "https://lusion.co/",
+ "scannedAt": "2026-12-11 15:59",
+ "loadSeconds": 3.0,
+ "meta": {
+  "url": "https://lusion.co/",
+  "title": "Lusion - Award Winning 3D and Interactive Web Studio",
+  "desc": "We design and produce 3D visual storytelling, immersive websites, and interactive digital experiences that help brands stand out online.",
+  "lang": "en",
+  "dir": "ltr",
+  "viewport": "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no",
+  "og": [
+   "og:description = We design and produce 3D visual storytelling, immersive websites, and interactive digital experiences that help brands stand out online.",
+   "og:image:alt = Lusion - Award Winning 3D and Interactive Web Studio",
+   "og:image = https://lusion.co/assets/meta/social_sharing.jpg",
+   "og:locale = en_US",
+   "og:site_name = Lusion - Award Winning 3D and Interactive Web Studio",
+   "og:title = Lusion - Award Winning 3D and Interactive Web Studio",
+   "og:type = website",
+   "og:url = https://lusion.co/"
+  ],
+  "charset": "UTF-8",
+  "nodes": 1315,
+  "visible": 1221
+ },
+ "structure": [
+  {
+   "tag": "canvas",
+   "id": "canvas",
+   "cls": "",
+   "role": "",
+   "h": 900,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "",
+   "depth": 0,
+   "children": 0
+  },
+  {
+   "tag": "div",
+   "id": "ui",
+   "cls": "",
+   "role": "",
+   "h": 50844,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "BACK LET'S TALK MENU CLOSE HOME HOME ABOUT US ABOUT US PROJECTS PROJECTS CONTACT CONTACT Subscribe to our news",
+   "depth": 0,
+   "children": 2
+  },
+  {
+   "tag": "header",
+   "id": "header",
+   "cls": "",
+   "role": "",
+   "h": 146,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "",
+   "pad": "50px 72px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "BACK LET'S TALK MENU CLOSE HOME HOME ABOUT US ABOUT US PROJECTS PROJECTS CONTACT CONTACT Subscribe to our news",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "div",
+   "id": "page-container",
+   "cls": "",
+   "role": "",
+   "h": 50844,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "static",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "We create 3D visual storytelling and interactive web experiences that help brands stand out SCROLL TO EXPLORE ",
+   "depth": 1,
+   "children": 2
+  },
+  {
+   "tag": "canvas",
+   "id": "transition-overlay",
+   "cls": "",
+   "role": "",
+   "h": 902,
+   "w": 1442,
+   "top": 0,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "",
+   "depth": 0,
+   "children": 0
+  },
+  {
+   "tag": "div",
+   "id": "preloader",
+   "cls": "",
+   "role": "",
+   "h": 900,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "0 0 0 0 5 6",
+   "depth": 0,
+   "children": 1
+  },
+  {
+   "tag": "div",
+   "id": "preloader-percent-digits",
+   "cls": "",
+   "role": "",
+   "h": 86,
+   "w": 216,
+   "top": 814,
+   "display": "block",
+   "position": "absolute",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "0 0 0 0 5 6",
+   "depth": 1,
+   "children": 3
+  }
+ ],
+ "landmarks": [
+  "header: 1",
+  "form: 2"
+ ],
+ "design": {
+  "background": [
+   {
+    "v": "#ffffff",
+    "n": 10
+   },
+   {
+    "v": "#000000",
+    "n": 6
+   },
+   {
+    "v": "#f0f1fa",
+    "n": 2
+   },
+   {
+    "v": "#2b2e3a",
+    "n": 1
+   },
+   {
+    "v": "#e4e6ef",
+    "n": 1
+   },
+   {
+    "v": "#121416",
+    "n": 1
+   },
+   {
+    "v": "#34393f",
+    "n": 1
+   },
+   {
+    "v": "#c1ff00",
+    "n": 1
+   }
+  ],
+  "text": [
+   {
+    "v": "#000000",
+    "n": 300
+   },
+   {
+    "v": "#ffffff",
+    "n": 74
+   },
+   {
+    "v": "#f0f1fa",
+    "n": 3
+   }
+  ],
+  "border": [],
+  "fontFamilies": [
+   {
+    "v": "Aeonik",
+    "n": 377
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "43.2px",
+    "n": 172
+   },
+   {
+    "v": "16px",
+    "n": 50
+   },
+   {
+    "v": "14.4px",
+    "n": 38
+   },
+   {
+    "v": "144px",
+    "n": 29
+   },
+   {
+    "v": "18px",
+    "n": 19
+   },
+   {
+    "v": "12.96px",
+    "n": 13
+   },
+   {
+    "v": "86.4px",
+    "n": 13
+   },
+   {
+    "v": "26px",
+    "n": 11
+   },
+   {
+    "v": "14px",
+    "n": 7
+   },
+   {
+    "v": "115.2px",
+    "n": 7
+   },
+   {
+    "v": "21.6px",
+    "n": 5
+   },
+   {
+    "v": "38px",
+    "n": 3
+   },
+   {
+    "v": "48.6px",
+    "n": 3
+   },
+   {
+    "v": "15.84px",
+    "n": 2
+   },
+   {
+    "v": "11.88px",
+    "n": 2
+   },
+   {
+    "v": "36px",
+    "n": 1
+   }
+  ],
+  "fontWeights": [
+   {
+    "v": "400",
+    "n": 366
+   },
+   {
+    "v": "500",
+    "n": 11
+   }
+  ],
+  "lineHeights": [
+   {
+    "v": "49.68px",
+    "n": 172
+   },
+   {
+    "v": "18.4px",
+    "n": 41
+   },
+   {
+    "v": "144px",
+    "n": 29
+   },
+   {
+    "v": "16.56px",
+    "n": 23
+   },
+   {
+    "v": "20.7px",
+    "n": 14
+   },
+   {
+    "v": "20.16px",
+    "n": 13
+   },
+   {
+    "v": "99.36px",
+    "n": 13
+   },
+   {
+    "v": "14.904px",
+    "n": 12
+   }
+  ],
+  "letterSpacing": [
+   {
+    "v": "-2.88px",
+    "n": 4
+   },
+   {
+    "v": "-2.304px",
+    "n": 2
+   },
+   {
+    "v": "-1.152px",
+    "n": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "15px",
+    "n": 12
+   },
+   {
+    "v": "100%",
+    "n": 6
+   },
+   {
+    "v": "100px",
+    "n": 3
+   },
+   {
+    "v": "87.5px",
+    "n": 2
+   },
+   {
+    "v": "324px",
+    "n": 2
+   },
+   {
+    "v": "18px",
+    "n": 1
+   },
+   {
+    "v": "76.5px",
+    "n": 1
+   },
+   {
+    "v": "16.2px",
+    "n": 1
+   },
+   {
+    "v": "3px",
+    "n": 1
+   }
+  ],
+  "shadows": [
+   {
+    "v": "rgba(0, 0, 0, 0.04) 0px 6px 10px 0px, rgba(0, 0, 0, 0.04) 0px 2px 4px 0px",
+    "n": 2
+   }
+  ],
+  "gaps": [
+   {
+    "v": "normal 28.8px",
+    "n": 12
+   },
+   {
+    "v": "8.75px",
+    "n": 2
+   },
+   {
+    "v": "168px",
+    "n": 1
+   },
+   {
+    "v": "10px",
+    "n": 1
+   },
+   {
+    "v": "24px",
+    "n": 1
+   },
+   {
+    "v": "216px",
+    "n": 1
+   },
+   {
+    "v": "14.4px",
+    "n": 1
+   },
+   {
+    "v": "15.84px",
+    "n": 1
+   }
+  ],
+  "paddings": [
+   {
+    "v": "50px 72px",
+    "n": 7
+   },
+   {
+    "v": "411.828px 0px 0px",
+    "n": 6
+   },
+   {
+    "v": "411.844px 0px 0px",
+    "n": 6
+   },
+   {
+    "v": "16px 26px",
+    "n": 4
+   },
+   {
+    "v": "0px 15.75px 0px 22.75px",
+    "n": 2
+   },
+   {
+    "v": "0px 0px 3.6px",
+    "n": 2
+   },
+   {
+    "v": "0px 0px 1.6px",
+    "n": 1
+   },
+   {
+    "v": "25px",
+    "n": 1
+   },
+   {
+    "v": "0px 0px 0px 153.375px",
+    "n": 1
+   },
+   {
+    "v": "326.688px 0px 0px",
+    "n": 1
+   },
+   {
+    "v": "0px 0px 900px",
+    "n": 1
+   },
+   {
+    "v": "1px 6px",
+    "n": 1
+   }
+  ],
+  "bodyBg": "#ffffff",
+  "bodyColor": "#f0f1fa",
+  "bodyFont": "Aeonik",
+  "scrollBehavior": "auto",
+  "pageHeight": 900
+ },
+ "cssVars": {
+  "--color-error": "#e90000",
+  "--color-off-white": "#f0f1fa",
+  "--color-white": "#fff",
+  "--color-dark-white": "#e4e6ef",
+  "--color-off-white-semi": "rgba(240, 241, 250, .7)",
+  "--color-black": "#000000",
+  "--color-green": "#c1ff00",
+  "--color-blue": "#1a2ffb",
+  "--color-red": "#ff4c41",
+  "--color-grey-blue": "#2b2e3a",
+  "--color-dark-blue": "#071bdf",
+  "--color-purple": "#8832f7",
+  "--color-project-details-logo-color": "#f0f",
+  "--grid-space": "calc((100% - 11 * var(--grid-gap)) / 12)",
+  "--grid-gap": "2vw",
+  "--global-border-radius": "20px",
+  "--base-padding-x": "max(5vw, 40px)",
+  "--base-padding-y": "clamp(30px, 4vw, 50px)",
+  "--header-color": "#0016ec",
+  "--header-text-color": "#000000",
+  "--project-details-bg": "#000",
+  "--project-details-highlight": "#000",
+  "--project-details-btn-bg": "#000",
+  "--project-details-btn-text": "#000",
+  "--project-details-icon-bg": "#000",
+  "--project-details-icon-color": "#000",
+  "--project-details-text": "#000",
+  "--project-details-btn-bg-hover": "#000",
+  "--project-details-btn-text-hover": "#fff",
+  "--header-size": "clamp(1rem, 1vw, 2rem)",
+  "--cross-size": "clamp(.875rem, 1vw, 2rem)"
+ },
+ "containers": [
+  {
+   "v": "634px",
+   "n": 66
+  },
+  {
+   "v": "1440px",
+   "n": 21
+  },
+  {
+   "v": "1296px",
+   "n": 15
+  },
+  {
+   "v": "303px",
+   "n": 4
+  },
+  {
+   "v": "654px",
+   "n": 4
+  },
+  {
+   "v": "486px",
+   "n": 4
+  },
+  {
+   "v": "891px",
+   "n": 3
+  },
+  {
+   "v": "413px",
+   "n": 3
+  }
+ ],
+ "components": {
+  "buttons": [
+   {
+    "text": "",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "14px/400",
+    "shadow": "بلا",
+    "size": "45×45",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "LET'S TALK",
+    "bg": "#2b2e3a",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "87.5px",
+    "pad": "0px 15.75px 0px 22.75px",
+    "font": "14px/500",
+    "shadow": "بلا",
+    "size": "134×45",
+    "transition": "color 0.4s, background-color 0.4s",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "MENU CLOSE",
+    "bg": "#e4e6ef",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "87.5px",
+    "pad": "0px 15.75px 0px 22.75px",
+    "font": "14px/500",
+    "shadow": "بلا",
+    "size": "102×45",
+    "transition": "color 0.4s, background-color 0.4s",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "CONTACT CONTACT",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "16px 26px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "303×76",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "20px/400",
+    "shadow": "بلا",
+    "size": "32×32",
+    "transition": "all",
+    "cursor": "default",
+    "display": "block"
+   },
+   {
+    "text": "",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "324px",
+    "pad": "1px 6px",
+    "font": "14.4px/400",
+    "shadow": "بلا",
+    "size": "135×86",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "14.4px/400",
+    "shadow": "بلا",
+    "size": "22×22",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   }
+  ],
+  "links": [
+   {
+    "text": "",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "120×27",
+    "transition": "color 0.5s",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "",
+    "bg": "",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "14px/500",
+    "shadow": "بلا",
+    "size": "134×45",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "HOME HOME",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "16px 26px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "303×76",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   }
+  ],
+  "inputs": [
+   {
+    "text": "",
+    "bg": "#f0f1fa",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "18px",
+    "pad": "25px",
+    "font": "20px/400",
+    "shadow": "بلا",
+    "size": "254×85",
+    "transition": "all",
+    "cursor": "text",
+    "display": "inline-block"
+   },
+   {
+    "text": "",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "11.25px 22.5px",
+    "font": "18px/400",
+    "shadow": "بلا",
+    "size": "486×63",
+    "transition": "all",
+    "cursor": "text",
+    "display": "inline-block"
+   }
+  ],
+  "cards": [
+   {
+    "text": "CONCEPT • WEB • DESIGN • DEVELOPMENT • 3D ",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "634×502",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "411.828px 0px 0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "634×412",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "O O O O r r r r y y y y z z z z o o o o A ",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "43.2px/400",
+    "shadow": "بلا",
+    "size": "634×199",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Subscribe to our newsletter",
+    "size": "38px",
+    "weight": "400",
+    "color": "#000000",
+    "family": "Aeonik",
+    "lh": "43.7px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h1",
+    "text": "We create 3D visual storytelling and interactive web experiences that ",
+    "size": "36px",
+    "weight": "400",
+    "color": "#000000",
+    "family": "Aeonik",
+    "lh": "39.6px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "We combine design, motion, 3D, and development to create digital exper",
+    "size": "21.6px",
+    "weight": "400",
+    "color": "#000000",
+    "family": "Aeonik",
+    "lh": "30.24px",
+    "spacing": "normal",
+    "transform": "none"
+   }
+  ]
+ },
+ "header": {
+  "position": "fixed",
+  "height": 146,
+  "bg": "",
+  "blur": "بلا",
+  "zIndex": "52",
+  "shadow": "بلا",
+  "border": "0px",
+  "transition": "color 0.25s",
+  "items": [
+   "HOME\nHOME",
+   "ABOUT US\nABOUT US",
+   "PROJECTS\nPROJECTS",
+   "LABS\nLABS"
+  ]
+ },
+ "media": {
+  "images": [],
+  "svgInline": 41,
+  "videos": [],
+  "canvas": [
+   {
+    "size": "0×0",
+    "webgl": true
+   },
+   {
+    "size": "45×45",
+    "webgl": false
+   },
+   {
+    "size": "1442×902",
+    "webgl": false
+   }
+  ],
+  "iframes": [
+   "https://player.vimeo.com/video/761102167?title=0&byline=0&controls=0&app_id=122963"
+  ],
+  "bgImages": [
+   "url(\"https://lusion.co/assets/images/icons/arrow-right.svg\")",
+   "url(\"https://lusion.co/assets/images/icons/arrow-down.svg\")"
+  ]
+ },
+ "motion": {
+  "keyframes": [
+   {
+    "name": "arrow-animation",
+    "steps": [
+     "0% { transform: translateZ(0px) }",
+     "33% { transform: translate3d(0px, 1em, 0px) }",
+     "100% { transform: translate3d(0px, 1em, 0px) }"
+    ]
+   },
+   {
+    "name": "text-animation",
+    "steps": [
+     "0% { transform: translateZ(0px) }",
+     "33% { transform: translate3d(0px, 1.5em, 0px) }",
+     "100% { transform: translate3d(0px, 1.5em, 0px) }"
+    ]
+   }
+  ],
+  "animationRules": [
+   "#end-bottom-text  →  3s cubic-bezier(0.1, 0, 0.1, 1) 0.2s infinite normal none running text-animation",
+   ".end-bottom-arrow-container:last-child .end-bottom-arrow  →  3s cubic-bezier(0.1, 0, 0.1, 1) 0.3s infinite normal none running arrow-animation",
+   ".end-bottom-arrow  →  3s cubic-bezier(0.1, 0, 0.1, 1) 0s infinite normal none running arrow-animation"
+  ],
+  "interactionRules": [
+   "a, a:active, a:hover, a:visited { color: currentcolor; outline-color: initial; outline-style: initial; outline-width: 0px }",
+   ".template--no-select:focus { outline-color: initial; outline-style: none; outline-width: initial }",
+   ".dg.main .c .slider:hover { background-image: initial; background-position-x: initial; background-position-y: initial; background-size: initial; background-repeat: initial; background-attachment: in }",
+   ".dg.main .c .slider:hover .slider-fg { background-image: initial; background-position-x: initial; background-position-y: initial; background-size: initial; background-repeat: initial; background-attachment: in }",
+   "#ui:focus { outline-color: initial; outline-style: none; outline-width: initial }",
+   "button:focus { outline-color: initial; outline-style: initial; outline-width: 0px }",
+   ":focus { outline-color: initial; outline-style: initial; outline-width: 0px }",
+   "#header-right-talk-btn:not(.--is-contact-active):hover { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }",
+   "#header-right-talk-btn:not(.--is-contact-active):hover #header-right-talk-btn-do { transform: scale(0) translateZ(0px) }",
+   "#header-right-talk-btn:not(.--is-contact-active):hover #header-right-talk-btn-te { transform: translate3d(1.5em, 0px, 0px) }",
+   "#header-right-talk-btn:not(.--is-contact-active):hover #header-right-talk-btn-ar { transform: translateZ(0px) }",
+   "#header-right-talk-btn.--is-contact-active:hover { background-image: initial; background-position-x: initial; background-position-y: initial; background-size: initial; background-repeat: initial; background-attachment: in }",
+   "#header-right-talk-btn.--is-contact-active:hover #header-contact-close-svg { transform: translate3d(-50%, -50%, 0px) rotate(180deg) }",
+   "#header-right-menu-btn:hover { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }",
+   "#header-right-menu-btn:hover #header-right-menu-btn-dots { transform: translateY(-0.1em) translateZ(0px) rotate(270deg) }",
+   ".header-menu-link:hover { color: var(--header-text-color) }",
+   ".header-menu-link:hover .header-menu-link-text { transform: translate3d(0px, -100%, 0px) }",
+   ".header-menu-link:hover .header-menu-link-text-clone { transform: translateZ(0px) }",
+   ".header-menu-link:hover .header-menu-link-background { transform: scale(1); opacity: 0.1 }",
+   ".header-menu-link:hover .header-menu-link-svg { transform: scale(1); transition-behavior: normal, normal; transition-duration: 0.4s, 0.2s; transition-timing-function: ease, cubic-bezier(0.4, 0, 0.1, 1); transition-dela }",
+   ".header-menu-link:hover.--active::before { transform: scale(0) }",
+   "#header-menu-labs:hover #header-menu-labs-arrow { transform: translate3d(1.5em, -2.375em, 0px) }",
+   "#header-menu-labs:hover #header-menu-labs-arrow2 { transform: translateZ(0px) }",
+   "#header-menu-labs:hover #header-menu-labs-text { transform: translate3d(0px, -100%, 0px) }",
+   "#header-menu-labs:hover #header-menu-labs-text-clone { transform: translateZ(0px) }",
+   "#home-reel-video-watch-btn:hover #home-reel-video-watch-btn-base { transition-behavior: normal; transition-duration: 0.1s; transition-timing-function: cubic-bezier(0.4, 0, 0.1, 1); transition-delay: 0.3s; transition-property: background; }",
+   "#home-reel-video-watch-btn:hover #home-reel-video-watch-btn-background { transform: scaleZ(1) }",
+   "#home-reel-video-watch-btn:hover svg { color: var(--color-white) }",
+   "#home-reel-cta:hover { color: var(--color-white); background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment:  }",
+   "#home-reel-cta:hover #home-reel-cta-text { transform: translate3d(-1.5em, 0px, 0px) }",
+   "#home-reel-cta:hover #home-reel-cta-dot { transform: translate3d(3em, 0px, 0px) scale(20); background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background- }",
+   "#home-reel-cta:hover #home-reel-cta-arrow { transform: translateZ(0px) }",
+   "#home-reel-cta:hover #home-reel-cta-arrow svg { color: var(--color-white) }",
+   "#home-featured-cta:hover { color: var(--color-white); background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment:  }",
+   "#home-featured-cta:hover #home-featured-cta-text { transform: translate3d(-1.5em, 0px, 0px) }",
+   "#home-featured-cta:hover #home-featured-cta-dot { transform: translate3d(4em, 0px, 0px) scale(32); background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background- }"
+  ],
+  "live": [
+   {
+    "el": "header#header",
+    "text": "BACK LET'S TALK MENU CLOSE HOME HO",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.25s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a#header-logo",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.5s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "button#header-right-sound-btn",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 56)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "button#header-right-talk-btn",
+    "text": "LET'S TALK",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color",
+     "duration": "0.4s, 0.4s",
+     "easing": "ease, ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 56)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span#header-right-talk-btn-arrow",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, -35, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span#header-right-talk-btn-text",
+    "text": "LET'S TALK",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span#header-right-talk-btn-dots",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.1s",
+     "easing": "cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s"
+    },
+    "transform": "matrix(0.9, 0, 0, 0.9, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.header-right-talk-btn-dot",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -2.1875, -2.1875)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "button#header-right-menu-btn",
+    "text": "MENU CLOSE",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color",
+     "duration": "0.4s, 0.4s",
+     "easing": "ease, ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 56)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span#header-right-menu-btn-text",
+    "text": "MENU",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span#header-right-menu-btn-text-close",
+    "text": "CLOSE",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 16.0938)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div#header-right-menu-btn-dots",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.4s",
+     "easing": "cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s"
+    },
+    "transform": "matrix(-1, 0, 0, -1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.header-right-menu-btn-dot",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "background-color",
+     "duration": "0.4s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, -2.1875)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.header-right-menu-btn-dot",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "background-color",
+     "duration": "0.4s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, -2.1875)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.header-menu-link-text",
+    "text": "HOME",
+    "animation": null,
+    "transition": {
+     "property": "color, transform",
+     "duration": "0.4s, 0.4s",
+     "easing": "ease, cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.header-menu-link-text-clone",
+    "text": "HOME",
+    "animation": null,
+    "transition": {
+     "property": "color, transform",
+     "duration": "0.4s, 0.4s",
+     "easing": "ease, cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s, 0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 26)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.header-menu-link-text",
+    "text": "ABOUT US",
+    "animation": null,
+    "transition": {
+     "property": "color, transform",
+     "duration": "0.4s, 0.4s",
+     "easing": "ease, cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.header-menu-link-text-clone",
+    "text": "ABOUT US",
+    "animation": null,
+    "transition": {
+     "property": "color, transform",
+     "duration": "0.4s, 0.4s",
+     "easing": "ease, cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s, 0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 26)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.header-menu-link-text",
+    "text": "PROJECTS",
+    "animation": null,
+    "transition": {
+     "property": "color, transform",
+     "duration": "0.4s, 0.4s",
+     "easing": "ease, cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.header-menu-link-text-clone",
+    "text": "PROJECTS",
+    "animation": null,
+    "transition": {
+     "property": "color, transform",
+     "duration": "0.4s, 0.4s",
+     "easing": "ease, cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s, 0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 26)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.header-menu-link-text",
+    "text": "CONTACT",
+    "animation": null,
+    "transition": {
+     "property": "color, transform",
+     "duration": "0.4s, 0.4s",
+     "easing": "ease, cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.header-menu-link-text-clone",
+    "text": "CONTACT",
+    "animation": null,
+    "transition": {
+     "property": "color, transform",
+     "duration": "0.4s, 0.4s",
+     "easing": "ease, cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s, 0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 26)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div#header-menu-labs-text",
+    "text": "LABS",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.4s",
+     "easing": "cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div#header-menu-labs-text-clone",
+    "text": "LABS",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.4s",
+     "easing": "cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 29.8906)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg#header-menu-labs-arrow",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg#header-menu-labs-arrow2",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, -24, 38)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div#page-container",
+    "text": "We create 3D visual storytelling a",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div#home-hero-scroll",
+    "text": "SCROLL TO EXPLORE",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -69.6719, -8.28125)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span#home-reel-cta-dot",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "background, transform",
+     "duration": "0.5s, 0.4s",
+     "easing": "cubic-bezier(0.35, 0, 0, 1), cubic-bezier(0.35, 0, 0, 1)",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span#home-reel-cta-text",
+    "text": "OUR APPROACH",
+    "animation": null,
+    "transition": {
+     "property": "color, transform",
+     "duration": "0.5s, 0.4s",
+     "easing": "cubic-bezier(0.35, 0, 0, 1), cubic-bezier(0.35, 0, 0, 1)",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span#home-reel-cta-arrow",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.4s",
+     "easing": "cubic-bezier(0.4, 0, 0, 1)",
+     "delay": "0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 43.2, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.5s",
+     "easing": "ease",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div#home-reel-video-title",
+    "text": "PLAY REEL",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -257.32, -54)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div#home-reel-video-watch-btn-base",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "background",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg#home-reel-video-watch-btn-svg",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.4, 0, 0.1, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.project-item-line-2-inner-list",
+    "text": "O O O O",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -794.75)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.project-item-line-2-inner-list",
+    "text": "r r r r",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -794.75)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.project-item-line-2-inner-list",
+    "text": "y y y y",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -794.75)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.project-item-line-2-inner-list",
+    "text": "z z z z",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -794.75)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.project-item-line-2-inner-list",
+    "text": "o o o o",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -794.75)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.project-item-line-2-inner-list",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -794.75)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.project-item-line-2-inner-list",
+    "text": "A A A A",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -794.75)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.project-item-line-2-inner-list",
+    "text": "I I I I",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -794.75)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.project-item-line-2-inner-list",
+    "text": "A A A A",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -794.75)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.project-item-line-2-inner-list",
+    "text": "t t t t",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -794.75)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.project-item-line-2-inner-list",
+    "text": "l l l l",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -794.75)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   }
+  ],
+  "wapi": [
+   {
+    "name": "arrow-animation",
+    "target": "div.end-bottom-arrow",
+    "duration": 3000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "arrow-animation",
+    "target": "div.end-bottom-arrow",
+    "duration": 3000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "text-animation",
+    "target": "div",
+    "duration": 3000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "text-animation",
+    "target": "div",
+    "duration": 3000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "arrow-animation",
+    "target": "div.end-bottom-arrow",
+    "duration": 3000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "arrow-animation",
+    "target": "div.end-bottom-arrow",
+    "duration": 3000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   }
+  ],
+  "hover": [],
+  "scroll": [
+   {
+    "el": "div.preloader-percent-digit",
+    "attr": "style",
+    "from": "transform: translateY(-5.00434%) translateY(-0.05em);",
+    "to": "transform: translateY(-21.0882%) translateY(-0.05em);",
+    "y": 0
+   },
+   {
+    "el": "button",
+    "attr": "style",
+    "from": "display: block; pointer-events: auto; opacity: 1; transform: translate",
+    "to": "display: block; pointer-events: auto; opacity: 1; transform: translate",
+    "y": 0
+   }
+  ],
+  "headerAfterScroll": {
+   "bg": "rgba(0, 0, 0, 0)",
+   "height": 146,
+   "shadow": "none",
+   "blur": "none",
+   "transform": "none",
+   "position": "fixed",
+   "class": ""
+  }
+ },
+ "responsive": {
+  "mediaQueries": [
+   "(max-width: 812px)",
+   "(min-aspect-ratio: 21 / 9)",
+   "(max-width: 380px)",
+   "(max-width: 400px)",
+   "(hover: hover)",
+   "(max-width: 1000px)",
+   "(max-height: 650px)",
+   "(max-height: 1080px) and (max-width: 812px) and (min-width: 380px)",
+   "(min-aspect-ratio: 21/9)",
+   "(max-width: 480px)",
+   "(max-width: 560px)",
+   "(min-width: 1600px)",
+   "(min-width: 1000px) and (hover: hover)",
+   "(max-width: 1200px)"
+  ]
+ },
+ "fontFaces": [
+  "Aeonik · 400 · url(\"/assets/fonts/Aeonik-Regular.woff2\") format(\"woff2\"), url(\"/assets/fonts/Ae",
+  "Aeonik · 500 · url(\"/assets/fonts/Aeonik-Medium.woff2\") format(\"woff2\"), url(\"/assets/fonts/Aeo",
+  "Aeonik · 400 · url(\"/assets/fonts/Aeonik-RegularItalic.woff2\") format(\"woff2\"), url(\"/assets/fo",
+  "IBMPlexMono · 400 · url(\"/assets/fonts/IBMPlexMono-Regular.woff2\") format(\"woff2\"), url(\"/assets/fon",
+  "IBMPlexMono · 500 · url(\"/assets/fonts/IBMPlexMono-Medium.woff2\") format(\"woff2\"), url(\"/assets/font",
+  "LusionMono · 400 · url(\"/assets/fonts/LusionMono.woff2\") format(\"woff2\"), url(\"/assets/fonts/Lusion"
+ ],
+ "tech": {
+  "detected": [
+   "GA/GTM"
+  ],
+  "generator": "",
+  "scripts": [
+   "https://www.googletagmanager.com/gtag/js?id=G-W2XC5XK9QJ",
+   "https://lusion.co/_astro/hoisted.CUO_IjfL.js"
+  ],
+  "stylesheets": [
+   "https://lusion.co/_astro/about.CNa9RfUh.css"
+  ],
+  "dataAttrs": [
+   "data-scroll-to"
+  ]
+ },
+ "content": {
+  "h1": [
+   "We create 3D visual storytelling and interactive web experiences that help brands stand out"
+  ],
+  "nav": [
+   "HOME\nHOME",
+   "ABOUT US\nABOUT US",
+   "PROJECTS\nPROJECTS",
+   "LABS\nLABS"
+  ],
+  "ctas": [
+   "BACK",
+   "LET'S TALK",
+   "MENU\nCLOSE",
+   "CONTACT\nCONTACT",
+   "Let's talk",
+   "PLAY",
+   "MUTE"
+  ],
+  "sections": [
+   "We combine design, motion, 3D, and development to create digital experiences that feel visually striking and technically seamless. From campaign launches to immersive brand worlds, we build work that captures attention and invites interaction."
+  ],
+  "footer": "",
+  "wordCount": 960
+ },
+ "requests": {
+  "document": 3,
+  "script": 7,
+  "stylesheet": 1,
+  "image": 46,
+  "font": 6,
+  "xhr": 24,
+  "media": 2,
+  "fetch": 2
+ },
+ "consoleErrors": [
+  "error: Failed to load resource: the server responded with a status of 401 ()",
+  "error: THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Canvas has an existing context of a different type"
+ ],
+ "screens": {
+  "desktop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_fold.png",
+  "mobile_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_fold.png"
+ },
+ "htmlBytes": 112408,
+ "cssBytes": 90368
+}

@@ -1,0 +1,835 @@
+<!DOCTYPE html><html lang="ar" dir="rtl" data-scroll="native" class="m-hascur gl-ready loaded" style="--p: 1.0000;"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>AURELIS — سمّاعات رأس للإصغاء الحقيقي</title>
+  <meta name="description" content="AURELIS علامة سمّاعات رأس متخيّلة: عزل ضوضاء تكيّفي، محرّكات صوت مضبوطة يدوياً، وهيكل من الألمنيوم والجلد المدبوغ.">
+  <meta name="theme-color" content="#0a0908">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&amp;family=Unbounded:wght@300;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/base.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script type="importmap">
+  { "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }
+  </script>
+</head>
+<body>
+
+<!-- ═══════════ مكتبة الرموز والرسوم المتجهة ═══════════ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="g-shine" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".38"></stop>
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"></stop>
+      <stop offset="1" stop-color="#000" stop-opacity=".35"></stop>
+    </linearGradient>
+    <linearGradient id="g-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9cf9a"></stop><stop offset="1" stop-color="#a97f3b"></stop>
+    </linearGradient>
+  </defs>
+
+  <symbol id="ic-feather" viewBox="0 0 48 48"><path d="M10 38 L34 14 C40 8 42 6 42 6 C42 6 40 20 32 28 C26 34 20 34 20 34 L10 44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path><path d="M16 32 L30 18 M22 36 L34 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></symbol>
+  <symbol id="ic-wave" viewBox="0 0 48 48"><path d="M4 24 H10 L14 12 L20 36 L26 8 L32 40 L36 20 L40 24 H44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+  <symbol id="ic-shield" viewBox="0 0 48 48"><path d="M24 4 L40 10 V24 C40 33 33 40 24 44 C15 40 8 33 8 24 V10 Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"></path><path d="M17 24 L22 29 L32 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+  <symbol id="ic-battery" viewBox="0 0 48 48"><rect x="5" y="14" width="34" height="20" rx="5" fill="none" stroke="currentColor" stroke-width="2.4"></rect><rect x="41" y="20" width="3" height="8" rx="1.5" fill="currentColor"></rect><path d="M12 20 H26 M12 28 H32" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path></symbol>
+  <symbol id="ic-ear" viewBox="0 0 48 48"><path d="M16 36 C16 30 22 28 22 22 C22 16 12 16 12 24 M14 24 C14 12 22 6 30 8 C38 10 40 20 36 28 C33 34 30 34 30 38 C30 42 26 44 22 42" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path></symbol>
+  <symbol id="ic-link" viewBox="0 0 48 48"><path d="M20 28 L28 20 M18 18 L14 22 C10 26 10 32 14 34 C18 38 22 36 26 32 M30 30 L34 26 C38 22 38 16 34 14 C30 10 26 12 22 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path></symbol>
+  <symbol id="ic-mic" viewBox="0 0 48 48"><rect x="17" y="5" width="14" height="24" rx="7" fill="none" stroke="currentColor" stroke-width="2.4"></rect><path d="M10 22 C10 31 16 36 24 36 C32 36 38 31 38 22 M24 36 V44 M17 44 H31" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"></path></symbol>
+  <symbol id="ic-arrow" viewBox="0 0 24 24"><path d="M19 12 H5 M11 6 L5 12 L11 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></symbol>
+  <symbol id="ic-plus" viewBox="0 0 24 24"><path d="M12 5 V19 M5 12 H19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></symbol>
+  <symbol id="ic-star" viewBox="0 0 24 24"><path d="M12 2 L14.6 8.6 L21.6 9.2 L16.3 13.8 L17.9 20.7 L12 17 L6.1 20.7 L7.7 13.8 L2.4 9.2 L9.4 8.6 Z" fill="currentColor"></path></symbol>
+  <symbol id="ic-spark" viewBox="0 0 24 24"><path d="M12 1 C12.6 7 17 11.4 23 12 C17 12.6 12.6 17 12 23 C11.4 17 7 12.6 1 12 C7 11.4 11.4 7 12 1 Z" fill="currentColor"></path></symbol>
+  <symbol id="ic-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"></rect><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"></circle><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"></circle></symbol>
+  <symbol id="ic-yt" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"></rect><path d="M10 9.2 L15 12 L10 14.8 Z" fill="currentColor"></path></symbol>
+  <symbol id="ic-x" viewBox="0 0 24 24"><path d="M4 4 L20 20 M20 4 L4 20" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"></path></symbol>
+  <symbol id="ic-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"></rect><path d="M8 10 V17 M8 7 V7.2 M12 17 V10 M12 13 C12 10 16 10 16 13 V17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></symbol>
+
+  <!-- شعار -->
+  <symbol id="logo-mark" viewBox="0 0 40 40">
+    <circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="2"></circle>
+    <path d="M9 24 C9 10 31 10 31 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path>
+    <rect x="6" y="22" width="6" height="11" rx="3" fill="currentColor"></rect>
+    <rect x="28" y="22" width="6" height="11" rx="3" fill="currentColor"></rect>
+  </symbol>
+
+  <!-- رسم المنتج: نوكس (مغلقة) -->
+  <symbol id="hp-nox" viewBox="0 0 400 300">
+    <path d="M72 168 C64 30 336 30 328 168" fill="none" class="s2" stroke-width="12" stroke-linecap="round"></path>
+    <path d="M112 96 C150 58 250 58 288 96" fill="none" class="s3" stroke-width="22" stroke-linecap="round"></path>
+    <rect x="58" y="150" width="14" height="40" rx="7" class="f2"></rect>
+    <rect x="328" y="150" width="14" height="40" rx="7" class="f2"></rect>
+    <ellipse cx="62" cy="216" rx="44" ry="62" class="f3"></ellipse>
+    <ellipse cx="80" cy="212" rx="46" ry="64" class="f1"></ellipse>
+    <ellipse cx="80" cy="212" rx="46" ry="64" fill="url(#g-shine)"></ellipse>
+    <ellipse cx="86" cy="212" rx="30" ry="44" fill="none" class="s2" stroke-width="3"></ellipse>
+    <ellipse cx="86" cy="212" rx="14" ry="20" class="f2"></ellipse>
+    <ellipse cx="338" cy="216" rx="44" ry="62" class="f3"></ellipse>
+    <ellipse cx="320" cy="212" rx="46" ry="64" class="f1"></ellipse>
+    <ellipse cx="320" cy="212" rx="46" ry="64" fill="url(#g-shine)"></ellipse>
+    <ellipse cx="314" cy="212" rx="30" ry="44" fill="none" class="s2" stroke-width="3"></ellipse>
+    <ellipse cx="314" cy="212" rx="14" ry="20" class="f2"></ellipse>
+  </symbol>
+
+  <!-- لومن (مفتوحة الخلف: شبكة) -->
+  <symbol id="hp-lumen" viewBox="0 0 400 300">
+    <path d="M78 170 C70 24 330 24 322 170" fill="none" class="s2" stroke-width="9" stroke-linecap="round"></path>
+    <path d="M100 100 C150 56 250 56 300 100" fill="none" class="s3" stroke-width="16" stroke-linecap="round"></path>
+    <path d="M122 100 C160 70 240 70 278 100" fill="none" class="s2" stroke-width="2" stroke-dasharray="4 7"></path>
+    <rect x="62" y="152" width="12" height="36" rx="6" class="f2"></rect>
+    <rect x="326" y="152" width="12" height="36" rx="6" class="f2"></rect>
+    <circle cx="72" cy="218" r="58" class="f3"></circle>
+    <circle cx="86" cy="214" r="56" class="f1"></circle>
+    <circle cx="86" cy="214" r="42" fill="none" class="s2" stroke-width="2"></circle>
+    <circle cx="86" cy="214" r="30" fill="none" class="s2" stroke-width="2" stroke-dasharray="3 5"></circle>
+    <circle cx="86" cy="214" r="16" fill="none" class="s2" stroke-width="2"></circle>
+    <circle cx="86" cy="214" r="56" fill="url(#g-shine)"></circle>
+    <circle cx="328" cy="218" r="58" class="f3"></circle>
+    <circle cx="314" cy="214" r="56" class="f1"></circle>
+    <circle cx="314" cy="214" r="42" fill="none" class="s2" stroke-width="2"></circle>
+    <circle cx="314" cy="214" r="30" fill="none" class="s2" stroke-width="2" stroke-dasharray="3 5"></circle>
+    <circle cx="314" cy="214" r="16" fill="none" class="s2" stroke-width="2"></circle>
+    <circle cx="314" cy="214" r="56" fill="url(#g-shine)"></circle>
+  </symbol>
+
+  <!-- فيسبر (على الأذن، خفيفة) -->
+  <symbol id="hp-vesper" viewBox="0 0 400 300">
+    <path d="M94 176 C90 52 310 52 306 176" fill="none" class="s2" stroke-width="7" stroke-linecap="round"></path>
+    <path d="M130 98 C160 76 240 76 270 98" fill="none" class="s3" stroke-width="14" stroke-linecap="round"></path>
+    <rect x="86" y="160" width="10" height="30" rx="5" class="f2"></rect>
+    <rect x="304" y="160" width="10" height="30" rx="5" class="f2"></rect>
+    <ellipse cx="86" cy="220" rx="30" ry="40" class="f3"></ellipse>
+    <ellipse cx="98" cy="217" rx="32" ry="42" class="f1"></ellipse>
+    <ellipse cx="98" cy="217" rx="32" ry="42" fill="url(#g-shine)"></ellipse>
+    <ellipse cx="102" cy="217" rx="16" ry="22" fill="none" class="s2" stroke-width="3"></ellipse>
+    <ellipse cx="314" cy="220" rx="30" ry="40" class="f3"></ellipse>
+    <ellipse cx="302" cy="217" rx="32" ry="42" class="f1"></ellipse>
+    <ellipse cx="302" cy="217" rx="32" ry="42" fill="url(#g-shine)"></ellipse>
+    <ellipse cx="298" cy="217" rx="16" ry="22" fill="none" class="s2" stroke-width="3"></ellipse>
+  </symbol>
+</svg>
+
+<canvas id="gl" class="gl-bg" aria-hidden="true" data-engine="three.js r169" width="1440" height="900" style="width: 1440px; height: 900px;" data-fps="0.6"></canvas>
+<div class="m-bar" aria-hidden="true"></div>
+
+<!-- ═══════════ شاشة الاستهلال ═══════════ -->
+<div class="curtain" id="curtain" aria-hidden="true">
+  <div class="curtain-in">
+    <svg class="curtain-mark" width="54" height="54"><use href="#logo-mark"></use></svg>
+    <span class="curtain-word">AURELIS</span>
+    <span class="curtain-bar"><i></i></span>
+  </div>
+</div>
+
+<!-- ═══════════ الرأس ═══════════ -->
+<header class="top stuck" id="top">
+  <a class="brand" href="#hero" data-hot="" aria-label="AURELIS — الرئيسية">
+    <svg width="30" height="30"><use href="#logo-mark"></use></svg>
+    <span>AURELIS</span>
+  </a>
+  <nav class="nav" aria-label="التنقّل الرئيسي">
+    <a href="#manifesto" class="ul">الفلسفة</a>
+    <a href="#anatomy" class="ul">التشريح</a>
+    <a href="#lineup" class="ul">الطُّرُز</a>
+    <a href="#craft" class="ul">الورشة</a>
+    <a href="#config" class="ul">خصّصها</a>
+    <a href="#sound" class="ul">الصوت</a>
+    <a href="#faq" class="ul">الأسئلة</a>
+  </nav>
+  <a class="btn btn-sm" href="#reserve" data-magnet="0.3">
+    <span>احجز نسختك</span>
+    <svg width="16" height="16"><use href="#ic-arrow"></use></svg>
+  </a>
+  <button class="burger" aria-label="القائمة" aria-expanded="false" id="burger"><i></i><i></i></button>
+</header>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <a href="#manifesto">الفلسفة</a>
+  <a href="#anatomy">التشريح</a>
+  <a href="#lineup">الطُّرُز</a>
+  <a href="#craft">الورشة</a>
+  <a href="#config">خصّصها</a>
+  <a href="#sound">الصوت</a>
+  <a href="#faq">الأسئلة</a>
+  <a href="#reserve" class="drawer-cta">احجز نسختك</a>
+</aside>
+
+<main class="content">
+
+  <!-- ═══════════ ١. البطل ═══════════ -->
+  <section class="hero" id="hero" data-stage="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow in" data-reveal=""><i class="dot"></i> سمّاعات رأس · دفعة أولى محدودة · 2027</p>
+        <h1 class="display m-split in" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">أصغِ</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">كما</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">لم</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">تُصغِ</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.22s;">من</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.275s;">قبل</span></span></h1>
+        <p class="lead in" data-reveal="" data-d="2">
+          صنعنا في AURELIS سمّاعة تُخفض ضجيج العالم حتى تسمع ما كان مختبئاً فيه:
+          أنفاس العازف قبل النغمة، وارتجاف الوتر بعدها، والصمت الذي يفصل بينهما.
+        </p>
+        <div class="cta-row in" data-reveal="" data-d="3">
+          <a class="btn" href="#lineup" data-magnet="0.3">
+            <span>تعرّف على الطُّرُز</span>
+            <svg width="18" height="18"><use href="#ic-arrow"></use></svg>
+          </a>
+          <a class="btn btn-ghost" href="#anatomy" data-magnet="0.3">
+            <span>شاهد التشريح</span>
+          </a>
+        </div>
+        <ul class="mini-stats in" data-reveal="" data-d="4">
+          <li><b>48</b><span>ساعة تشغيل</span></li>
+          <li><b>42</b><span>ديسيبل عزل</span></li>
+          <li><b>285</b><span>غراماً فقط</span></li>
+        </ul>
+      </div>
+      <div class="hero-tags" aria-hidden="true">
+        <span class="tag t1">محرّك 40 ملم<i></i></span>
+        <span class="tag t2">هيكل ألمنيوم مُشغَّل<i></i></span>
+        <span class="tag t3">وسادة جلد مدبوغ<i></i></span>
+      </div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">
+      <span>مرّر</span>
+      <svg width="14" height="40" viewBox="0 0 14 40"><rect x="1" y="1" width="12" height="38" rx="6" fill="none" stroke="currentColor" stroke-width="1.5"></rect><circle class="sh-dot" cx="7" cy="10" r="2.5" fill="currentColor"></circle></svg>
+    </div>
+  </section>
+
+  <!-- شريط ١ -->
+  <div class="band" data-marquee="38" aria-hidden="true" data-mq-done="1">
+    <div class="band-row m-mq-row" style="animation-duration: 38s;">
+      <span>عزل ضوضاء تكيّفي</span><svg width="22" height="22"><use href="#ic-spark"></use></svg>
+      <span>صوت مكاني بتتبّع الرأس</span><svg width="22" height="22"><use href="#ic-spark"></use></svg>
+      <span>48 ساعة بشحنة واحدة</span><svg width="22" height="22"><use href="#ic-spark"></use></svg>
+      <span>ألمنيوم مُشغَّل بالحاسوب</span><svg width="22" height="22"><use href="#ic-spark"></use></svg>
+      <span>ثماني ميكروفونات للمكالمات</span><svg width="22" height="22"><use href="#ic-spark"></use></svg>
+      <span>اتصال بجهازين معاً</span><svg width="22" height="22"><use href="#ic-spark"></use></svg>
+    </div>
+  <div class="band-row m-mq-row" aria-hidden="true" style="animation-duration: 38s;">
+      <span>عزل ضوضاء تكيّفي</span><svg width="22" height="22"><use href="#ic-spark"></use></svg>
+      <span>صوت مكاني بتتبّع الرأس</span><svg width="22" height="22"><use href="#ic-spark"></use></svg>
+      <span>48 ساعة بشحنة واحدة</span><svg width="22" height="22"><use href="#ic-spark"></use></svg>
+      <span>ألمنيوم مُشغَّل بالحاسوب</span><svg width="22" height="22"><use href="#ic-spark"></use></svg>
+      <span>ثماني ميكروفونات للمكالمات</span><svg width="22" height="22"><use href="#ic-spark"></use></svg>
+      <span>اتصال بجهازين معاً</span><svg width="22" height="22"><use href="#ic-spark"></use></svg>
+    </div></div>
+
+  <!-- ═══════════ ٢. الفلسفة ═══════════ -->
+  <section class="manifesto veil-l" id="manifesto" data-stage="manifesto">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal=""><i class="dot"></i> فلسفتنا</p>
+      <h2 class="statement" id="scrub"><span class="w">نؤمن</span> <span class="w">أن</span> <span class="w">أجمل</span> <span class="w">سمّاعة</span> <span class="w">هي</span> <span class="w">التي</span> <span class="w">تنساها</span> <span class="w">وأنت</span> <span class="w">تسمع.</span> <span class="w">لذلك</span> <span class="w">صمّمنا</span> <span class="w">كل</span> <span class="w">غرام</span> <span class="w">فيها</span> <span class="w">لِيختفي:</span> <span class="w">وزن</span> <span class="w">موزَّع</span> <span class="w">بلا</span> <span class="w">ضغط،</span> <span class="w">وعزل</span> <span class="w">لا</span> <span class="w">يشعرك</span> <span class="w">بالانغلاق،</span> <span class="w">وصوت</span> <span class="w">يبدو</span> <span class="w">كأنه</span> <span class="w">يأتي</span> <span class="w">من</span> <span class="w">الغرفة</span> <span class="w">لا</span> <span class="w">من</span> <span class="w">الأذنين.</span></h2>
+      <div class="principles">
+        <article class="pcard" data-reveal="" data-d="1">
+          <svg class="pi" width="44" height="44"><use href="#ic-feather"></use></svg>
+          <h3>خفيفة كالهواء</h3>
+          <p>ثلثا الهيكل من سبيكة ألمنيوم مجوّفة، وتتوزّع الكتلة على القوس كله فلا تثقل عند الأذن.</p>
+          <i class="pline"></i>
+        </article>
+        <article class="pcard" data-reveal="" data-d="2">
+          <svg class="pi" width="44" height="44"><use href="#ic-wave"></use></svg>
+          <h3>صوت بلا تلوين</h3>
+          <p>نضبط كل زوج يدوياً أمام ميكروفون قياس حتى يتطابق منحناه مع المنحنى المرجعي بفارق نصف ديسيبل.</p>
+          <i class="pline"></i>
+        </article>
+        <article class="pcard" data-reveal="" data-d="3">
+          <svg class="pi" width="44" height="44"><use href="#ic-shield"></use></svg>
+          <h3>تدوم سنوات</h3>
+          <p>الوسادات والبطارية والقوس كلها قطع تُستبدل بمفك واحد، لأن ما يُصلَح لا يُرمى.</p>
+          <i class="pline"></i>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ٣. التشريح (مسرح مثبّت) ═══════════ -->
+  <section class="anatomy" id="anatomy" data-stage="anatomy" data-pin="" style="height: 520vh; --sp: 1.0000;">
+    <div class="stage">
+      <div class="a-head">
+        <p class="eyebrow"><i class="dot"></i> التشريح</p>
+        <h2 class="h2 m-split in" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">من</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">الداخل</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">إلى</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">الأذن</span></span></h2>
+      </div>
+
+      <div class="a-rail" aria-hidden="true">
+        <span class=""><b>01</b>الغلاف</span>
+        <span><b>02</b>المحرّك</span>
+        <span class=""><b>03</b>الوسادة</span>
+        <span class="on"><b>04</b>الإطار</span>
+        <i class="a-fill"></i>
+      </div>
+
+      <div class="scene a-scene" data-i="0">
+        <article class="a-card">
+          <span class="a-num">01</span>
+          <h3>غلاف يُصقَل ثلاث مرّات</h3>
+          <p>
+            يُخرط الغلاف من كتلة ألمنيوم واحدة، ثم يُصقل ويُؤكسَد ويُطلى بطبقة شفافة
+            تقاوم الخدوش. الحافة منحنية بنصف قطر يطابق راحة الكفّ، فتلتقطها دون أن تنزلق.
+          </p>
+          <ul class="a-specs">
+            <li><b>6063</b><span>سبيكة ألمنيوم</span></li>
+            <li><b>0.4</b><span>مم سمك الجدار</span></li>
+          </ul>
+        </article>
+      </div>
+      <div class="scene a-scene" data-i="1">
+        <article class="a-card">
+          <span class="a-num">02</span>
+          <h3>محرّك بغشاء قزحي</h3>
+          <p>
+            غشاء بقطر 40 ملم مطليّ بطبقة رقيقة من البريليوم، خفيف حتى يتبع الإشارة
+            في جزء من المليون من الثانية، وصلب حتى لا يتشوّه عند الجهير العميق.
+          </p>
+          <ul class="a-specs">
+            <li><b>40</b><span>ملم قطر الغشاء</span></li>
+            <li><b>0.06%</b><span>تشوّه توافقي</span></li>
+          </ul>
+        </article>
+      </div>
+      <div class="scene a-scene" data-i="2">
+        <article class="a-card">
+          <span class="a-num">03</span>
+          <h3>وسادة تحفظ شكل أذنك</h3>
+          <p>
+            رغوة ذاكرة بكثافتين تحت جلد مدبوغ نباتياً. تتمدّد خمس دقائق ثم تستقرّ،
+            فتغلق الفراغ حول الأذن دون أن تضغط على الفكّ أو النظّارة.
+          </p>
+          <ul class="a-specs">
+            <li><b>2</b><span>كثافة رغوة</span></li>
+            <li><b>11</b><span>ملم عمق الوسادة</span></li>
+          </ul>
+        </article>
+      </div>
+      <div class="scene a-scene on" data-i="3">
+        <article class="a-card">
+          <span class="a-num">04</span>
+          <h3>قوس يلتفّ ولا ينكسر</h3>
+          <p>
+            شريط فولاذ نابضي داخل غلاف جلدي، اختبرناه على أكثر من مئة ألف عملية فتح
+            وإغلاق. يتّسع لرؤوس صغيرة وكبيرة بلا مفصل واحد قابل للكسر.
+          </p>
+          <ul class="a-specs">
+            <li><b>100k+</b><span>دورة اختبار</span></li>
+            <li><b>285</b><span>غراماً إجمالاً</span></li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ٤. الأرقام ═══════════ -->
+  <section class="numbers veil-l" id="numbers" data-stage="numbers">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal=""><i class="dot"></i> بالأرقام</p>
+      <h2 class="h2 m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">أرقام</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">تُسمَع</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">قبل</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">أن</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.22s;">تُقرأ</span></span></h2>
+      <div class="num-grid">
+        <div class="num" data-reveal="" data-d="1">
+          <svg class="num-ic" width="34" height="34"><use href="#ic-battery"></use></svg>
+          <b><span data-count="48">0</span><small>ساعة</small></b>
+          <p>تشغيل متواصل مع العزل مفعّلاً، وخمس ساعات إضافية من شحن عشر دقائق.</p>
+          <svg class="num-bar" viewBox="0 0 200 6" preserveAspectRatio="none"><rect width="200" height="6" rx="3" fill="rgba(255,255,255,.1)"></rect><rect class="fillbar" width="170" height="6" rx="3" fill="url(#g-gold)"></rect></svg>
+        </div>
+        <div class="num" data-reveal="" data-d="2">
+          <svg class="num-ic" width="34" height="34"><use href="#ic-ear"></use></svg>
+          <b><span data-count="42">0</span><small>dB</small></b>
+          <p>خفض للضجيج منخفض التردّد، بمعالج يُحدّث المعاملات ألف مرة في الثانية.</p>
+          <svg class="num-bar" viewBox="0 0 200 6" preserveAspectRatio="none"><rect width="200" height="6" rx="3" fill="rgba(255,255,255,.1)"></rect><rect class="fillbar" width="150" height="6" rx="3" fill="url(#g-gold)"></rect></svg>
+        </div>
+        <div class="num" data-reveal="" data-d="3">
+          <svg class="num-ic" width="34" height="34"><use href="#ic-mic"></use></svg>
+          <b><span data-count="8">0</span><small>ميكروفونات</small></b>
+          <p>ستة منها تلتقط صوتك وحده، واثنان يقرآن الريح ويحذفانها قبل أن تصل المكالمة.</p>
+          <svg class="num-bar" viewBox="0 0 200 6" preserveAspectRatio="none"><rect width="200" height="6" rx="3" fill="rgba(255,255,255,.1)"></rect><rect class="fillbar" width="120" height="6" rx="3" fill="url(#g-gold)"></rect></svg>
+        </div>
+        <div class="num" data-reveal="" data-d="4">
+          <svg class="num-ic" width="34" height="34"><use href="#ic-link"></use></svg>
+          <b><span data-count="2">0</span><small>جهازان</small></b>
+          <p>تنتقل من الحاسوب إلى الهاتف في لحظة، دون أن تفتح إعدادات البلوتوث مرّة واحدة.</p>
+          <svg class="num-bar" viewBox="0 0 200 6" preserveAspectRatio="none"><rect width="200" height="6" rx="3" fill="rgba(255,255,255,.1)"></rect><rect class="fillbar" width="70" height="6" rx="3" fill="url(#g-gold)"></rect></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ٥. الطُّرُز ═══════════ -->
+  <section class="lineup" id="lineup" data-stage="lineup">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow" data-reveal=""><i class="dot"></i> الطُّرُز</p>
+        <h2 class="h2 m-split in" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">ثلاث</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">سمّاعات،</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">ثلاث</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">طرق</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.22s;">للإصغاء</span></span></h2>
+        <p class="sub in" data-reveal="" data-d="1">لكل نموذج مزاج وحكاية. اختر ما يناسب غرفتك وطريقك وساعات تركيزك.</p>
+      </div>
+      <div class="cards">
+
+        <article class="prod in" data-reveal="" data-d="1" style="--c1:#1d1b1a;--c2:#c9a15b;--c3:#3a302a">
+          <div class="prod-art">
+            <i class="prod-glow"></i>
+            <svg viewBox="0 0 400 300" role="img" aria-label="رسم سمّاعة Nox"><use href="#hp-nox"></use></svg>
+            <span class="prod-badge">الأكثر طلباً</span>
+          </div>
+          <div class="prod-body">
+            <header>
+              <h3>Nox <small>نوكس</small></h3>
+              <span class="price">489 <i>دولاراً</i></span>
+            </header>
+            <p>مغلقة الخلف بعزل ضوضاء تكيّفي. للطائرات والمقاهي والمكاتب المفتوحة.</p>
+            <ul class="chips">
+              <li>عزل 42 dB</li><li>48 ساعة</li><li>285 غ</li>
+            </ul>
+            <a class="prod-link" href="#config" data-hot="">
+              <span>خصّصها</span><svg width="18" height="18"><use href="#ic-arrow"></use></svg>
+            </a>
+          </div>
+          <i class="prod-line"></i>
+        </article>
+
+        <article class="prod in" data-reveal="" data-d="2" style="--c1:#e8dfcf;--c2:#8c6c37;--c3:#2b2420">
+          <div class="prod-art">
+            <i class="prod-glow"></i>
+            <svg viewBox="0 0 400 300" role="img" aria-label="رسم سمّاعة Lumen"><use href="#hp-lumen"></use></svg>
+            <span class="prod-badge alt">جديد</span>
+          </div>
+          <div class="prod-body">
+            <header>
+              <h3>Lumen <small>لومن</small></h3>
+              <span class="price">549 <i>دولاراً</i></span>
+            </header>
+            <p>مفتوحة الخلف لمسرح صوتي واسع. للاستوديو وللجلسات الهادئة في البيت.</p>
+            <ul class="chips">
+              <li>غشاء 50 ملم</li><li>سلكية + لاسلكية</li><li>310 غ</li>
+            </ul>
+            <a class="prod-link" href="#config" data-hot="">
+              <span>خصّصها</span><svg width="18" height="18"><use href="#ic-arrow"></use></svg>
+            </a>
+          </div>
+          <i class="prod-line"></i>
+        </article>
+
+        <article class="prod in" data-reveal="" data-d="3" style="--c1:#b3452b;--c2:#d9d4cb;--c3:#1b1514">
+          <div class="prod-art">
+            <i class="prod-glow"></i>
+            <svg viewBox="0 0 400 300" role="img" aria-label="رسم سمّاعة Vesper"><use href="#hp-vesper"></use></svg>
+            <span class="prod-badge alt">للسفر</span>
+          </div>
+          <div class="prod-body">
+            <header>
+              <h3>Vesper <small>فيسبر</small></h3>
+              <span class="price">329 <i>دولاراً</i></span>
+            </header>
+            <p>على الأذن، تُطوى فتدخل جيب المعطف. ستون ساعة وخفّة تنسيك أنها معك.</p>
+            <ul class="chips">
+              <li>عزل 30 dB</li><li>60 ساعة</li><li>198 غ</li>
+            </ul>
+            <a class="prod-link" href="#config" data-hot="">
+              <span>خصّصها</span><svg width="18" height="18"><use href="#ic-arrow"></use></svg>
+            </a>
+          </div>
+          <i class="prod-line"></i>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- شريط ٢ -->
+  <div class="band band-big" data-marquee="52" data-dir="rtl" aria-hidden="true" data-mq-done="1">
+    <div class="band-row m-mq-row" style="animation-duration: 52s; animation-direction: reverse;">
+      <span>AURELIS</span><i class="band-dot"></i>
+      <span class="outline">LISTEN CLOSER</span><i class="band-dot"></i>
+      <span>AURELIS</span><i class="band-dot"></i>
+      <span class="outline">LISTEN CLOSER</span><i class="band-dot"></i>
+    </div>
+  <div class="band-row m-mq-row" aria-hidden="true" style="animation-duration: 52s; animation-direction: reverse;">
+      <span>AURELIS</span><i class="band-dot"></i>
+      <span class="outline">LISTEN CLOSER</span><i class="band-dot"></i>
+      <span>AURELIS</span><i class="band-dot"></i>
+      <span class="outline">LISTEN CLOSER</span><i class="band-dot"></i>
+    </div></div>
+
+  <!-- ═══════════ ٦. الورشة (تمرير أفقي) ═══════════ -->
+  <section class="craft" id="craft" data-stage="craft">
+    <div class="hwrap" id="hwrap">
+      <div class="hpin">
+        <div class="craft-head">
+          <p class="eyebrow"><i class="dot"></i> الورشة</p>
+          <h2 class="h2 m-split in" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">ستّ</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">خامات،</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">ولا</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">واحدة</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.22s;">منها</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.275s;">عَجَلة</span></span></h2>
+          <p class="sub">نختار كل مادة لما تفعله بالصوت وباليد، لا لما تفعله في الكتالوج.</p>
+        </div>
+        <div class="hrow" id="hrow" style="transform: translate3d(892.7px, 0px, 0px);">
+
+          <article class="mat">
+            <div class="mat-art">
+              <svg viewBox="0 0 300 220" aria-hidden="true">
+                <defs><pattern id="p-alu" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#8d8f94"></rect><path d="M0 3 H6" stroke="#c9cbd0" stroke-width=".7"></path></pattern></defs>
+                <rect width="300" height="220" fill="url(#p-alu)"></rect>
+                <circle cx="150" cy="110" r="70" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"></circle>
+                <circle cx="150" cy="110" r="44" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"></circle>
+                <rect width="300" height="220" fill="url(#g-shine)"></rect>
+              </svg>
+            </div>
+            <h3>ألمنيوم 6063</h3>
+            <p>يُخرط ويُؤكسَد بلون ساتان. يمتصّ الاهتزاز غير المرغوب قبل أن يلوّن الصوت.</p>
+            <span class="mat-no">01</span>
+          </article>
+
+          <article class="mat">
+            <div class="mat-art">
+              <svg viewBox="0 0 300 220" aria-hidden="true">
+                <defs><pattern id="p-leather" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#3b2a20"></rect><circle cx="3" cy="3" r="1.6" fill="#241912"></circle><circle cx="10" cy="9" r="1.3" fill="#4b362a"></circle><circle cx="6" cy="12" r="1" fill="#241912"></circle></pattern></defs>
+                <rect width="300" height="220" fill="url(#p-leather)"></rect>
+                <path d="M0 150 C80 110 160 190 300 140" fill="none" stroke="#d8b98a" stroke-opacity=".6" stroke-width="2" stroke-dasharray="7 6"></path>
+                <rect width="300" height="220" fill="url(#g-shine)"></rect>
+              </svg>
+            </div>
+            <h3>جلد مدبوغ نباتياً</h3>
+            <p>يُدبغ بالقشور ستة أسابيع. يتبدّل لونه مع الاستعمال ويصير أجمل عاماً بعد عام.</p>
+            <span class="mat-no">02</span>
+          </article>
+
+          <article class="mat">
+            <div class="mat-art">
+              <svg viewBox="0 0 300 220" aria-hidden="true">
+                <defs><pattern id="p-wool" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#4d4a44"></rect><path d="M0 0 L10 10 M10 0 L0 10" stroke="#6e6a62" stroke-width="1"></path></pattern></defs>
+                <rect width="300" height="220" fill="url(#p-wool)"></rect>
+                <ellipse cx="150" cy="110" rx="90" ry="54" fill="none" stroke="#ece4d3" stroke-opacity=".5" stroke-width="2"></ellipse>
+                <rect width="300" height="220" fill="url(#g-shine)"></rect>
+              </svg>
+            </div>
+            <h3>نسيج صوف مضغوط</h3>
+            <p>يغطّي الشبكة الداخلية، يمنع الغبار ويهدّئ الرنين الذي يسبّب الحدّة في الأعلى.</p>
+            <span class="mat-no">03</span>
+          </article>
+
+          <article class="mat">
+            <div class="mat-art">
+              <svg viewBox="0 0 300 220" aria-hidden="true">
+                <defs><linearGradient id="gr-ti" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d6a72"></stop><stop offset=".5" stop-color="#b5b1bd"></stop><stop offset="1" stop-color="#55525b"></stop></linearGradient></defs>
+                <rect width="300" height="220" fill="url(#gr-ti)"></rect>
+                <path d="M0 60 H300 M0 110 H300 M0 160 H300" stroke="#fff" stroke-opacity=".18"></path>
+                <circle cx="80" cy="110" r="22" fill="none" stroke="#2a2830" stroke-width="3"></circle>
+                <circle cx="150" cy="110" r="22" fill="none" stroke="#2a2830" stroke-width="3"></circle>
+                <circle cx="220" cy="110" r="22" fill="none" stroke="#2a2830" stroke-width="3"></circle>
+              </svg>
+            </div>
+            <h3>تيتانيوم للمفصّلات</h3>
+            <p>القطع الصغيرة الحاملة للحمل من تيتانيوم، أخفّ من الفولاذ وأقسى من الألمنيوم.</p>
+            <span class="mat-no">04</span>
+          </article>
+
+          <article class="mat">
+            <div class="mat-art">
+              <svg viewBox="0 0 300 220" aria-hidden="true">
+                <defs><linearGradient id="gr-wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b4527"></stop><stop offset="1" stop-color="#3b2514"></stop></linearGradient></defs>
+                <rect width="300" height="220" fill="url(#gr-wood)"></rect>
+                <path d="M0 30 C100 10 200 50 300 24 M0 70 C100 50 200 90 300 64 M0 110 C100 90 200 130 300 104 M0 150 C100 130 200 170 300 144 M0 190 C100 170 200 210 300 184" fill="none" stroke="#a87846" stroke-opacity=".45" stroke-width="1.6"></path>
+                <rect width="300" height="220" fill="url(#g-shine)"></rect>
+              </svg>
+            </div>
+            <h3>جوز مُعتّق للوحات</h3>
+            <p>اللوحة الخلفية في لومن من خشب الجوز، مجفّف ثلاث سنوات حتى يستقرّ رنينه.</p>
+            <span class="mat-no">05</span>
+          </article>
+
+          <article class="mat">
+            <div class="mat-art">
+              <svg viewBox="0 0 300 220" aria-hidden="true">
+                <defs><radialGradient id="gr-glass" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#d9f3f0"></stop><stop offset=".6" stop-color="#4d8f8a"></stop><stop offset="1" stop-color="#173a38"></stop></radialGradient></defs>
+                <rect width="300" height="220" fill="url(#gr-glass)"></rect>
+                <circle cx="110" cy="90" r="46" fill="#fff" fill-opacity=".14"></circle>
+                <circle cx="190" cy="130" r="64" fill="#fff" fill-opacity=".08"></circle>
+                <rect width="300" height="220" fill="url(#g-shine)"></rect>
+              </svg>
+            </div>
+            <h3>زجاج سافيري للحلقة</h3>
+            <p>الحلقة المضيئة على كل غلاف من زجاج مقاوم للخدش، يتوهّج بنبض الموسيقى.</p>
+            <span class="mat-no">06</span>
+          </article>
+
+        </div>
+        <div class="h-progress" aria-hidden="true"><i id="hbar" style="transform: scaleX(0.9963);"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ٧. المخصِّص ═══════════ -->
+  <section class="config veil-r" id="config" data-stage="config">
+    <div class="wrap">
+      <div class="cfg-panel glass" data-reveal="">
+        <p class="eyebrow"><i class="dot"></i> خصّصها</p>
+        <h2 class="h2 sm m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">اصنع</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">نسختك</span></span></h2>
+        <p class="sub">غيّر لون الغلاف والمعدن، وشاهد السمّاعة على يسارك تتبدّل مباشرة.</p>
+
+        <div class="cfg-group">
+          <h4>لون الغلاف <output id="paintName">حبر ليلي</output></h4>
+          <div class="swatches" id="paints" role="radiogroup" aria-label="لون الغلاف">
+            <button class="sw on" role="radio" aria-checked="true" data-color="#1d1b1a" data-name="حبر ليلي" style="--sw:#1d1b1a"></button>
+            <button class="sw" role="radio" aria-checked="false" data-color="#e8dfcf" data-name="عاج" style="--sw:#e8dfcf"></button>
+            <button class="sw" role="radio" aria-checked="false" data-color="#b3452b" data-name="جمر" style="--sw:#b3452b"></button>
+            <button class="sw" role="radio" aria-checked="false" data-color="#33493a" data-name="زيتون عميق" style="--sw:#33493a"></button>
+            <button class="sw" role="radio" aria-checked="false" data-color="#1c2a52" data-name="أزرق منتصف الليل" style="--sw:#1c2a52"></button>
+            <button class="sw" role="radio" aria-checked="false" data-color="#5a2f5e" data-name="عنّابي" style="--sw:#5a2f5e"></button>
+          </div>
+        </div>
+
+        <div class="cfg-group">
+          <h4>لمسة المعدن <output id="metalName">ذهب ساتان</output></h4>
+          <div class="swatches" id="metals" role="radiogroup" aria-label="لون المعدن">
+            <button class="sw metal on" role="radio" aria-checked="true" data-color="#c9a15b" data-name="ذهب ساتان" style="--sw:#c9a15b"></button>
+            <button class="sw metal" role="radio" aria-checked="false" data-color="#d6d9de" data-name="فضّة" style="--sw:#d6d9de"></button>
+            <button class="sw metal" role="radio" aria-checked="false" data-color="#4a4a52" data-name="غرافيت" style="--sw:#4a4a52"></button>
+            <button class="sw metal" role="radio" aria-checked="false" data-color="#c97b5c" data-name="نحاس وردي" style="--sw:#c97b5c"></button>
+          </div>
+        </div>
+
+        <div class="cfg-total">
+          <div>
+            <span>نسختك</span>
+            <b id="cfgSummary">Nox · حبر ليلي · ذهب ساتان</b>
+          </div>
+          <a class="btn" href="#reserve" data-magnet="0.3"><span>احجزها</span><svg width="18" height="18"><use href="#ic-arrow"></use></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ٨. الصوت ═══════════ -->
+  <section class="sound veil-l" id="sound" data-stage="sound">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow" data-reveal=""><i class="dot"></i> بصمة الصوت</p>
+        <h2 class="h2 m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">منحنى</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">واحد،</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">ثلاثة</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">أمزجة</span></span></h2>
+        <p class="sub" data-reveal="" data-d="1">بدّل المزاج من التطبيق أو من الزر الجانبي. شاهد أثره على المنحنى وعلى أرضية المسرح.</p>
+      </div>
+
+      <div class="snd glass" data-reveal="">
+        <div class="modes" id="modes" role="tablist">
+          <button class="mode" role="tab" aria-selected="false" data-mode="warm" data-ring="#e0724a">دافئ</button>
+          <button class="mode on" role="tab" aria-selected="true" data-mode="flat" data-ring="#c9a15b">محايد</button>
+          <button class="mode" role="tab" aria-selected="false" data-mode="bright" data-ring="#3fd0c0">ساطع</button>
+        </div>
+
+        <figure class="graph">
+          <svg viewBox="0 0 800 320" role="img" aria-label="منحنى الاستجابة الترددية">
+            <g class="grid" stroke="rgba(255,255,255,.09)">
+              <path d="M40 40 H780 M40 100 H780 M40 160 H780 M40 220 H780 M40 280 H780"></path>
+              <path d="M40 40 V280 M190 40 V280 M340 40 V280 M490 40 V280 M640 40 V280 M780 40 V280"></path>
+            </g>
+            <g class="axis" fill="rgba(239,232,220,.55)" font-size="12" text-anchor="middle">
+              <text x="40" y="304">20</text><text x="190" y="304">100</text><text x="340" y="304">1k</text>
+              <text x="490" y="304">5k</text><text x="640" y="304">10k</text><text x="780" y="304">20k Hz</text>
+            </g>
+            <path class="curve c-warm" data-c="warm" pathLength="1" d="M40 170 C100 120 150 120 200 140 S320 170 400 160 S560 190 640 210 S740 250 780 262" fill="none" stroke="#e0724a" stroke-width="3" stroke-linecap="round" style="color: rgb(224, 114, 74);"></path>
+            <path class="curve c-flat on" data-c="flat" pathLength="1" d="M40 160 C120 150 180 158 240 160 S380 158 460 160 S620 150 700 160 S760 190 780 215" fill="none" stroke="#c9a15b" stroke-width="3" stroke-linecap="round" style="color: rgb(201, 161, 91);"></path>
+            <path class="curve c-bright" data-c="bright" pathLength="1" d="M40 200 C100 190 170 180 230 168 S360 150 440 130 S600 80 680 70 S750 100 780 150" fill="none" stroke="#3fd0c0" stroke-width="3" stroke-linecap="round" style="color: rgb(63, 208, 192);"></path>
+            <circle class="probe" r="6" cx="400" cy="160" fill="#fff"></circle>
+          </svg>
+          <figcaption>استجابة ترددية مقيسة على رأس اصطناعي · محور عمودي: ±12 ديسيبل</figcaption>
+        </figure>
+
+        <canvas id="viz" width="900" height="140" aria-label="مرئي الصوت"></canvas>
+
+        <div class="snd-notes">
+          <p><b>دافئ</b> يرفع الجهير بنحو أربعة ديسيبل ويخفّف الحدّة في الأعلى. للمساء وللموسيقى الهادئة.</p>
+          <p><b>محايد</b> هو المنحنى الذي ضُبطت عليه الوحدة في المصنع. للمونتاج والإصغاء الدقيق.</p>
+          <p><b>ساطع</b> يفتح الأعالي قليلاً فتبرز التفاصيل الدقيقة. للبودكاست وللمقاطع الحيّة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ٩. جلسات الإصغاء ═══════════ -->
+  <section class="sessions" id="sessions" data-stage="sessions">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow" data-reveal=""><i class="dot"></i> جلسات الإصغاء</p>
+        <h2 class="h2 m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">ستّ</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">مقطوعات</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">لتجرّب</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">بها</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.22s;">سمّاعتك</span></span></h2>
+        <p class="sub" data-reveal="" data-d="1">اخترناها لأنها تكشف الفروق: عمق الجهير، ووضوح الوسط، ونعومة الأعالي. الأغلفة مرسومة بالكود في متصفحك الآن.</p>
+      </div>
+      <div class="covers">
+        <figure class="cover" data-reveal="" data-d="1"><canvas data-cover="0" width="480" height="480"></canvas><figcaption><b>ليلٌ على الشرفة</b><span>جاز هادئ · 6:42</span></figcaption></figure>
+        <figure class="cover" data-reveal="" data-d="2"><canvas data-cover="1" width="480" height="480"></canvas><figcaption><b>نبض المدينة 3:00</b><span>إلكترونيك عميق · 8:10</span></figcaption></figure>
+        <figure class="cover" data-reveal="" data-d="3"><canvas data-cover="2" width="480" height="480"></canvas><figcaption><b>غرفة الصدى</b><span>أمبيينت · 11:25</span></figcaption></figure>
+        <figure class="cover in" data-reveal="" data-d="1"><canvas data-cover="3" width="480" height="480"></canvas><figcaption><b>حقولٌ من حديد</b><span>صناعي ناعم · 5:03</span></figcaption></figure>
+        <figure class="cover in" data-reveal="" data-d="2"><canvas data-cover="4" width="480" height="480"></canvas><figcaption><b>ضوء ما بعد المطر</b><span>كلاسيكي معاصر · 7:48</span></figcaption></figure>
+        <figure class="cover in" data-reveal="" data-d="3"><canvas data-cover="5" width="480" height="480"></canvas><figcaption><b>فجرٌ بلا ضجيج</b><span>حيّ · 9:31</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ١٠. المقارنة ═══════════ -->
+  <section class="compare veil-r" id="compare" data-stage="compare">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow in" data-reveal=""><i class="dot"></i> مقارنة</p>
+        <h2 class="h2 m-split in" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">أيّها</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">لك؟</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">الجدول</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">يجيب</span></span></h2>
+      </div>
+      <div class="tbl-wrap glass" data-reveal="">
+        <table class="tbl">
+          <thead>
+            <tr><th></th><th>Nox</th><th>Lumen</th><th>Vesper</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>التصميم</th><td>مغلقة، فوق الأذن</td><td>مفتوحة الخلف</td><td>على الأذن، قابلة للطيّ</td></tr>
+            <tr><th>عزل الضوضاء</th><td>42 dB تكيّفي</td><td>—</td><td>30 dB</td></tr>
+            <tr><th>الغشاء</th><td>40 ملم بريليوم</td><td>50 ملم ديناميكي</td><td>32 ملم تيتانيوم</td></tr>
+            <tr><th>التشغيل</th><td>48 ساعة</td><td>36 ساعة</td><td>60 ساعة</td></tr>
+            <tr><th>الوزن</th><td>285 غ</td><td>310 غ</td><td>198 غ</td></tr>
+            <tr><th>الاتصال</th><td>بلوتوث 5.4 + USB-C</td><td>سلك 4.4 + بلوتوث</td><td>بلوتوث 5.4</td></tr>
+            <tr><th>أنسب لـ</th><td>السفر والمكتب</td><td>الاستوديو والبيت</td><td>التنقّل اليومي</td></tr>
+            <tr class="tr-price"><th>السعر</th><td>489 دولاراً</td><td>549 دولاراً</td><td>329 دولاراً</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ١١. الأصوات ═══════════ -->
+  <section class="voices" id="voices" data-stage="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow" data-reveal=""><i class="dot"></i> ما قاله المجرّبون الأوائل</p>
+        <h2 class="h2 m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">ثلاثة</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">آذان،</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">ثلاث</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">حكايات</span></span></h2>
+        <p class="sub" data-reveal="" data-d="1">آراء تجريبية لأغراض العرض، كُتبت لهذا الموقع المتخيَّل.</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote glass" data-reveal="" data-d="1">
+          <svg class="qm" width="34" height="34"><use href="#ic-spark"></use></svg>
+          <p>في أول قطار صباحي، اختفى هدير العجلات تماماً. بقي صوت التشيلو وحده، كأنه يعزف في المقعد المجاور.</p>
+          <footer>
+            <svg class="avatar" width="46" height="46" viewBox="0 0 46 46"><defs><linearGradient id="av1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0724a"></stop><stop offset="1" stop-color="#6a2a18"></stop></linearGradient></defs><circle cx="23" cy="23" r="23" fill="url(#av1)"></circle><text x="23" y="29" text-anchor="middle" fill="#fff" font-size="17" font-weight="600">ل</text></svg>
+            <div><b>ليلى منصور</b><span>مهندسة صوت</span></div>
+            <span class="stars"><svg width="14" height="14"><use href="#ic-star"></use></svg><svg width="14" height="14"><use href="#ic-star"></use></svg><svg width="14" height="14"><use href="#ic-star"></use></svg><svg width="14" height="14"><use href="#ic-star"></use></svg><svg width="14" height="14"><use href="#ic-star"></use></svg></span>
+          </footer>
+        </blockquote>
+        <blockquote class="quote glass" data-reveal="" data-d="2">
+          <svg class="qm" width="34" height="34"><use href="#ic-spark"></use></svg>
+          <p>جرّبت وزنها خمس ساعات متواصلة في المونتاج. لم أنتبه أنها على رأسي إلا حين نزعتها لأشرب الشاي.</p>
+          <footer>
+            <svg class="avatar" width="46" height="46" viewBox="0 0 46 46"><defs><linearGradient id="av2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3fd0c0"></stop><stop offset="1" stop-color="#145148"></stop></linearGradient></defs><circle cx="23" cy="23" r="23" fill="url(#av2)"></circle><text x="23" y="29" text-anchor="middle" fill="#fff" font-size="17" font-weight="600">ك</text></svg>
+            <div><b>كريم السعدي</b><span>مونتير أفلام</span></div>
+            <span class="stars"><svg width="14" height="14"><use href="#ic-star"></use></svg><svg width="14" height="14"><use href="#ic-star"></use></svg><svg width="14" height="14"><use href="#ic-star"></use></svg><svg width="14" height="14"><use href="#ic-star"></use></svg><svg width="14" height="14"><use href="#ic-star"></use></svg></span>
+          </footer>
+        </blockquote>
+        <blockquote class="quote glass" data-reveal="" data-d="3">
+          <svg class="qm" width="34" height="34"><use href="#ic-spark"></use></svg>
+          <p>أعرف هذه التسجيلات عن ظهر قلب، ومع ذلك سمعت في Lumen آلةً لم أنتبه لوجودها في الخلفية منذ عشر سنين.</p>
+          <footer>
+            <svg class="avatar" width="46" height="46" viewBox="0 0 46 46"><defs><linearGradient id="av3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9a15b"></stop><stop offset="1" stop-color="#5b4219"></stop></linearGradient></defs><circle cx="23" cy="23" r="23" fill="url(#av3)"></circle><text x="23" y="29" text-anchor="middle" fill="#fff" font-size="17" font-weight="600">ر</text></svg>
+            <div><b>رامي الحداد</b><span>عازف عود</span></div>
+            <span class="stars"><svg width="14" height="14"><use href="#ic-star"></use></svg><svg width="14" height="14"><use href="#ic-star"></use></svg><svg width="14" height="14"><use href="#ic-star"></use></svg><svg width="14" height="14"><use href="#ic-star"></use></svg><svg width="14" height="14"><use href="#ic-star"></use></svg></span>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ١٢. الأسئلة ═══════════ -->
+  <section class="faq veil-l" id="faq" data-stage="faq">
+    <div class="wrap">
+      <div class="faq-col">
+        <p class="eyebrow" data-reveal=""><i class="dot"></i> أسئلة شائعة</p>
+        <h2 class="h2 m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">قبل</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">أن</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">تسأل</span></span></h2>
+        <div class="acc">
+          <details class="qa" data-reveal="">
+            <summary><span>هل يعمل العزل بدون بلوتوث؟</span><svg width="20" height="20"><use href="#ic-plus"></use></svg></summary>
+            <div class="qa-body"><p>نعم. العزل يعمل بالمعالج الداخلي وحده، وتستطيع استعمال السمّاعة بالكابل حتى وبطّاريتها فارغة.</p></div>
+          </details>
+          <details class="qa" data-reveal="">
+            <summary><span>كم تدوم الوسادات وكيف أستبدلها؟</span><svg width="20" height="20"><use href="#ic-plus"></use></svg></summary>
+            <div class="qa-body"><p>نحو ثلاث سنوات من الاستعمال اليومي. تُنزع بلفّة بسيطة وتُركَّب أخرى بمغناطيس، دون أدوات.</p></div>
+          </details>
+          <details class="qa" data-reveal="">
+            <summary><span>هل تناسب النظّارات والرؤوس الكبيرة؟</span><svg width="20" height="20"><use href="#ic-plus"></use></svg></summary>
+            <div class="qa-body"><p>الوسادة مقطوعة بقناة جانبية تحتضن إطار النظّارة، والقوس يتمدّد 28 ملم من كل جهة.</p></div>
+          </details>
+          <details class="qa" data-reveal="">
+            <summary><span>ماذا يوجد في العلبة؟</span><svg width="20" height="20"><use href="#ic-plus"></use></svg></summary>
+            <div class="qa-body"><p>السمّاعة، علبة سفر صلبة مبطّنة، كابل USB-C وكابل صوت 3.5 ملم، ومحوّل للطائرات، وزوج وسادات احتياطي.</p></div>
+          </details>
+          <details class="qa" data-reveal="">
+            <summary><span>متى يبدأ الشحن؟</span><svg width="20" height="20"><use href="#ic-plus"></use></svg></summary>
+            <div class="qa-body"><p>الدفعة الأولى محدودة وتُسلَّم بترتيب الحجز. هذا الموقع عرض متخيَّل، فلا شحن فعلياً.</p></div>
+          </details>
+          <details class="qa" data-reveal="">
+            <summary><span>هل هناك ضمان؟</span><svg width="20" height="20"><use href="#ic-plus"></use></svg></summary>
+            <div class="qa-body"><p>خمس سنوات على الإلكترونيات، ومدى الحياة على الهيكل المعدني ضدّ عيوب الصنع.</p></div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ ١٣. الحجز والتذييل ═══════════ -->
+  <section class="reserve" id="reserve" data-stage="cta">
+    <div class="wrap reserve-in">
+      <p class="eyebrow" data-reveal=""><i class="dot"></i> الدفعة الأولى</p>
+      <h2 class="display sm m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">ابدأ</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">الإصغاء</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">الحقيقي</span></span></h2>
+      <p class="lead" data-reveal="" data-d="1">اترك بريدك لتكون بين أول من يستلم. لا رسائل غير لازمة، رسالة واحدة يوم يفتح الحجز.</p>
+      <form class="rsv glass in" id="rsv" data-reveal="" data-d="2" novalidate="">
+        <label class="fld">
+          <span>بريدك الإلكتروني</span>
+          <input type="email" id="email" placeholder="name@example.com" autocomplete="email" required="" style="">
+        </label>
+        <label class="fld">
+          <span>النموذج</span>
+          <select id="model">
+            <option>Nox — 489 دولاراً</option>
+            <option>Lumen — 549 دولاراً</option>
+            <option>Vesper — 329 دولاراً</option>
+          </select>
+        </label>
+        <button class="btn" type="submit" data-magnet="0.3"><span>سجّلني في القائمة</span><svg width="18" height="18"><use href="#ic-arrow"></use></svg></button>
+        <p class="fine" id="rsvMsg" role="status">نموذج توضيحي: لا يُرسل بياناتك إلى أي مكان.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="foot" data-stage="foot">
+    <div class="wrap foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#hero"><svg width="34" height="34"><use href="#logo-mark"></use></svg><span>AURELIS</span></a>
+        <p>علامة سمّاعات رأس متخيّلة، بُني موقعها بالكامل بالكود: المشهد ثلاثي الأبعاد، والرسوم، والأغلفة.</p>
+        <div class="social">
+          <a href="#hero" aria-label="إنستغرام"><svg width="22" height="22"><use href="#ic-ig"></use></svg></a>
+          <a href="#hero" aria-label="يوتيوب"><svg width="22" height="22"><use href="#ic-yt"></use></svg></a>
+          <a href="#hero" aria-label="إكس"><svg width="22" height="22"><use href="#ic-x"></use></svg></a>
+          <a href="#hero" aria-label="لينكدإن"><svg width="22" height="22"><use href="#ic-in"></use></svg></a>
+        </div>
+      </div>
+      <nav class="foot-col" aria-label="المنتجات">
+        <h5>المنتجات</h5>
+        <a href="#lineup" class="ul">Nox</a>
+        <a href="#lineup" class="ul">Lumen</a>
+        <a href="#lineup" class="ul">Vesper</a>
+        <a href="#config" class="ul">المخصِّص</a>
+      </nav>
+      <nav class="foot-col" aria-label="الشركة">
+        <h5>العلامة</h5>
+        <a href="#manifesto" class="ul">فلسفتنا</a>
+        <a href="#craft" class="ul">الورشة</a>
+        <a href="#sound" class="ul">بصمة الصوت</a>
+        <a href="#faq" class="ul">الأسئلة</a>
+      </nav>
+      <nav class="foot-col" aria-label="الدعم">
+        <h5>الدعم</h5>
+        <a href="#faq" class="ul">الضمان</a>
+        <a href="#faq" class="ul">قطع الغيار</a>
+        <a href="#reserve" class="ul">الحجز</a>
+        <a href="#hero" class="ul">إلى الأعلى</a>
+      </nav>
+    </div>
+    <div class="foot-mark" aria-hidden="true">AURELIS</div>
+    <div class="wrap foot-legal">
+      <span>© 2027 AURELIS — علامة متخيَّلة لأغراض العرض.</span>
+      <span>صُنع بكود حيّ: three.js · SVG · canvas</span>
+    </div>
+  </footer>
+
+</main>
+
+<noscript><style>[data-reveal],.m-split .m-c{opacity:1!important;transform:none!important}.curtain{display:none}</style></noscript>
+
+<script src="assets/engine.js"></script>
+<script src="assets/motion.js"></script>
+<script src="js/main.js"></script><div class="m-cur"></div><div class="m-cur2" style="transform: translate(700px, 430px);"></div><div class="m-grain"></div>
+<script type="module" src="js/boot.js"></script>
+
+
+</body></html>

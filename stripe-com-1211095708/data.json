@@ -1,0 +1,2784 @@
+{
+ "url": "https://stripe.com",
+ "scannedAt": "2026-12-11 09:57",
+ "loadSeconds": 6.4,
+ "meta": {
+  "url": "https://stripe.com/",
+  "title": "Stripe | Financial Infrastructure to Grow Your Revenue",
+  "desc": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
+  "lang": "en-US",
+  "dir": "ltr",
+  "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+  "og": [
+   "og:title = Stripe | Financial Infrastructure to Grow Your Revenue",
+   "og:description = Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
+   "og:image = https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/stripe.37119086.jpg",
+   "og:url = https://stripe.com/",
+   "og:type = website"
+  ],
+  "charset": "UTF-8",
+  "nodes": 2993,
+  "visible": 1961
+ },
+ "structure": [
+  {
+   "tag": "div",
+   "id": "__next",
+   "cls": "",
+   "role": "",
+   "h": 15000,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "static",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "Products Solutions Developers Resources Pricing Sign in Sign in Contact sales Global GDP running on Stripe: 1.",
+   "depth": 0,
+   "children": 2
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "",
+   "role": "",
+   "h": 15000,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "static",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "Products Solutions Developers Resources Pricing Sign in Sign in Contact sales Global GDP running on Stripe: 1.",
+   "depth": 1,
+   "children": 5
+  }
+ ],
+ "landmarks": [
+  "header: 5",
+  "nav: 1",
+  "main: 1",
+  "section: 16",
+  "footer: 1",
+  "form: 1"
+ ],
+ "design": {
+  "background": [
+   {
+    "v": "#ffffff",
+    "n": 26
+   },
+   {
+    "v": "#e5edf5",
+    "n": 15
+   },
+   {
+    "v": "#ffffff @0",
+    "n": 12
+   },
+   {
+    "v": "#f8fafd",
+    "n": 11
+   },
+   {
+    "v": "#533afd",
+    "n": 8
+   },
+   {
+    "v": "#e2e4ff",
+    "n": 3
+   },
+   {
+    "v": "#e8e9ff",
+    "n": 3
+   },
+   {
+    "v": "#e3ecf7",
+    "n": 3
+   },
+   {
+    "v": "#ffe0d1",
+    "n": 2
+   },
+   {
+    "v": "#ffffff @0.65",
+    "n": 1
+   },
+   {
+    "v": "#f8fafd @0.45",
+    "n": 1
+   },
+   {
+    "v": "#ffffff @0.38",
+    "n": 1
+   },
+   {
+    "v": "#00d66f",
+    "n": 1
+   },
+   {
+    "v": "#000000",
+    "n": 1
+   }
+  ],
+  "text": [
+   {
+    "v": "#000000",
+    "n": 346
+   },
+   {
+    "v": "#50617a",
+    "n": 158
+   },
+   {
+    "v": "#061b31",
+    "n": 133
+   },
+   {
+    "v": "#533afd",
+    "n": 51
+   },
+   {
+    "v": "#64748d",
+    "n": 47
+   },
+   {
+    "v": "#ffffff",
+    "n": 24
+   },
+   {
+    "v": "#273951",
+    "n": 16
+   },
+   {
+    "v": "#3c4f69",
+    "n": 16
+   },
+   {
+    "v": "#1a2c44",
+    "n": 14
+   },
+   {
+    "v": "#ff6118",
+    "n": 14
+   },
+   {
+    "v": "#0000ee",
+    "n": 10
+   },
+   {
+    "v": "#7d8ba4",
+    "n": 7
+   },
+   {
+    "v": "#839bc8",
+    "n": 4
+   },
+   {
+    "v": "#a3b5d6",
+    "n": 3
+   }
+  ],
+  "border": [
+   {
+    "v": "#e5edf5 1px solid",
+    "n": 19
+   },
+   {
+    "v": "#b9b9f9 1px solid",
+    "n": 10
+   },
+   {
+    "v": "#d6d9fc 1px solid",
+    "n": 9
+   },
+   {
+    "v": "#e5edf5 1px dashed",
+    "n": 3
+   },
+   {
+    "v": "#e2e4ff 1px solid",
+    "n": 3
+   },
+   {
+    "v": "#ffffff 1px solid",
+    "n": 1
+   },
+   {
+    "v": " 1px solid",
+    "n": 1
+   },
+   {
+    "v": "#4834db @0.698 1px solid",
+    "n": 1
+   },
+   {
+    "v": "#d4dee9 @0.75 1px solid",
+    "n": 1
+   }
+  ],
+  "fontFamilies": [
+   {
+    "v": "sohne-var",
+    "n": 850
+   },
+   {
+    "v": "SourceCodePro",
+    "n": 5
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "16px",
+    "n": 551
+   },
+   {
+    "v": "10px",
+    "n": 107
+   },
+   {
+    "v": "26px",
+    "n": 32
+   },
+   {
+    "v": "14px",
+    "n": 31
+   },
+   {
+    "v": "9px",
+    "n": 21
+   },
+   {
+    "v": "22px",
+    "n": 20
+   },
+   {
+    "v": "8px",
+    "n": 18
+   },
+   {
+    "v": "48px",
+    "n": 17
+   },
+   {
+    "v": "12px",
+    "n": 14
+   },
+   {
+    "v": "10.99px",
+    "n": 12
+   },
+   {
+    "v": "32px",
+    "n": 11
+   },
+   {
+    "v": "18px",
+    "n": 11
+   },
+   {
+    "v": "11px",
+    "n": 5
+   },
+   {
+    "v": "8.4px",
+    "n": 3
+   },
+   {
+    "v": "56px",
+    "n": 1
+   },
+   {
+    "v": "20px",
+    "n": 1
+   }
+  ],
+  "fontWeights": [
+   {
+    "v": "400",
+    "n": 559
+   },
+   {
+    "v": "300",
+    "n": 296
+   }
+  ],
+  "lineHeights": [
+   {
+    "v": "normal",
+    "n": 385
+   },
+   {
+    "v": "20px",
+    "n": 88
+   },
+   {
+    "v": "11.5px",
+    "n": 48
+   },
+   {
+    "v": "22.4px",
+    "n": 48
+   },
+   {
+    "v": "16px",
+    "n": 46
+   },
+   {
+    "v": "14px",
+    "n": 38
+   },
+   {
+    "v": "29.12px",
+    "n": 20
+   },
+   {
+    "v": "24.2px",
+    "n": 20
+   }
+  ],
+  "letterSpacing": [
+   {
+    "v": "0.1px",
+    "n": 52
+   },
+   {
+    "v": "-0.26px",
+    "n": 20
+   },
+   {
+    "v": "-0.22px",
+    "n": 20
+   },
+   {
+    "v": "-0.3px",
+    "n": 18
+   },
+   {
+    "v": "-0.96px",
+    "n": 17
+   },
+   {
+    "v": "-0.64px",
+    "n": 11
+   }
+  ],
+  "radius": [
+   {
+    "v": "4px",
+    "n": 62
+   },
+   {
+    "v": "6px",
+    "n": 34
+   },
+   {
+    "v": "5px",
+    "n": 6
+   },
+   {
+    "v": "100%",
+    "n": 4
+   },
+   {
+    "v": "8px",
+    "n": 4
+   },
+   {
+    "v": "3px",
+    "n": 2
+   },
+   {
+    "v": "2px",
+    "n": 2
+   },
+   {
+    "v": "16px",
+    "n": 1
+   },
+   {
+    "v": "6px 6px 0px 0px",
+    "n": 1
+   },
+   {
+    "v": "0px 0px 6px 6px",
+    "n": 1
+   }
+  ],
+  "shadows": [
+   {
+    "v": "rgba(50, 50, 93, 0.12) 0px 16px 32px 0px",
+    "n": 2
+   },
+   {
+    "v": "rgba(23, 23, 23, 0.08) 0px 15px 35px 0px",
+    "n": 1
+   },
+   {
+    "v": "rgba(23, 23, 23, 0.06) 0px 3px 6px 0px",
+    "n": 1
+   },
+   {
+    "v": "rgba(0, 59, 137, 0.05) 0px 2px 8px 0px, rgba(0, 55, 112, 0.08) 0px 5px 14px 0px",
+    "n": 1
+   }
+  ],
+  "gaps": [
+   {
+    "v": "8px",
+    "n": 46
+   },
+   {
+    "v": "16px",
+    "n": 17
+   },
+   {
+    "v": "64px",
+    "n": 14
+   },
+   {
+    "v": "4px",
+    "n": 13
+   },
+   {
+    "v": "16px normal",
+    "n": 11
+   },
+   {
+    "v": "32px",
+    "n": 9
+   },
+   {
+    "v": "4px normal",
+    "n": 8
+   },
+   {
+    "v": "10px",
+    "n": 6
+   },
+   {
+    "v": "12px",
+    "n": 6
+   },
+   {
+    "v": "24px",
+    "n": 4
+   }
+  ],
+  "paddings": [
+   {
+    "v": "0px 16px",
+    "n": 28
+   },
+   {
+    "v": "0px 32px 0px 0px",
+    "n": 23
+   },
+   {
+    "v": "6px 0px",
+    "n": 13
+   },
+   {
+    "v": "14.5px 24px 15.5px",
+    "n": 11
+   },
+   {
+    "v": "0px 8px 0px 0px",
+    "n": 10
+   },
+   {
+    "v": "0px 16px 0px 0px",
+    "n": 10
+   },
+   {
+    "v": "0px 5px 0px 0px",
+    "n": 9
+   },
+   {
+    "v": "15.5px 24px 16.5px",
+    "n": 8
+   },
+   {
+    "v": "12px 8px",
+    "n": 8
+   },
+   {
+    "v": "0px 24px 0px 0px",
+    "n": 8
+   },
+   {
+    "v": "0px 12px",
+    "n": 7
+   },
+   {
+    "v": "0px 0px 8px",
+    "n": 7
+   }
+  ],
+  "bodyBg": "",
+  "bodyColor": "#000000",
+  "bodyFont": "sohne-var, \"SF Pro Display\", sans-serif",
+  "scrollBehavior": "auto",
+  "pageHeight": 15000
+ },
+ "cssVars": {},
+ "containers": [
+  {
+   "v": "1232px",
+   "n": 58
+  },
+  {
+   "v": "332px",
+   "n": 35
+  },
+  {
+   "v": "400px",
+   "n": 30
+  },
+  {
+   "v": "407px",
+   "n": 24
+  },
+  {
+   "v": "1440px",
+   "n": 22
+  },
+  {
+   "v": "1264px",
+   "n": 16
+  },
+  {
+   "v": "1266px",
+   "n": 14
+  },
+  {
+   "v": "826px",
+   "n": 8
+  }
+ ],
+ "components": {
+  "buttons": [
+   {
+    "text": "Products",
+    "bg": "",
+    "color": "#061b31",
+    "border": "بلا",
+    "radius": "4px",
+    "pad": "12px 0px",
+    "font": "14px/400",
+    "shadow": "بلا",
+    "size": "77×40",
+    "transition": "color 0.24s cubic-bezier(0.45, 0.05, 0.55, 0.95), background-color 0.24s cubic-bezier(0.45",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Pricing",
+    "bg": "",
+    "color": "#061b31",
+    "border": "بلا",
+    "radius": "4px",
+    "pad": "12px 0px",
+    "font": "14px/400",
+    "shadow": "بلا",
+    "size": "44×38",
+    "transition": "color 0.24s cubic-bezier(0.45, 0.05, 0.55, 0.95), background-color 0.24s cubic-bezier(0.45",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Sign in Sign in Contact sales",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "229×44",
+    "transition": "all",
+    "cursor": "auto",
+    "display": "flex"
+   },
+   {
+    "text": "Sign in Sign in",
+    "bg": "",
+    "color": "#533afd",
+    "border": "1px solid #ffffff",
+    "radius": "4px",
+    "pad": "10.5px 20px 13.5px",
+    "font": "14px/400",
+    "shadow": "بلا",
+    "size": "84×40",
+    "transition": "color 0.24s cubic-bezier(0.45, 0.05, 0.55, 0.95), background-color 0.24s cubic-bezier(0.45",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "4px",
+    "pad": "11.5px 20px 12.5px",
+    "font": "14px/400",
+    "shadow": "بلا",
+    "size": "137×40",
+    "transition": "color 0.24s cubic-bezier(0.45, 0.05, 0.55, 0.95), background-color 0.24s cubic-bezier(0.45",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Get started Sign up with Google",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "1024×48",
+    "transition": "all",
+    "cursor": "auto",
+    "display": "flex"
+   },
+   {
+    "text": "Get started",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "4px",
+    "pad": "15.5px 24px 16.5px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "141×48",
+    "transition": "background-color 0.3s cubic-bezier(0.25, 1, 0.5, 1), color 0.3s cubic-bezier(0.25, 1, 0.5,",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Sign up with Google",
+    "bg": "#ffffff @0.65",
+    "color": "#533afd",
+    "border": "1px solid #b9b9f9",
+    "radius": "4px",
+    "pad": "14.5px 24px 15.5px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "212×48",
+    "transition": "background-color 0.3s cubic-bezier(0.25, 1, 0.5, 1), color 0.3s cubic-bezier(0.25, 1, 0.5,",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Accept and optimize payments globally—onli",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "816×676",
+    "transition": "z-index 0.1s steps(1)",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Continue Weiter 続行 Continue",
+    "bg": "#ffe0d1",
+    "color": "#ff6118",
+    "border": "بلا",
+    "radius": "4px",
+    "pad": "0px",
+    "font": "10px/400",
+    "shadow": "بلا",
+    "size": "154×26",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   }
+  ],
+  "links": [
+   {
+    "text": "",
+    "bg": "",
+    "color": "#533afd",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "60×25",
+    "transition": "opacity 0.24s cubic-bezier(0.45, 0.05, 0.55, 0.95)",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "Pricing",
+    "bg": "",
+    "color": "#061b31",
+    "border": "بلا",
+    "radius": "4px",
+    "pad": "12px 0px",
+    "font": "14px/400",
+    "shadow": "بلا",
+    "size": "44×38",
+    "transition": "color 0.24s cubic-bezier(0.45, 0.05, 0.55, 0.95), background-color 0.24s cubic-bezier(0.45",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Sign in Sign in",
+    "bg": "",
+    "color": "#533afd",
+    "border": "1px solid #ffffff",
+    "radius": "4px",
+    "pad": "10.5px 20px 13.5px",
+    "font": "14px/400",
+    "shadow": "بلا",
+    "size": "84×40",
+    "transition": "color 0.24s cubic-bezier(0.45, 0.05, 0.55, 0.95), background-color 0.24s cubic-bezier(0.45",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Contact sales",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "4px",
+    "pad": "11.5px 20px 12.5px",
+    "font": "14px/400",
+    "shadow": "بلا",
+    "size": "137×40",
+    "transition": "color 0.24s cubic-bezier(0.45, 0.05, 0.55, 0.95), background-color 0.24s cubic-bezier(0.45",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Stripe for enterprises",
+    "bg": "#533afd",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "4px",
+    "pad": "15.5px 24px 16.5px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "212×48",
+    "transition": "background-color 0.3s cubic-bezier(0.25, 1, 0.5, 1), color 0.3s cubic-bezier(0.25, 1, 0.5,",
+    "cursor": "pointer",
+    "display": "flex"
+   }
+  ],
+  "inputs": [
+   {
+    "text": "",
+    "bg": "",
+    "color": "#061b31",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px 15px",
+    "font": "16px/300",
+    "shadow": "بلا",
+    "size": "431×46",
+    "transition": "all",
+    "cursor": "text",
+    "display": "inline-block"
+   }
+  ],
+  "cards": [
+   {
+    "text": "Accept and optimize payments globally—onli",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "816×676",
+    "transition": "z-index 0.1s steps(1)",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "",
+    "bg": "#e5edf5",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "6px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "828×686",
+    "transition": "clip-path 0.8s cubic-bezier(0.165, 0.84, 0.44, 1)",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "Pay Roastery Cartsy bezahlen Showflix に支払う",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "826×684",
+    "transition": "clip-path 0.8s cubic-bezier(0.165, 0.84, 0.44, 1)",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "Pay Roastery Cartsy bezahlen Showflix に支払う",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "5px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "826×684",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "Pay Roastery Cartsy bezahlen Showflix に支払う",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "826×684",
+    "transition": "transform 0.8s cubic-bezier(0.165, 0.84, 0.44, 1)",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "Electric Kettle with Temperature Control $",
+    "bg": "#ffffff",
+    "color": "#000000",
+    "border": "1px solid #e5edf5",
+    "radius": "4px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "180×96",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "Electric Kettle with Temperature Control $",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "178×94",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "",
+    "bg": "#e5edf5",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "6px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "409×690",
+    "transition": "clip-path 0.8s cubic-bezier(0.165, 0.84, 0.44, 1)",
+    "cursor": "pointer",
+    "display": "block"
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Financial infrastructure to grow your revenue. Accept payments, handle",
+    "size": "48px",
+    "weight": "300",
+    "color": "#81b81a",
+    "family": "sohne-var",
+    "lh": "55.2px",
+    "spacing": "-0.96px",
+    "transform": "none"
+   },
+   {
+    "tag": "h1",
+    "text": "Financial infrastructure to grow your revenue. Accept payments, handle",
+    "size": "48px",
+    "weight": "300",
+    "color": "#000eff @0.5",
+    "family": "sohne-var",
+    "lh": "55.2px",
+    "spacing": "-0.96px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "Flexible solutions for every business model.",
+    "size": "32px",
+    "weight": "300",
+    "color": "#061b31",
+    "family": "sohne-var",
+    "lh": "35.2px",
+    "spacing": "-0.64px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Accept and optimize payments globally—online, in person, and through a",
+    "size": "26px",
+    "weight": "300",
+    "color": "#061b31",
+    "family": "sohne-var",
+    "lh": "29.12px",
+    "spacing": "-0.26px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Enable any billing model",
+    "size": "26px",
+    "weight": "300",
+    "color": "#061b31",
+    "family": "sohne-var",
+    "lh": "29.12px",
+    "spacing": "-0.26px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Stop fraud without stopping growth",
+    "size": "26px",
+    "weight": "300",
+    "color": "#061b31",
+    "family": "sohne-var",
+    "lh": "29.12px",
+    "spacing": "-0.26px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Create a card issuing program",
+    "size": "26px",
+    "weight": "300",
+    "color": "#061b31",
+    "family": "sohne-var",
+    "lh": "29.12px",
+    "spacing": "-0.26px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Access borderless money movement with stablecoins and crypto",
+    "size": "26px",
+    "weight": "300",
+    "color": "#061b31",
+    "family": "sohne-var",
+    "lh": "29.12px",
+    "spacing": "-0.26px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Embed payments in your platform",
+    "size": "26px",
+    "weight": "300",
+    "color": "#061b31",
+    "family": "sohne-var",
+    "lh": "29.12px",
+    "spacing": "-0.26px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "The backbone of global commerce",
+    "size": "56px",
+    "weight": "300",
+    "color": "#061b31",
+    "family": "sohne-var",
+    "lh": "57.68px",
+    "spacing": "-1.4px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "Powering businesses of all sizes.",
+    "size": "32px",
+    "weight": "300",
+    "color": "#061b31",
+    "family": "sohne-var",
+    "lh": "35.2px",
+    "spacing": "-0.64px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Transform your enterprise with agile financial infrastructure",
+    "size": "26px",
+    "weight": "300",
+    "color": "#061b31",
+    "family": "sohne-var",
+    "lh": "29.12px",
+    "spacing": "-0.26px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Hertz unifies commerce with Stripe.",
+    "size": "22px",
+    "weight": "300",
+    "color": "#061b31",
+    "family": "sohne-var",
+    "lh": "24.2px",
+    "spacing": "-0.22px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "URBN consolidates $5 billion in online and in-store revenue onto Strip",
+    "size": "22px",
+    "weight": "300",
+    "color": "#061b31",
+    "family": "sohne-var",
+    "lh": "24.2px",
+    "spacing": "-0.22px",
+    "transform": "none"
+   }
+  ]
+ },
+ "header": {
+  "position": "relative",
+  "height": 76,
+  "bg": "",
+  "blur": "بلا",
+  "zIndex": "2",
+  "shadow": "بلا",
+  "border": "0px",
+  "transition": "all",
+  "items": [
+   "Pricing",
+   "Sign in",
+   "See all productsExplore our full product catalog",
+   "Start now",
+   "Contact sales",
+   "Sign in\nSign in",
+   "Contact sales"
+  ]
+ },
+ "media": {
+  "images": [
+   {
+    "src": "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/media/wave-fallback-desktop-1x.fba6fa88.webp",
+    "alt": "",
+    "shown": "1392×975",
+    "natural": "1392×975",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/1Vf8oT9Fm6dEwpnEx5PgK1/055956f38d7fd8b0cc7419692ef29778/bento-terminal.png?w=308&fm=webp&q=90",
+    "alt": "",
+    "shown": "280×477",
+    "natural": "308×525",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/6BTjJGdjfGVA8brPwj7p3M/fcf084ff85142366e118fe85ee78b632/payments-electric-kettle.jpg?w=80&fm=webp&q=90",
+    "alt": "",
+    "shown": "80×86",
+    "natural": "80×86",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/5Dr3Oc550drIrxyzzXgFbq/f6e4fb0b8b4b40d73e94fdf7c9bc7028/payments-hoodie.jpg?w=80&q=90",
+    "alt": "",
+    "shown": "80×86",
+    "natural": "0×0",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/1UE1lPgwbfQRH586XfTWKM/f90bfc79f87b3e60a4189cc0f5a03228/showflix-streaming.jpg?w=80&q=90",
+    "alt": "",
+    "shown": "80×86",
+    "natural": "0×0",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/6BTjJGdjfGVA8brPwj7p3M/fcf084ff85142366e118fe85ee78b632/payments-electric-kettle.jpg?w=80&fm=webp&q=90",
+    "alt": "",
+    "shown": "80×86",
+    "natural": "80×86",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/vYmk6v8n7oDAwbDpwhjV6/846f9b3e214549b8f14e2b8c8cfe9343/payment-bento-background.jpg?w=860&fm=webp&q=80",
+    "alt": "",
+    "shown": "860×712",
+    "natural": "860×712",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/3NcSrMqMgaKe75QNr8wZI8/46d520dfc48c5b9f1c59dcde9460b58c/connect-bento-card-background-image.jpg?w=1232&q=90",
+    "alt": "",
+    "shown": "1243×454",
+    "natural": "0×0",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/6qXXr6LHgF0pDzCKGr90jG/ee23b420081aa216b844b2117cc5ff3d/sessions-2027-homepage-bg.png?w=296&q=80",
+    "alt": "",
+    "shown": "1232×400",
+    "natural": "0×0",
+    "fit": "cover",
+    "radius": "6px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/24BNV3GGtvCprFLrYovyaa/b2eac20a1d5ec75e4bff3888b998d163/enterprise-accordion-hertz.png?w=296&q=90",
+    "alt": "Aerial view of a street intersection where the crosswalks fo",
+    "shown": "1232×531",
+    "natural": "0×0",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/1CBkJePR5Cwf2QNIVCia1I/c0a702cec7a3814c69f21f86b89ed718/lovable.png?w=432&q=90",
+    "alt": "",
+    "shown": "344×448",
+    "natural": "0×0",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/2QjRFO1cRvocACDtyA7g9e/44245671788d6e086ab7d82b37937450/Gamma.png?w=432&q=90",
+    "alt": "",
+    "shown": "344×448",
+    "natural": "0×0",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/6fpvaTP1TZWXKWVMewABjV/4412b9ca2940d89d3834ac65c1fc329d/Runway.png?w=432&q=90",
+    "alt": "",
+    "shown": "344×448",
+    "natural": "0×0",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/7fM8bvEbivprOMM1zyow9N/3cad3cc826f96e4038b4ea88d81ebe3b/Supabase.png?w=432&q=90",
+    "alt": "",
+    "shown": "344×448",
+    "natural": "0×0",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/4b8Ubw7N2kYwb7QZl3Ogri/422cc19f725aa68e647d90ce2833c8d0/linear.png?w=432&q=90",
+    "alt": "",
+    "shown": "344×448",
+    "natural": "0×0",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/JK7aZoMzWA3uUbLb35kxx/dea1444a0aee29751c0c7098ffb33534/Eleven_Labs.png?w=432&q=90",
+    "alt": "",
+    "shown": "344×448",
+    "natural": "0×0",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/1NiQJZA0rKbwXZ7mD4BCrM/0abdaba77e564f858a33241a9aab0939/browserbase.png?w=432&q=90",
+    "alt": "",
+    "shown": "344×448",
+    "natural": "0×0",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/5dQAw5oJf3TOO1Jt6IKDRH/f391594c11f38d821259acdd3412a7a6/platform-graphic-background_2x.png?w=296&q=90",
+    "alt": "",
+    "shown": "1232×532",
+    "natural": "0×0",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/4oTkzvOAoM5Ruub2qYNVRC/cfb038e66b1d8bc034b6a178484862a8/KurtisMoyer.png?w=48&q=90",
+    "alt": "",
+    "shown": "48×48",
+    "natural": "0×0",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/jl91B2l5iqFZjgqFezN1R/95f1a9bb5592d29b245ac9fb2795f760/testimonial-headshot-jobber.png?w=48&q=90",
+    "alt": "",
+    "shown": "48×48",
+    "natural": "0×0",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/2aodX2UAzh9UTJJu5tmCNV/abe525bcc762939fb5c03436b6489af2/testimonial-headshot-substack.png?w=48&q=90",
+    "alt": "",
+    "shown": "48×48",
+    "natural": "0×0",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/6BDiRNAVvZNmAxlPtJKSD9/f821071a93166296d7b71794825b9eca/testimonial-headshot-lightspeed.png?w=48&q=90",
+    "alt": "",
+    "shown": "48×48",
+    "natural": "0×0",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://images.stripeassets.com/fzn2n1nzq965/1hmjWQj2Xwglop2rAW62zf/2899db472c5095e1a6b69bee0ead60c9/WorkInProgressIcon.png?w=32&q=90",
+    "alt": "",
+    "shown": "32×32",
+    "natural": "0×0",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   }
+  ],
+  "svgInline": 187,
+  "videos": [],
+  "canvas": [
+   {
+    "size": "1392×761",
+    "webgl": true
+   },
+   {
+    "size": "300×150",
+    "webgl": true
+   }
+  ],
+  "iframes": [
+   "https://b.stripecdn.com/stripethirdparty-srv/assets/v33.1/PrivacyCompliance.html?id=cc008397-fd0f-4816-a45e-8d9b9cb7da7b",
+   "https://b.stripecdn.com/stripethirdparty-srv/assets/v33.1/GoogleTagManager.html?id=9f8698d1-0ca3-4756-8df5-47fd585c48e9&"
+  ],
+  "bgImages": []
+ },
+ "motion": {
+  "keyframes": [
+   {
+    "name": "opacityAnimation",
+    "steps": [
+     "0% { background-color:rgba(229,237,245,0) }",
+     "to { background-color:rgba(229,237,245,.9) }"
+    ]
+   },
+   {
+    "name": "nav-hover-arrow-in",
+    "steps": [
+     "0% { opacity:0;transform:translateX(-3px) }",
+     "to { opacity:1;transform:translateX(0) }"
+    ]
+   },
+   {
+    "name": "nav-hover-arrow-out",
+    "steps": [
+     "0% { opacity:1 }",
+     "to { opacity:0 }"
+    ]
+   },
+   {
+    "name": "detect-scroll",
+    "steps": [
+     "0%,to { --can-scroll: }"
+    ]
+   },
+   {
+    "name": "navigation-menu-delay-reset",
+    "steps": [
+     "0%,to { --navigation-menu-transition-delay:0s }"
+    ]
+   },
+   {
+    "name": "bento-overlay-gradient-opacity-animation",
+    "steps": [
+     "0% { opacity:0 }",
+     "to { opacity:1 }"
+    ]
+   },
+   {
+    "name": "radar-account-score",
+    "steps": [
+     "0% { --num:0 }",
+     "to { --num:80 }"
+    ]
+   },
+   {
+    "name": "radar-account-dot",
+    "steps": [
+     "0% { offset-distance:0 }",
+     "to { offset-distance:100% }"
+    ]
+   },
+   {
+    "name": "radar-account-arc",
+    "steps": [
+     "0% { stroke-dashoffset:.99 }",
+     "to { stroke-dashoffset:0 }"
+    ]
+   },
+   {
+    "name": "transaction-fraud-dash-flow",
+    "steps": [
+     "to { stroke-dashoffset:-4 }"
+    ]
+   },
+   {
+    "name": "transaction-fraud-connector-pulse-start",
+    "steps": [
+     "0% { transform:scale(0);opacity:0 }",
+     "20% { transform:scale(1);opacity:1 }",
+     "40% { transform:scale(0);opacity:0 }",
+     "to { transform:scale(0);opacity:0 }"
+    ]
+   },
+   {
+    "name": "transaction-fraud-connector-pulse-end",
+    "steps": [
+     "0%,47.5% { transform:scale(0);opacity:0 }",
+     "67.5% { transform:scale(1);opacity:1 }",
+     "87.5%,to { transform:scale(0);opacity:0 }"
+    ]
+   },
+   {
+    "name": "transaction-fraud-connector-arrow",
+    "steps": [
+     "0% { opacity:0;offset-distance:0 }",
+     "20% { opacity:1 }",
+     "40% { opacity:1 }",
+     "60% { opacity:0;offset-distance:100% }",
+     "80%,to { offset-distance:100% }"
+    ]
+   },
+   {
+    "name": "bento-dialog-reveal-fade-in-up",
+    "steps": [
+     "0% { opacity:0;transform:translate3d(0,30px,0) }",
+     "to { opacity:1;transform:translateZ(0) }"
+    ]
+   },
+   {
+    "name": "radar-bento-grid-path",
+    "steps": [
+     "0% { opacity:0;stroke-dashoffset:90px }",
+     "10%,65% { opacity:1 }",
+     "90%,to { opacity:0;stroke-dashoffset:calc(-1 * var(--path-length)) }"
+    ]
+   },
+   {
+    "name": "radar-bento-skeleton-highlight",
+    "steps": [
+     "0% { background-position:100% 0 }",
+     "60%,to { background-position:0 0 }"
+    ]
+   },
+   {
+    "name": "radar-bento-spinner",
+    "steps": [
+     "0% { transform:rotate(0deg) }",
+     "to { transform:rotate(1turn) }"
+    ]
+   },
+   {
+    "name": "radar-bento-gradient-move",
+    "steps": [
+     "0% { transform:translateY(100px) }",
+     "to { transform:translateY(0) }"
+    ]
+   },
+   {
+    "name": "agentic-commerce-graphic-border-spin",
+    "steps": [
+     "0% { transform:translate(-50%,-50%) rotate(0deg) }",
+     "to { transform:translate(-50%,-50%) rotate(1turn) }"
+    ]
+   },
+   {
+    "name": "book-of-the-week-fade-in",
+    "steps": [
+     "0% { opacity:0 }",
+     "to { opacity:1 }"
+    ]
+   }
+  ],
+  "animationRules": [
+   ".navigation-menu  →  overflow:scroll;scrollbar-width:none;animation:detect-scroll linear;",
+   ".hds-navigation-menu:not(.hds-navigation-menu--open):hover  →  --navigation-menu-transition-delay:0.1s;animation:detect-scroll linear,navigation-menu-delay-reset 0s linear .1s forward",
+   ".radar-bento-account-graphic__gauge-score  →  animation:radar-account-score var(--animDuration) ease-in-out forwards;",
+   ".radar-bento-grid-path-lines__line  →  animation:radar-bento-grid-path linear infinite both;"
+  ],
+  "interactionRules": [
+   ".hds-button:focus-visible { outline:var(--hds-focus-outline);outline-offset:var(--hds-focus-outline-button-offset) }",
+   ".hds-button:hover:where(:not(:disabled):not([aria-disabled=true])) { background-color:var(--hds-color-button-primary-bgHover) }",
+   ".hds-button--secondary:hover:where(:not(:disabled):not([aria-disabled=true])) { color:var(--hds-color-button-secondary-textHover);background-color:var(--hds-color-button-secondary-bgHover) }",
+   ".hds-button--secondary:hover:not(:focus-visible):where(:not(:disabled):not([aria-disabled= { border:1px solid var(--hds-color-button-secondary-borderHover) }",
+   ".hds-button--secondary-on-quiet:hover:where(:not(:disabled):not([aria-disabled=true])) { color:var(--hds-color-button-secondary-textHover);border:1px solid var(--hds-color-button-secondary-borderHover);background-color:var(--hds-color-button-secondary-bgHover }",
+   ".hds-button--transparent:hover:where(:not(:disabled):not([aria-disabled=true])) { background-color:transparent;color:var(--hds-color-action-text-solidHover) }",
+   ":where(.hds-textarea):not([aria-invalid=true]):hover { border-color:var(--hds-color-input-border-hoverSubdued) }",
+   ".hds-textarea:focus-visible { border-color:var(--hds-color-input-border-selected);outline:var(--hds-space-input-focus-shadowOuter) solid var(--hds-color-action-focus-outerSubdued) }",
+   ":where(.hds-textarea)[aria-invalid=true]:hover { border-color:var(--hds-color-input-border-errorHover) }",
+   ":where(.hds-textarea)[aria-invalid=true]:focus-visible { outline:var(--hds-space-input-focus-shadowOuter) solid var(--hds-color-action-focus-outerError);border-color:var(--hds-color-input-border-errorFocus) }",
+   ":where(.hds-textinput):not([aria-invalid=true]):hover { border-color:var(--hds-color-input-border-hoverSubdued) }",
+   ".hds-textinput:focus-visible { border-color:var(--hds-color-input-border-selected);outline:var(--hds-space-input-focus-shadowOuter) solid var(--hds-color-action-focus-outerSubdued) }",
+   ":where(.hds-textinput)[aria-invalid=true]:hover { border-color:var(--hds-color-input-border-errorHover) }",
+   ":where(.hds-textinput)[aria-invalid=true]:focus-visible { outline:var(--hds-space-input-focus-shadowOuter) solid var(--hds-color-action-focus-outerError);border-color:var(--hds-color-input-border-errorFocus) }",
+   ":not([disabled]):not([aria-disabled=true]):where(.hds-link:hover,.hds-button:hover) .hds-i { --hds-hover-active:1 }",
+   ".hds-link:hover { color:var(--hds-color-action-text-solidHover) }",
+   ".hds-link:focus-visible { outline:var(--hds-focus-outline);outline-offset:var(--hds-focus-outline-offset);border-radius:1px }",
+   ".hds-link--block:hover { color:var(--hds-color-text-soft) }",
+   ".hds-link--block:focus-visible { color:var(--hds-color-text-solid) }",
+   ".hds-link--block:not(:disabled):not([aria-disabled=true]):hover { color:var(--hds-color-text-solid) }",
+   ".hds-link--block[aria-current]:not([aria-current=false]):not(:disabled):not([aria-disabled { color:var(--hds-color-action-text-solidHover) }",
+   ".hds-link--secondary:hover { color:var(--hds-color-text-solid) }",
+   ".hds-link--alternate:where(.hds-link--callout):hover { color:var(--hds-color-action-text-solidAlternateHover) }",
+   ".hds-group__label:focus-visible,.hds-listbox[data-virtual] .hds-group__label[data-focused= { outline-color:transparent;background-color:var(--hds-color-input-bg-hover) }",
+   ".hds-listbox:hover:not(:has([data-focused=true])) .hds-group__label:focus-visible:not(:hov { background-color:transparent }",
+   ":where(.hds-listbox[aria-multiselectable=true]) .hds-group__label:hover { background-color:var(--hds-color-input-bg-hover) }",
+   ".hds-listbox .hds-listbox__item:focus-visible,.hds-listbox:not(:has([data-focused]:not(:ho { background-color:var(--hds-color-input-bg-hover);border-block:solid var(--hds-color-surface-bg-quiet) var(--hds-space-core-50);margin-block:calc(var(--hds-space-core-50)  }",
+   ".hds-listbox:hover:not(:has([data-focused=true])) .hds-listbox__item:focus-visible:not(:ho { background-color:transparent }",
+   ".hds-link.hds-listbox__item:focus-visible { outline-color:transparent }",
+   ":is(:where(.hds-listbox[aria-multiselectable=true]) .hds-listbox__item:not([aria-selected= { border-color:var(--hds-color-input-border-hover) }",
+   ".hds-group__label:focus-visible .hds-selection-indicator,.hds-listbox__item:focus-visible  { outline:solid 3px var(--hds-color-action-focus-outerSoft);outline-offset:var(--hds-space-input-focus-outline-offset) }",
+   ":is(.hds-navigation-menu__list .hds-button--transparent):hover,[aria-expanded=true]:is(.hd { color:var(--hds-color-text-solid) }",
+   ":where(.hds-details:has(:focus-visible))~.hds-details { border-top-color:transparent }",
+   ":is(:where(.hds-accordion) .hds-summary):hover { color:var(--hds-color-util-brand-600) }",
+   ":is(:where(.hds-accordion) .hds-summary):focus-visible { outline:var(--hds-focus-outline);outline-offset:var(--hds-focus-outline-offset);border-radius:var(--hds-space-core-radius-sm) }",
+   ":is(:where(.hds-accordion) .hds-summary:hover) .hds-ui-button:not(:disabled) svg { fill:var(--hds-color-button-ui-iconHover) }"
+  ],
+  "live": [
+   {
+    "el": "nav#navigation-menu.hds-navigation-menu.navigation-menu",
+    "text": "Products Solutions Developers Reso",
+    "animation": {
+     "name": "detect-scroll",
+     "duration": "auto",
+     "easing": "linear",
+     "delay": "0s",
+     "count": "1",
+     "direction": "normal",
+     "fill": "none",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.hds-link.navigation-menu-home-link",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.24s",
+     "easing": "cubic-bezier(0.45, 0.05, 0.55, 0.95)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "fill",
+     "duration": "0.24s",
+     "easing": "cubic-bezier(0.45, 0.05, 0.55, 0.95)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "button.hds-button.hds-navigation-menu__trigger",
+    "text": "Products",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color",
+     "duration": "0.24s, 0.24s, 0.24s",
+     "easing": "cubic-bezier(0.45, 0.05, 0.55, 0.95), cubic-bezier(0.45, 0.05, 0.55, 0.95), cubic-bezier(0.45, 0.05, 0.55, 0.95)",
+     "delay": "0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.25s",
+     "easing": "cubic-bezier(0.6, 0, 0.2, 0.5)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.25s",
+     "easing": "cubic-bezier(0.6, 0, 0.2, 0.5)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "button.hds-button.hds-navigation-menu__trigger",
+    "text": "Solutions",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color",
+     "duration": "0.24s, 0.24s, 0.24s",
+     "easing": "cubic-bezier(0.45, 0.05, 0.55, 0.95), cubic-bezier(0.45, 0.05, 0.55, 0.95), cubic-bezier(0.45, 0.05, 0.55, 0.95)",
+     "delay": "0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.25s",
+     "easing": "cubic-bezier(0.6, 0, 0.2, 0.5)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.25s",
+     "easing": "cubic-bezier(0.6, 0, 0.2, 0.5)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "button.hds-button.hds-navigation-menu__trigger",
+    "text": "Developers",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color",
+     "duration": "0.24s, 0.24s, 0.24s",
+     "easing": "cubic-bezier(0.45, 0.05, 0.55, 0.95), cubic-bezier(0.45, 0.05, 0.55, 0.95), cubic-bezier(0.45, 0.05, 0.55, 0.95)",
+     "delay": "0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.25s",
+     "easing": "cubic-bezier(0.6, 0, 0.2, 0.5)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.25s",
+     "easing": "cubic-bezier(0.6, 0, 0.2, 0.5)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "button.hds-button.hds-navigation-menu__trigger",
+    "text": "Resources",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color",
+     "duration": "0.24s, 0.24s, 0.24s",
+     "easing": "cubic-bezier(0.45, 0.05, 0.55, 0.95), cubic-bezier(0.45, 0.05, 0.55, 0.95), cubic-bezier(0.45, 0.05, 0.55, 0.95)",
+     "delay": "0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.25s",
+     "easing": "cubic-bezier(0.6, 0, 0.2, 0.5)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.25s",
+     "easing": "cubic-bezier(0.6, 0, 0.2, 0.5)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.hds-button.hds-navigation-menu__trigger",
+    "text": "Pricing",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color",
+     "duration": "0.24s, 0.24s, 0.24s",
+     "easing": "cubic-bezier(0.45, 0.05, 0.55, 0.95), cubic-bezier(0.45, 0.05, 0.55, 0.95), cubic-bezier(0.45, 0.05, 0.55, 0.95)",
+     "delay": "0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.hds-button.navigation-cta-button",
+    "text": "Sign in Sign in",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color",
+     "duration": "0.24s, 0.24s, 0.24s",
+     "easing": "cubic-bezier(0.45, 0.05, 0.55, 0.95), cubic-bezier(0.45, 0.05, 0.55, 0.95), cubic-bezier(0.45, 0.05, 0.55, 0.95)",
+     "delay": "0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.24s",
+     "easing": "cubic-bezier(0.45, 0.05, 0.55, 0.95)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.hds-button.navigation-cta-button",
+    "text": "Contact sales",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color",
+     "duration": "0.24s, 0.24s, 0.24s",
+     "easing": "cubic-bezier(0.45, 0.05, 0.55, 0.95), cubic-bezier(0.45, 0.05, 0.55, 0.95), cubic-bezier(0.45, 0.05, 0.55, 0.95)",
+     "delay": "0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "stroke",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "g",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span",
+    "text": "2",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -17.5718)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span",
+    "text": "3",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -17.5718)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.hds-button.hds-button--primary",
+    "text": "Get started",
+    "animation": null,
+    "transition": {
+     "property": "background-color, color, outline-color, border",
+     "duration": "0.3s, 0.3s, 0.3s, 0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1), cubic-bezier(0.25, 1, 0.5, 1), cubic-bezier(0.25, 1, 0.5, 1), cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s, 0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "stroke",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "g",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.hds-button.hero-section__button--google",
+    "text": "Sign up with Google",
+    "animation": null,
+    "transition": {
+     "property": "background-color, color, outline-color, border",
+     "duration": "0.3s, 0.3s, 0.3s, 0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1), cubic-bezier(0.25, 1, 0.5, 1), cubic-bezier(0.25, 1, 0.5, 1), cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s, 0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "ul.logo-carousel__marquee",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -104.493, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "li.logo-carousel__item",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.15s",
+     "easing": "linear",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.hds-link",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "g",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -1.9)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "fill",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "li.logo-carousel__item",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.15s",
+     "easing": "linear",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.hds-link",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "g",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 1.9)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "fill",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "fill",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "fill",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "li.logo-carousel__item",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.15s",
+     "easing": "linear",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.hds-link",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "g",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -1, -0.3)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "fill",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "fill",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "fill",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "fill",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "fill",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.25, 1, 0.5, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   }
+  ],
+  "wapi": [
+   {
+    "name": "detect-scroll",
+    "target": "nav.hds-navigation-menu",
+    "duration": "auto",
+    "easing": "linear",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "radar-bento-spinner",
+    "target": "svg",
+    "duration": 600,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "radar-bento-grid-path",
+    "target": "path",
+    "duration": 4000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "paused"
+   },
+   {
+    "name": "radar-bento-grid-path",
+    "target": "path",
+    "duration": 5000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "paused"
+   },
+   {
+    "name": "radar-bento-grid-path",
+    "target": "path",
+    "duration": 6000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "paused"
+   },
+   {
+    "name": "radar-bento-grid-path",
+    "target": "path",
+    "duration": 7000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "paused"
+   },
+   {
+    "name": "radar-bento-grid-path",
+    "target": "path",
+    "duration": 4000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "paused"
+   },
+   {
+    "name": "radar-bento-grid-path",
+    "target": "path",
+    "duration": 5000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "paused"
+   },
+   {
+    "name": "radar-bento-grid-path",
+    "target": "path",
+    "duration": 6000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "paused"
+   },
+   {
+    "name": "radar-bento-grid-path",
+    "target": "path",
+    "duration": 7000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "paused"
+   },
+   {
+    "name": "radar-bento-gradient-move",
+    "target": "div.radar-bento-gradient-ellipse",
+    "duration": "auto",
+    "easing": "linear",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "rect",
+    "duration": 0,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "keyframes",
+    "target": "span",
+    "duration": 325,
+    "easing": "cubic-bezier(0.33, 1, 0.68, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "span",
+    "duration": 325,
+    "easing": "cubic-bezier(0.33, 1, 0.68, 1)",
+    "iterations": 1,
+    "state": "running"
+   }
+  ],
+  "hover": [
+   {
+    "selector": "nav a",
+    "changes": {
+     "color": [
+      "rgb(83, 58, 253)",
+      "rgb(46, 43, 140)"
+     ],
+     "opacity": [
+      "1",
+      "0.6"
+     ],
+     "border": [
+      "rgb(83, 58, 253)",
+      "rgb(46, 43, 140)"
+     ]
+    }
+   },
+   {
+    "selector": "header a",
+    "changes": {
+     "color": [
+      "rgb(83, 58, 253)",
+      "rgb(46, 43, 140)"
+     ],
+     "opacity": [
+      "0.998287",
+      "0.6"
+     ],
+     "border": [
+      "rgb(83, 58, 253)",
+      "rgb(46, 43, 140)"
+     ]
+    }
+   }
+  ],
+  "scroll": [
+   {
+    "el": "dd",
+    "attr": "style",
+    "from": "--field-progress: 0.002666666666666669;",
+    "to": "--field-progress: 0.5573333333333332;",
+    "y": 915
+   },
+   {
+    "el": "div.billing-plan-graphic__wrapper",
+    "attr": "style",
+    "from": "--progress: 0.9747254521963824;",
+    "to": "--progress: 1;",
+    "y": 1434
+   },
+   {
+    "el": "path",
+    "attr": "style",
+    "from": "--path-length: 540px; animation-delay: 0s; animation-duration: 4s; ani",
+    "to": "--path-length: 540px; animation-delay: 0s; animation-duration: 4s; ani",
+    "y": 1434
+   },
+   {
+    "el": "div.radar-bento-graphic",
+    "attr": "style",
+    "from": "--radar-scan-progress: 0;",
+    "to": "--radar-scan-progress: 0.0043333333333333;",
+    "y": 1500
+   },
+   {
+    "el": "div.radar-bento-graphic__drawer.is-visible",
+    "attr": "class",
+    "from": "radar-bento-graphic__drawer",
+    "to": "radar-bento-graphic__drawer is-visible",
+    "y": 1500
+   },
+   {
+    "el": "span.radar-bento-graphic__status-message",
+    "attr": "class",
+    "from": "radar-bento-graphic__status-message radar-bento-graphic__status-messag",
+    "to": "radar-bento-graphic__status-message",
+    "y": 2556
+   },
+   {
+    "el": "span.radar-bento-graphic__status-message.radar-bento-graphic__status-message--active",
+    "attr": "class",
+    "from": "radar-bento-graphic__status-message",
+    "to": "radar-bento-graphic__status-message radar-bento-graphic__status-messag",
+    "y": 2556
+   },
+   {
+    "el": "div.radar-bento-graphic__result--revealed",
+    "attr": "class",
+    "from": "",
+    "to": "radar-bento-graphic__result--revealed",
+    "y": 2556
+   },
+   {
+    "el": "div.radar-bento-graphic__drawer",
+    "attr": "class",
+    "from": "radar-bento-graphic__drawer is-visible",
+    "to": "radar-bento-graphic__drawer",
+    "y": 2666
+   },
+   {
+    "el": "div",
+    "attr": "class",
+    "from": "radar-bento-graphic__result--revealed",
+    "to": "",
+    "y": 2983
+   },
+   {
+    "el": "div.dom-graphic.dom-graphic--variant-default",
+    "attr": "style",
+    "from": "--graphic-source-width: 800px; --graphic-source-height: 600px; --graph",
+    "to": "--graphic-source-width: 800px; --graphic-source-height: 600px; --graph",
+    "y": 5914
+   },
+   {
+    "el": "div.platform-graphic__feature-card__container.platform-graphic-features__payments",
+    "attr": "style",
+    "from": "height: auto;",
+    "to": "height: auto; opacity: 0; transform: translate3d(0px, 30px, 0px);",
+    "y": 5914
+   },
+   {
+    "el": "div.platform-graphic-browser-card-item__payments-content",
+    "attr": "style",
+    "from": "",
+    "to": "opacity: 0; transform: scale(0.94); transform-origin: center center;",
+    "y": 5914
+   },
+   {
+    "el": "div.platform-graphic-browser-card-item__gradient",
+    "attr": "style",
+    "from": "",
+    "to": "opacity: 0; --border-angle: 0deg;",
+    "y": 5914
+   },
+   {
+    "el": "div.platform-graphic-browser-card-item__border",
+    "attr": "style",
+    "from": "",
+    "to": "opacity: 0;",
+    "y": 5914
+   },
+   {
+    "el": "div.platform-graphic__feature-card__container.platform-graphic-features__capital",
+    "attr": "style",
+    "from": "height: auto;",
+    "to": "height: auto; opacity: 0; transform: translate3d(0px, 30px, 0px);",
+    "y": 5914
+   },
+   {
+    "el": "div.platform-graphic-browser-card-item__notification-content",
+    "attr": "style",
+    "from": "",
+    "to": "opacity: 0; transform: scale(0.94); transform-origin: center center;",
+    "y": 5914
+   },
+   {
+    "el": "div.platform-graphic__feature-card__container.platform-graphic-features__payouts",
+    "attr": "style",
+    "from": "height: auto;",
+    "to": "height: auto; opacity: 0; transform: translate3d(0px, 30px, 0px);",
+    "y": 5914
+   },
+   {
+    "el": "div.platform-graphic-browser-card-item__payouts-content",
+    "attr": "style",
+    "from": "",
+    "to": "opacity: 0; transform: scale(0.94); transform-origin: center center;",
+    "y": 5914
+   },
+   {
+    "el": "div.platform-graphic__feature-card__container.platform-graphic-features__notification",
+    "attr": "style",
+    "from": "height: auto;",
+    "to": "height: auto; opacity: 0; transform: translate3d(0px, 30px, 0px);",
+    "y": 5914
+   },
+   {
+    "el": "div.platform-graphic-browser-card-item__capital-content",
+    "attr": "style",
+    "from": "",
+    "to": "opacity: 0; transform: scale(0.94); transform-origin: center center;",
+    "y": 5914
+   },
+   {
+    "el": "div.platform-graphic-features",
+    "attr": "style",
+    "from": "height: auto;",
+    "to": "height: 89px;",
+    "y": 5914
+   },
+   {
+    "el": "div.lazy-animation.lazy-animation--loaded",
+    "attr": "class",
+    "from": "lazy-animation  developers-systems-animation-wrapper",
+    "to": "lazy-animation lazy-animation--loaded developers-systems-animation-wra",
+    "y": 8486
+   },
+   {
+    "el": "div.developer-systems-animation__system-container.developer-systems-animation__system-container--animate",
+    "attr": "class",
+    "from": "developer-systems-animation__system-container developer-systems-animat",
+    "to": "developer-systems-animation__system-container developer-systems-animat",
+    "y": 8859
+   },
+   {
+    "el": "div.developer-systems-animation__psp-app-container.developer-systems-animation__psp-app-container--animate",
+    "attr": "class",
+    "from": "developer-systems-animation__psp-app-container developer-systems-anima",
+    "to": "developer-systems-animation__psp-app-container developer-systems-anima",
+    "y": 8859
+   },
+   {
+    "el": "div.developers-wave-animation.single-wave--drawn",
+    "attr": "class",
+    "from": "developers-wave-animation",
+    "to": "developers-wave-animation single-wave--drawn",
+    "y": 8880
+   }
+  ],
+  "headerAfterScroll": {
+   "bg": "rgba(0, 0, 0, 0)",
+   "height": 76,
+   "shadow": "none",
+   "blur": "none",
+   "transform": "none",
+   "position": "relative",
+   "class": "hds-color-mode navigation section section--white hds-mode--light"
+  }
+ },
+ "responsive": {
+  "mediaQueries": [
+   "(min-width:600px)",
+   "(max-width:599px)",
+   "(min-width:640px)",
+   "(min-width:940px)",
+   "(prefers-reduced-motion:no-preference)",
+   "(max-width:639px)",
+   "(hover:hover) and (pointer:fine)",
+   "(hover:hover)",
+   "(min-width:940px) and (hover:hover) and (pointer:fine)",
+   "(min-width:1300px)",
+   "(hover:hover) and (prefers-reduced-motion:no-preference)",
+   "(max-width:939px)",
+   "(min-width:940px) and (max-width:1299px)",
+   "(min-width:940px) and (max-height:900px)",
+   "(min-width:600px) and (max-width:1295px)",
+   "(min-width:400px)",
+   "(min-width:1115px)",
+   "(prefers-reduced-motion:reduce)",
+   "(max-width:400px)",
+   "(max-resolution:1x)",
+   "(min-resolution:2x)",
+   "(min-width:640px) and (max-width:939px)",
+   "(min-width:1264px)",
+   "(color-gamut:p3)",
+   "(max-width:1263px)",
+   "(max-width:640px)",
+   "(min-width:940px) and (prefers-reduced-motion:no-preference) and (pointer:fine) and (hover:hover)",
+   "(min-width:940px) and (prefers-reduced-motion:no-preference)",
+   "(min-width:840px)",
+   "(pointer:fine)",
+   "(min-width:940px) and (pointer:fine) and (prefers-reduced-motion:no-preference)",
+   "(min-width:480px) and (max-width:639px)",
+   "(min-width:970px)",
+   "(min-width:940px) and (max-width:1609px)",
+   "(max-width:939.9999px)",
+   "(max-width:639.9999px)",
+   "(max-width:706px)",
+   "(max-width:639px) and (prefers-reduced-motion:no-preference)",
+   "screen and (prefers-reduced-motion:no-preference)",
+   "(min-width:940px) and (max-width:1285px)"
+  ],
+  "atWidth": {
+   "1440": {
+    "grids": [
+     "1232px",
+     "88px 88px 88px 88px 88px 88px 88px 88px 88px 88px 88px 88px",
+     "284.766px 528.891px",
+     "32px 498px 32px"
+    ],
+    "bodyWidth": 1440,
+    "navVisible": true,
+    "burger": true,
+    "fontBase": "16px"
+   },
+   "1024": {
+    "grids": [
+     "958px",
+     "65.1562px 65.1562px 65.1562px 65.1562px 65.1562px 65.1562px 65.1562px 65.1562px 65.1562px 65.1562px 65.1562px 65.1562px",
+     "219.875px 408.328px",
+     "32px 498px 32px"
+    ],
+    "bodyWidth": 1024,
+    "navVisible": true,
+    "burger": true,
+    "fontBase": "16px"
+   },
+   "834": {
+    "grids": [
+     "768px",
+     "49.3281px 49.3281px 49.3281px 49.3281px 49.3281px 49.3281px 49.3281px 49.3281px 49.3281px 49.3281px 49.3281px 49.3281px",
+     "243.188px 136.812px",
+     "32px 498px 32px"
+    ],
+    "bodyWidth": 834,
+    "navVisible": true,
+    "burger": true,
+    "fontBase": "16px"
+   },
+   "390": {
+    "grids": [
+     "358px",
+     "15.1562px 15.1562px 15.1562px 15.1562px 15.1562px 15.1562px 15.1562px 15.1562px 15.1562px 15.1562px 15.1562px 15.1562px",
+     "234.234px 131.766px",
+     "32px 498px 32px"
+    ],
+    "bodyWidth": 390,
+    "navVisible": true,
+    "burger": true,
+    "fontBase": "16px"
+   }
+  }
+ },
+ "fontFaces": [],
+ "tech": {
+  "detected": [
+   "React",
+   "Next.js"
+  ],
+  "generator": "",
+  "scripts": [
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/polyfills-42372ed130431b0a.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/49450.ba8bdeacb2ae3f4e.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/99791.e13ff0ba513ecbb1.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/60864.681ef1e18d6f8e25.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/41056.391e5aa5bf17b4e4.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/33429.ebf4f50cc61d4859.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/7205.b1fa6a14487cf1a1.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/29658.230298d5fcee0081.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/36978.924493346d1504b6.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/72252.cdfab8a8c6c7e3e4.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/55556.c120acaca1226a50.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/8653.b1423805849013a7.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/66084.2df5c58fcbb72480.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/27355.903cdaadb9326fc2.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/54252.b109314146e3cf30.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/93051.1cc9f5f6e52dff0a.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/70191.75cd9e3319850053.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/98762.cbc5581c9806ac88.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/92661.79b136b3bed60df6.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/65142.01bbe82aafd86a0d.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/92255.54da7a0601353f09.js",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/chunks/17383.894f236a9f1c48ef.js"
+  ],
+  "stylesheets": [
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/4d4cff52cc6e0b17.css",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/1c6d237095e3a37d.css",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/68647b588dde29bc.css",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/c0f4def06d9ed82d.css",
+   "https://b.stripecdn.com/mkt-ssr-statics/assets/_next/static/css/3c0b03f86ee5d739.css"
+  ],
+  "dataAttrs": []
+ },
+ "content": {
+  "h1": [
+   "Financial infrastructure to grow your revenue. Accept payments, handle business banking,1 and implement custom revenue models—from your first transaction to your billionth.",
+   "Financial infrastructure to grow your revenue. Accept payments, handle business banking,1 and implement custom revenue models—from your first transaction to your billionth."
+  ],
+  "nav": [
+   "Pricing",
+   "Sign in",
+   "See all productsExplore our full product catalog",
+   "Start now",
+   "Contact sales",
+   "Sign in\nSign in",
+   "Contact sales",
+   "Stripe for enterprises",
+   "Stripe for startups",
+   "Stripe for platforms"
+  ],
+  "ctas": [
+   "Products",
+   "Solutions",
+   "Developers",
+   "Resources",
+   "Back",
+   "Accept and optimize payments globally—online, in person, and through agents\nPay Roastery\nCartsy bezahlen\nShowflix に支払う\nPay Roastery\n$5.46\n€26.89\n¥5,000\n$5.46\nTap, insert, or swipe to pay\nZum Bezahlen Karte auflegen, einführen oder durchziehen\nタップ、挿入、またはスワイプして支払う\nTap, insert, or swipe to pay\nMocha Latte\n$5.50\nLoyalty (10% off)\n-$0.55\nTax\n$0.51\nTotal\n$5.46\nDeluxe-Hemd\n€22.60\nVAT\n€4.29\nSumme\n€26.89\nギフトカード\n¥5,000\n合計\n¥5,000\nMocha Latte\n$5.50\nLoyalty (10% off)\n-$0.55\nTax\n$0.51\nTotal\n$5.46\nContinue\nWeiter\n続行\nContinue\nroastery.com/checkout\ncartsy.com/checkout\nshowflixapp.com/checkout\nroastery.com/checkout\nEmail\nE-Mail\nメールアドレス\nEmail\njane.diaz@stripe.com\ndamian.michelfelder@example.com\ntaro.yamada@example.com\njane.diaz@stripe.com\nor\noder\nまたは\nor\nPayment method\nZahlungsmethode\n支払い方法\nPayment method\nCard\nKarte\nカード\nCard\nカード番号\n有効期限\nセキュリティコード\nKlarna\nZahlen Sie jetzt oder in 4 zinsfreien Raten zu je €50.28.\nAffirm\nPay now or in 4 interest-free payments of $40.73.\nCash App\nCrypto\nPayPay\nFamilyMart\nRechnung\nUS bank account\nContinue\nWeiter\n続行\nContinue\nOrder summary\nZusammenfassung der Bestellung\n注文概要\nOrder summary\nElectric Kettle with Temperature Control\n$150.00\nUnverzichtbarer Hoodie\nMarineblau\nMittel\n€41.70\nストリーミング月次サブスクリプション\n¥1,886\nElectric Kettle with Temperature Control\n$150.00\nSubtotal\nZwischensumme\n小計\nSubtotal\n$150.00\n€41.70\n¥1,886\n$150.00\nTax\nVAT\nJCT\nTax\n$15.38\n€7.92\n¥189.00\n$15.38\nShipping\nVersand\n消費税\nShipping\nFree\nTotal\nSumme\n合計\nTotal\n$165.38\n€49.62\n¥2,075.00\n$165.38",
+   "Enable any billing model\nPro Plan\nBilled monthly\nTokens\n$0.01 per 1,000 units\nUsage meter\nTokens used in the last 30 days\n1,500,000,000",
+   "Stop fraud without stopping growth\nCardholder information\nJane Diaz\nCard number\n4242 4242 4242 4242\nDate\n03/28\nCVC\n760\nPayment analysis\nCARD TESTING...\nTRANSACTION FRAUD...\nBOT ABUSE...\nRISK PROFILE COMPLETE\n0%\nFraudulent dispute\nBot abuse",
+   "Create a card issuing program",
+   "Access borderless money movement with stablecoins and crypto",
+   "Embed payments in your platform",
+   "135+",
+   "$1.9T",
+   "99.999%"
+  ],
+  "sections": [
+   "Flexible solutions for every business model.",
+   "The backbone of global commerce",
+   "Powering businesses of all sizes.",
+   "Reliable, extensible infrastructure for every stack.",
+   "What’s happening"
+  ],
+  "footer": "Products and pricing Pricing Atlas Authorization Boost Billing Capital Capital for platforms Checkout Climate Connect Crypto Crypto Onramp Data Pipeline Financial Connections Global Payouts Identity Invoicing Issuing Link Managed Payments Payment links Payment methods Payments Radar Revenue Recognition Stripe Sigma Sub",
+  "wordCount": 1774
+ },
+ "requests": {
+  "document": 3,
+  "font": 2,
+  "image": 6,
+  "stylesheet": 5,
+  "script": 83,
+  "fetch": 6
+ },
+ "consoleErrors": [
+  "error: THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Canvas has an existing context of a different type"
+ ],
+ "screens": {
+  "desktop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_fold.png",
+  "desktop_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_full.png",
+  "laptop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/laptop_fold.png",
+  "tablet_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/tablet_fold.png",
+  "mobile_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_fold.png",
+  "mobile_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_full.png"
+ },
+ "htmlBytes": 927318,
+ "cssBytes": 594088
+}

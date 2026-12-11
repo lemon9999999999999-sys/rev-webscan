@@ -1,0 +1,399 @@
+PLOTLINE
+Product
+Resources
+Company
+Pricing
+Download
+Login
+Open in browser
+Start free
+
+NEW · AI PLANTING ASSISTANT IS LIVE
+
+DESIGN THE LAND.
+DELIVER THE GARDEN.
+
+From first site survey to the client presentation, in one living file.
+
+START PLANTING FREE
+BOOK A WALKTHROUGH
+38.4 m
+27.9 m
+26.5 m
+33.4 m
+26.8 m
+25.1 m
+100.6
+109.1
+99.3
+98.6
+107.2
+98.2
+100.7
+104.5
+105.3
+N
+0
+20 m
+SITE SURVEY — IMPORTED 14 SEC AGO
+LIDAR · 0.5 m GRID · 1,284 POINTS
+Acer 3×
+Betula 5×
+Carpinus
+PLANT PALETTE
+Seasonal fit 94%
+GOLDEN HOUR · 17:40
+Render · 4K · 12 s
+Terrace Court
+SHEET 01 · 1:200
+Planting Plan
+SHEET 02 · 1:200
+Night Lighting
+SHEET 03 · 1:200
+plotline.app/p/terrace-court
+Survey
+Plant
+Visualize
+Present
+TRUSTED BY STUDIOS SHAPING REAL GROUND.
+Fieldwork & Co
+HOLM
+Verge Studio
+arbor/lane
+NORTHGATE
+Sedum
+BRAMBLE+WYE
+Tarn
+Oakhurst Partners
+Lowmoor
+Fieldwork & Co
+HOLM
+Verge Studio
+arbor/lane
+NORTHGATE
+Sedum
+BRAMBLE+WYE
+Tarn
+Oakhurst Partners
+Lowmoor
+MADE BY LANDSCAPE ARCHITECTS, DRAWN IN PLOTLINE.
+
+Real plans, sections and presentation sheets from people who work outdoors for a living.
+
+EXPLORE ALL PROJECTS
+Marren Court
+Courtyard · London
+01
+Ashby Roof Garden
+Rooftop · Leeds
+02
+Kestrel Park
+Public park · Oslo
+03
+Hollow Lane
+Private garden · Cork
+04
+Salt & Rye
+Restaurant terrace · Lisbon
+05
+Tern Meadow
+Habitat · Norfolk
+06
+Marren Court
+Courtyard · London
+01
+Ashby Roof Garden
+Rooftop · Leeds
+02
+Kestrel Park
+Public park · Oslo
+03
+Hollow Lane
+Private garden · Cork
+04
+Salt & Rye
+Restaurant terrace · Lisbon
+05
+Tern Meadow
+Habitat · Norfolk
+06
+A COMPLETE TOOLBOX FOR OUTDOOR DESIGN
+
+Survey, planting, 3D, documentation and teamwork in one workflow.
+
+FROM SURVEY TO SITE MODEL.
+
+Turn contours into terraces, walls and steps. Every level change updates the plan, the sections and the quantity take-off together.
+
+BETA
+±2 cm
+grading accuracy
+Live
+quantity take-off
+Any cut
+section, instantly
+Learn more about 3D
+→
+Canvases
++
+Plan
+Model
+Terrace A
+Level
+Section B-B
+Cut
+Edit with AI
+Annotation
+↑
+DESCRIBE A CHANGE. WATCH IT HAPPEN.
+
+Sketch a rough idea, circle an area and say what you want. The assistant redraws it in your scale, with real plants from your palette.
+
+Swap species
+Add lighting
+Make it autumn
+Cut the lawn by 30%
+Learn more about AI
+→
+MORE TO BUILD WITH
+
+Drawing, planting, light, water and teamwork in one place.
+
+PLANTING PALETTES
+
+Pick a mood and Plotline proposes species that suit your climate zone, soil and light. Swap one plant and the whole scheme rebalances.
+
+Learn more
+→
+TERRACES & SECTIONS
+
+Model level changes and cut a section anywhere. Walls, steps and slopes stay in sync with the plan you're drawing.
+
+Learn more
+→
+LEVEL +2.40
+CANVAS
+Plan
+Section
+3D view
+IRRIGATION LAYOUT
+
+Place heads, run pipework and see zone coverage and flow checks update while you draw.
+
+Learn more
+→
+3 ZONES · OK
+PLANT LIBRARY
+
+Fifty thousand species with mature size, bloom, hardiness and care notes. Add your own favourites.
+
+Learn more
+→
+SPECIES
+LIGHT
+HEIGHT
+Acer rubrum
+Full sun
+9 m
+Betula nigra
+Part shade
+12 m
+Carpinus betulus
+Any
+15 m
+Sesleria autumnalis
+Sun
+0.5 m
+Cornus sanguinea
+Part shade
+3 m
+Molinia caerulea
+Full sun
+1.2 m
+SUN & SHADE STUDIES
+
+Scrub through the day or the year and watch shadows travel across every bed before a single plant goes in.
+
+Learn more
+→
+8h
+9.5h
+11h
+12.5h
+14h
+15.5h
+17h
+18.5h
+20h
+LIVE CO-EDITING
+
+Work on the same plan at the same moment. Follow cursors, comment on details and keep one source of truth.
+
+Learn more
+→
+Ines
+Tomas
+EXPLORE ALL FEATURES
+0
+projects drawn
+since the first public release
+0
+countries
+from Reykjavík to Auckland
+0
+trees placed
+each with a mature-size check
+0
+to a first plan
+median, from blank file to sheet
+LESSON 04 · DRAWING A PLANTING PLAN · 06:42
+New season · 12 lessons
+FIELD SCHOOL
+01
+Reading a site
+12 min
+02
+Planting in drifts
+18 min
+03
+Drawing a section
+15 min
+
+A place to learn the craft behind the software. Short lessons from working designers on planting, grading, drawing and presenting, each with a project file you can open and edit.
+
+START LEARNING
+We used to redraw the planting plan four times a client round. Now it's one file and one afternoon.
+M
+Mara Ellison
+Holm & Ellison
+The shade study sold the courtyard before we had drawn a single detail.
+J
+Joaquín Reyes
+Verge Studio
+Interns are productive in a week. That never happened with CAD.
+P
+Priya Nandakumar
+Sedum Collective
+Sections that update themselves. I keep looking for the catch.
+A
+Anders Lie
+Northgate Landscape
+Handing a client a live link instead of a PDF changed how they talk to us.
+T
+Tess Okonkwo
+Bramble & Wye
+The first plant library that actually knows my climate.
+L
+Linnea Haas
+Tarn Gardens
+We run community garden workshops in it. Eighty people, one plan.
+I
+Ibrahim Saleh
+Lowmoor Trust
+HEAR IT FROM OUR USERS
+See customer stories
+→
+GROW WITH THE PLOTLINE COMMUNITY
+
+Plans to borrow, questions to ask, and people who have been there.
+
+STUDENTS
+
+Free seats, course credit templates and a monthly critique night.
+
+Get student access →
+12,480 ONLINE
+MEMBERS
+
+Twelve thousand designers swapping plant lists, details and war stories.
+
+Join the forum →
+CREATORS
+
+Publish templates and plant palettes. Keep eighty percent of every sale.
+
+Become a creator →
+Acer rubrum
+Red maple · ×3
+Sun
+Water
+Fit
+Terrace Court · v14
+Plans
+Ground floor
+Planting
+Irrigation
+Sections
+Sheets
+Library
+Acer 3×
+Betula 5×
+Carpinus
+INSPECTOR
+Acer rubrum
+Height
+9.5 m
+Spread
+6.2 m
+Sun
+Full
+Water
+Medium
+Bloom
+Mar–Apr
+Add 3 more
+17:40
+6.2 h of direct sun
+PLOTLINE FOR DESKTOP
+
+Draw, visualize and present on a fast native app that works offline in the field.
+
+DOWNLOAD FOR WINDOWS
+DOWNLOAD FOR MACOS
+
+Prefer not to install? Open Plotline in the browser →
+
+LANDSCAPE DESIGN,
+ALL IN ONE PLOT.
+START PLANTING FREE
+BOOK A WALKTHROUGH
+Plotline
+Features
+Pricing
+Roles
+Customers
+Changelog
+Resources
+Documentation
+Field School
+Plant library
+Community forum
+Blog
+Knowledge base
+Student signup
+Plotline API
+Company
+Team
+Manifesto
+Careers
+Press kit
+Socials
+Instagram
+YouTube
+TikTok
+LinkedIn
+Pinterest
+X
+Works with
+DWG
+DXF
+SKP
+IFC
+PDF
+PNG
+©2026 Plotline Ltd.
+Terms
+Privacy Policy
+We use cookies to see which pages help. Nothing is sold.
+Decline
+Accept

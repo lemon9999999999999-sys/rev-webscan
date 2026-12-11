@@ -1,0 +1,2413 @@
+{
+ "url": "https://www.rayon.design/?ref=saaspo.com",
+ "scannedAt": "2026-12-11 18:30",
+ "loadSeconds": 6.3,
+ "meta": {
+  "url": "https://www.rayon.design/?ref=saaspo.com",
+  "title": "Rayon - Interior design software, all in one place",
+  "desc": "Rayon is the collaborative design tool for interior designers and architects. Draw plans, build mood boards and present projects, all in one place.",
+  "lang": "en",
+  "dir": "ltr",
+  "viewport": "width=device-width",
+  "og": [
+   "og:url = https://www.rayon.design/",
+   "og:type = website",
+   "og:title = Rayon - Interior design software, all in one place",
+   "og:description = Rayon is the collaborative design tool for interior designers and architects. Draw plans, build mood boards and present projects, all in one place.",
+   "og:image = https://framerusercontent.com/images/XvSJ2Jny0FPvR3TKnja0ZuwL0M.png"
+  ],
+  "charset": "UTF-8",
+  "nodes": 2200,
+  "visible": 1606
+ },
+ "structure": [
+  {
+   "tag": "div",
+   "id": "main",
+   "cls": "",
+   "role": "",
+   "h": 12761,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "static",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "Product Resources Company Pricing Download Login Connect to Try Rayon Features Rayon’s main functionalities Ro",
+   "depth": 0,
+   "children": 3
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "framer-eAki7 framer-n5ji3c",
+   "role": "",
+   "h": 12761,
+   "w": 1440,
+   "top": 0,
+   "display": "flex",
+   "position": "relative",
+   "bg": "#ffffff",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "column / flow-start / center / gap 0px",
+   "text": "Product Resources Company Pricing Download Login Connect to Try Rayon Features Rayon’s main functionalities Ro",
+   "depth": 1,
+   "children": 8
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "",
+   "role": "",
+   "h": 64,
+   "w": 537,
+   "top": 812,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "We use cookies to measure how our site is used. Decline Accept",
+   "depth": 0,
+   "children": 1
+  },
+  {
+   "tag": "div",
+   "id": "global-cookie-banner",
+   "cls": "",
+   "role": "dialog",
+   "h": 64,
+   "w": 537,
+   "top": 812,
+   "display": "flex",
+   "position": "static",
+   "bg": "#ffffff",
+   "bgImage": "",
+   "pad": "12px 12px 12px 20px",
+   "maxW": "560px",
+   "grid": "",
+   "flex": "row / normal / center / gap 16px",
+   "text": "We use cookies to measure how our site is used. Decline Accept",
+   "depth": 1,
+   "children": 2
+  }
+ ],
+ "landmarks": [
+  "header: 1",
+  "nav: 1",
+  "main: 1",
+  "footer: 1"
+ ],
+ "design": {
+  "background": [
+   {
+    "v": "#f1f1ee",
+    "n": 20
+   },
+   {
+    "v": "#ffffff",
+    "n": 15
+   },
+   {
+    "v": "#611018",
+    "n": 15
+   },
+   {
+    "v": "#ff5500",
+    "n": 13
+   },
+   {
+    "v": "#030303",
+    "n": 10
+   },
+   {
+    "v": "#ffffff @0",
+    "n": 6
+   },
+   {
+    "v": "#5e6220",
+    "n": 6
+   },
+   {
+    "v": "#747474",
+    "n": 5
+   },
+   {
+    "v": "#3f3b3b",
+    "n": 2
+   },
+   {
+    "v": "#f8f7f2",
+    "n": 2
+   },
+   {
+    "v": "#e5f14e",
+    "n": 2
+   },
+   {
+    "v": "#e9ddc3",
+    "n": 2
+   },
+   {
+    "v": "#edebe8 @0.5",
+    "n": 1
+   },
+   {
+    "v": "#f0efed",
+    "n": 1
+   }
+  ],
+  "text": [
+   {
+    "v": "#0000ee",
+    "n": 396
+   },
+   {
+    "v": "#000000",
+    "n": 236
+   },
+   {
+    "v": "#030303",
+    "n": 88
+   },
+   {
+    "v": "#ffffff",
+    "n": 70
+   },
+   {
+    "v": "#747474",
+    "n": 37
+   },
+   {
+    "v": "#bfbfbf",
+    "n": 5
+   },
+   {
+    "v": "#c7c7c7",
+    "n": 5
+   },
+   {
+    "v": "#030303 @0.6",
+    "n": 3
+   },
+   {
+    "v": "#f1f1ee",
+    "n": 3
+   },
+   {
+    "v": "#3f3b3b",
+    "n": 2
+   },
+   {
+    "v": "#ff5500",
+    "n": 2
+   },
+   {
+    "v": "#611018",
+    "n": 2
+   },
+   {
+    "v": "#5e6220",
+    "n": 1
+   },
+   {
+    "v": "#e5f14e",
+    "n": 1
+   }
+  ],
+  "border": [],
+  "fontFamilies": [
+   {
+    "v": "sans-serif",
+    "n": 633
+   },
+   {
+    "v": "KMR Waldenburg Regular",
+    "n": 99
+   },
+   {
+    "v": "KMR Waldenburg Medium",
+    "n": 81
+   },
+   {
+    "v": "KMR Waldenburg Bold",
+    "n": 29
+   },
+   {
+    "v": "KMR Waldenburg Halbfett",
+    "n": 8
+   },
+   {
+    "v": "Times New Roman",
+    "n": 1
+   },
+   {
+    "v": "Geist Mono",
+    "n": 1
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "12px",
+    "n": 683
+   },
+   {
+    "v": "14px",
+    "n": 80
+   },
+   {
+    "v": "16px",
+    "n": 48
+   },
+   {
+    "v": "24px",
+    "n": 12
+   },
+   {
+    "v": "36px",
+    "n": 9
+   },
+   {
+    "v": "88px",
+    "n": 7
+   },
+   {
+    "v": "17px",
+    "n": 6
+   },
+   {
+    "v": "48px",
+    "n": 5
+   },
+   {
+    "v": "78.08px",
+    "n": 2
+   }
+  ],
+  "fontWeights": [
+   {
+    "v": "400",
+    "n": 733
+   },
+   {
+    "v": "500",
+    "n": 89
+   },
+   {
+    "v": "700",
+    "n": 29
+   },
+   {
+    "v": "600",
+    "n": 1
+   }
+  ],
+  "lineHeights": [
+   {
+    "v": "normal",
+    "n": 634
+   },
+   {
+    "v": "16.8px",
+    "n": 79
+   },
+   {
+    "v": "14.4px",
+    "n": 49
+   },
+   {
+    "v": "19.2px",
+    "n": 31
+   },
+   {
+    "v": "22.4px",
+    "n": 16
+   },
+   {
+    "v": "36px",
+    "n": 9
+   },
+   {
+    "v": "85.36px",
+    "n": 7
+   },
+   {
+    "v": "28.8px",
+    "n": 6
+   }
+  ],
+  "letterSpacing": [
+   {
+    "v": "-0.72px",
+    "n": 9
+   },
+   {
+    "v": "-1.76px",
+    "n": 7
+   },
+   {
+    "v": "-0.96px",
+    "n": 5
+   },
+   {
+    "v": "-3.1232px",
+    "n": 2
+   },
+   {
+    "v": "-0.48px",
+    "n": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "50%",
+    "n": 19
+   },
+   {
+    "v": "14px",
+    "n": 19
+   },
+   {
+    "v": "12px",
+    "n": 17
+   },
+   {
+    "v": "32px",
+    "n": 15
+   },
+   {
+    "v": "100px",
+    "n": 11
+   },
+   {
+    "v": "40px",
+    "n": 8
+   },
+   {
+    "v": "10px",
+    "n": 6
+   },
+   {
+    "v": "9px",
+    "n": 3
+   },
+   {
+    "v": "20px",
+    "n": 2
+   },
+   {
+    "v": "16px",
+    "n": 2
+   }
+  ],
+  "shadows": [
+   {
+    "v": "rgba(0, 0, 0, 0.25) 0px 1px 5px 0px",
+    "n": 1
+   },
+   {
+    "v": "rgba(3, 3, 3, 0.08) 0px 4px 24px 0px",
+    "n": 1
+   }
+  ],
+  "gaps": [
+   {
+    "v": "6px",
+    "n": 52
+   },
+   {
+    "v": "24px",
+    "n": 43
+   },
+   {
+    "v": "16px",
+    "n": 9
+   },
+   {
+    "v": "20px",
+    "n": 7
+   },
+   {
+    "v": "4px",
+    "n": 7
+   },
+   {
+    "v": "8px",
+    "n": 6
+   },
+   {
+    "v": "14px",
+    "n": 6
+   },
+   {
+    "v": "12px",
+    "n": 6
+   },
+   {
+    "v": "56px",
+    "n": 5
+   },
+   {
+    "v": "2px",
+    "n": 4
+   }
+  ],
+  "paddings": [
+   {
+    "v": "16px 0px 0px",
+    "n": 32
+   },
+   {
+    "v": "2.5px 0px",
+    "n": 32
+   },
+   {
+    "v": "9px",
+    "n": 19
+   },
+   {
+    "v": "4px 0px",
+    "n": 10
+   },
+   {
+    "v": "24px 22px",
+    "n": 7
+   },
+   {
+    "v": "20px 0px 0px",
+    "n": 7
+   },
+   {
+    "v": "8px 12px",
+    "n": 6
+   },
+   {
+    "v": "14px 16px",
+    "n": 6
+   },
+   {
+    "v": "40px 40px 36px",
+    "n": 6
+   },
+   {
+    "v": "12px 16px",
+    "n": 4
+   },
+   {
+    "v": "12px",
+    "n": 4
+   },
+   {
+    "v": "0px 32px",
+    "n": 4
+   }
+  ],
+  "bodyBg": "#ffffff",
+  "bodyColor": "#000000",
+  "bodyFont": "sans-serif",
+  "scrollBehavior": "auto",
+  "pageHeight": 12761
+ },
+ "cssVars": {},
+ "containers": [
+  {
+   "v": "400px",
+   "n": 288
+  },
+  {
+   "v": "1440px",
+   "n": 31
+  },
+  {
+   "v": "415px",
+   "n": 29
+  },
+  {
+   "v": "413px",
+   "n": 25
+  },
+  {
+   "v": "1288px",
+   "n": 14
+  },
+  {
+   "v": "335px",
+   "n": 14
+  },
+  {
+   "v": "1376px",
+   "n": 12
+  },
+  {
+   "v": "592px",
+   "n": 9
+  }
+ ],
+ "components": {
+  "buttons": [
+   {
+    "text": "Product",
+    "bg": "#ffffff @0",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "10px",
+    "pad": "8px 12px",
+    "font": "12px/400",
+    "shadow": "بلا",
+    "size": "96×41",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Draw",
+    "bg": "",
+    "color": "#030303",
+    "border": "بلا",
+    "radius": "12px",
+    "pad": "12px 12px 12px 34px",
+    "font": "14px/500",
+    "shadow": "بلا",
+    "size": "75×38",
+    "transition": "width 0.42s cubic-bezier(0.21, 0.88, 0.22, 0.98), padding 0.42s cubic-bezier(0.21, 0.88, 0",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "Visualize",
+    "bg": "",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "12px",
+    "pad": "12px",
+    "font": "14px/500",
+    "shadow": "بلا",
+    "size": "78×38",
+    "transition": "width 0.42s cubic-bezier(0.21, 0.88, 0.22, 0.98), padding 0.42s cubic-bezier(0.21, 0.88, 0",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "Explore all projects",
+    "bg": "#030303",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "12px",
+    "pad": "14px 16px",
+    "font": "12px/400",
+    "shadow": "بلا",
+    "size": "188×48",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Decline",
+    "bg": "#f1f1ee",
+    "color": "#030303",
+    "border": "بلا",
+    "radius": "12px",
+    "pad": "0px 16px",
+    "font": "14px/500",
+    "shadow": "بلا",
+    "size": "84×40",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "Accept",
+    "bg": "#030303",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "12px",
+    "pad": "0px 16px",
+    "font": "14px/500",
+    "shadow": "بلا",
+    "size": "80×40",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   }
+  ],
+  "links": [
+   {
+    "text": "",
+    "bg": "",
+    "color": "#0000ee",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "12px/400",
+    "shadow": "بلا",
+    "size": "30×30",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "block"
+   },
+   {
+    "text": "Product",
+    "bg": "#ffffff @0",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "10px",
+    "pad": "8px 12px",
+    "font": "12px/400",
+    "shadow": "بلا",
+    "size": "96×41",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Pricing",
+    "bg": "#ffffff @0",
+    "color": "#0000ee",
+    "border": "بلا",
+    "radius": "10px",
+    "pad": "8px 12px",
+    "font": "12px/400",
+    "shadow": "بلا",
+    "size": "72×41",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Connect to",
+    "bg": "#ffffff",
+    "color": "#0000ee",
+    "border": "بلا",
+    "radius": "12px",
+    "pad": "12px 16px",
+    "font": "12px/400",
+    "shadow": "بلا",
+    "size": "129×41",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Try Rayon",
+    "bg": "#030303",
+    "color": "#0000ee",
+    "border": "بلا",
+    "radius": "12px",
+    "pad": "12px 16px",
+    "font": "12px/400",
+    "shadow": "بلا",
+    "size": "99×41",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Features Rayon’s main functionalities",
+    "bg": "",
+    "color": "#0000ee",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "16px 4px 16px 0px",
+    "font": "12px/400",
+    "shadow": "بلا",
+    "size": "592×79",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   }
+  ],
+  "inputs": [],
+  "cards": [
+   {
+    "text": "",
+    "bg": "",
+    "color": "#000000",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "12px/400",
+    "shadow": "بلا",
+    "size": "200×200",
+    "transition": "all",
+    "cursor": "auto",
+    "display": "list-item"
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Interior Design, All In One Place.",
+    "size": "88px",
+    "weight": "700",
+    "color": "#030303",
+    "family": "KMR Waldenburg Bold",
+    "lh": "85.36px",
+    "spacing": "-1.76px",
+    "transform": "capitalize"
+   },
+   {
+    "tag": "h2",
+    "text": "Trusted by teams who design real spaces.",
+    "size": "36px",
+    "weight": "700",
+    "color": "#030303",
+    "family": "KMR Waldenburg Bold",
+    "lh": "36px",
+    "spacing": "-0.72px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "Made by interior designers with Rayon.",
+    "size": "48px",
+    "weight": "700",
+    "color": "#030303",
+    "family": "KMR Waldenburg Bold",
+    "lh": "48px",
+    "spacing": "-0.96px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "A new and complete design toolbox",
+    "size": "48px",
+    "weight": "700",
+    "color": "#030303",
+    "family": "KMR Waldenburg Bold",
+    "lh": "48px",
+    "spacing": "-0.96px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Move from plan to space.",
+    "size": "36px",
+    "weight": "700",
+    "color": "#030303",
+    "family": "KMR Waldenburg Bold",
+    "lh": "36px",
+    "spacing": "-0.72px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Bring your ideas to life with AI.",
+    "size": "36px",
+    "weight": "700",
+    "color": "#ffffff",
+    "family": "KMR Waldenburg Bold",
+    "lh": "36px",
+    "spacing": "-0.72px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "More features",
+    "size": "48px",
+    "weight": "700",
+    "color": "#030303",
+    "family": "KMR Waldenburg Bold",
+    "lh": "48px",
+    "spacing": "-0.96px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "AI Visualizations",
+    "size": "24px",
+    "weight": "700",
+    "color": "#030303",
+    "family": "KMR Waldenburg Bold",
+    "lh": "26.4px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Levels & Sections",
+    "size": "24px",
+    "weight": "700",
+    "color": "#030303",
+    "family": "KMR Waldenburg Bold",
+    "lh": "26.4px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Floor plan design",
+    "size": "24px",
+    "weight": "700",
+    "color": "#030303",
+    "family": "KMR Waldenburg Bold",
+    "lh": "26.4px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Video creation",
+    "size": "24px",
+    "weight": "700",
+    "color": "#030303",
+    "family": "KMR Waldenburg Bold",
+    "lh": "26.4px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "Rayon Academy",
+    "size": "78.08px",
+    "weight": "700",
+    "color": "#611018",
+    "family": "KMR Waldenburg Bold",
+    "lh": "78.08px",
+    "spacing": "-3.1232px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "Hear it from our users",
+    "size": "48px",
+    "weight": "700",
+    "color": "#030303",
+    "family": "KMR Waldenburg Bold",
+    "lh": "48px",
+    "spacing": "-0.96px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "Welcome to the Rayon Community",
+    "size": "48px",
+    "weight": "700",
+    "color": "#030303",
+    "family": "KMR Waldenburg Bold",
+    "lh": "48px",
+    "spacing": "-0.96px",
+    "transform": "none"
+   }
+  ]
+ },
+ "header": {
+  "position": "fixed",
+  "height": 73,
+  "bg": "",
+  "blur": "بلا",
+  "zIndex": "10",
+  "shadow": "بلا",
+  "border": "0px",
+  "transition": "all",
+  "items": [
+   "Product",
+   "Resources",
+   "Company",
+   "Pricing",
+   "Download",
+   "Login",
+   "Connect to",
+   "Try Rayon",
+   "Features\n\nRayon’s main functionalities",
+   "Roles\n\nWho Rayon is useful for",
+   "Customers\n\nPeople who chose Rayon"
+  ]
+ },
+ "media": {
+  "images": [
+   {
+    "src": "https://framerusercontent.com/images/98rtjRKu4k4sks0SH4UhnugEOk.svg?width=120&height=120",
+    "alt": "Rayon",
+    "shown": "30×30",
+    "natural": "120×120",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/XPvBoik16cnMIiV7F52iLWPXrCk.png?scale-down-to=512&width=1494&height=1494",
+    "alt": "Rayon interface preview",
+    "shown": "196×196",
+    "natural": "196×196",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "eager",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/gb1fyGWxGVnLImNXVAzaf3htsDE.webp?width=1920&height=1080",
+    "alt": "",
+    "shown": "1087×612",
+    "natural": "1376×774",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/0xB89bHrUtsTxwsMviYmvD4zBlI.svg?width=186&height=85",
+    "alt": "The Engine logo",
+    "shown": "123×56",
+    "natural": "186×85",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/NtXK0YofJnoqkvEvjazTFezZsw.png?scale-down-to=512&width=906&height=274",
+    "alt": "Morning logo",
+    "shown": "123×37",
+    "natural": "123×37",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/Zc07jmJ25qloisZ4jjrFw14iuA.png?scale-down-to=512&width=601&height=450",
+    "alt": "Virgin Atlantic logo",
+    "shown": "123×92",
+    "natural": "123×92",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/dwIAxprVVKh2A7xDWWbWKrImfzU.png?scale-down-to=512&width=842&height=358",
+    "alt": "Amazon logo",
+    "shown": "123×52",
+    "natural": "123×52",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/AH1gLRx8GPLUCVO25OjhHWwFLZ8.png?scale-down-to=512&width=864&height=434",
+    "alt": "JLL logo",
+    "shown": "123×62",
+    "natural": "123×61",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/Wc7azMs9UWde7QbzndpRCbGr1xs.png?width=494&height=492",
+    "alt": "Joe and the Juice logo",
+    "shown": "123×123",
+    "natural": "494×492",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/VPYjp89zELqUtsXCjeIzQDmFL0M.png?width=256&height=209",
+    "alt": "Unibail Rodamco Westfield logo",
+    "shown": "123×100",
+    "natural": "256×209",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/we5xoLHRe5Q6ZKNjZvTRX2Mc6m8.png?scale-down-to=512&width=1231&height=150",
+    "alt": "Goldbeck logo",
+    "shown": "123×15",
+    "natural": "123×14",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/H0kkB4t1BERdtbB5p9d1Fzhyc.png?scale-down-to=512&width=782&height=356",
+    "alt": "Carlsberg logo",
+    "shown": "123×56",
+    "natural": "123×55",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/HiZQYat5kT7SsS2WRfWXNLPCHY.png?scale-down-to=512&width=550&height=484",
+    "alt": "Loaf logo",
+    "shown": "123×108",
+    "natural": "123×108",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/WZX0pPQJpbAHJKAPe91DHwGKEtc.svg?width=229&height=70",
+    "alt": "Roof logo",
+    "shown": "123×38",
+    "natural": "229×70",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/hv59e0ePjdU02uChda4wzvWRnE.png?scale-down-to=512&width=694&height=436",
+    "alt": "CityHub logo",
+    "shown": "123×77",
+    "natural": "123×77",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/d7wS20dgFEawp9R7dgQ43KwLq4.png?scale-down-to=512&width=836&height=548",
+    "alt": "Ubiq logo",
+    "shown": "123×81",
+    "natural": "123×80",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/krBROOMTLI5Y5ksdlwwvnspnw8.svg?width=276&height=57",
+    "alt": "Via Sana logo",
+    "shown": "123×25",
+    "natural": "276×57",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/lVcAZv2XuAjUJT9nM1wUBr95v4.svg?width=278&height=57",
+    "alt": "Identités Studio logo",
+    "shown": "123×25",
+    "natural": "278×57",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/x7CtWeQ8N6nXDJoKLZceeGohw.svg?width=359&height=44",
+    "alt": "Plato logo",
+    "shown": "123×15",
+    "natural": "359×44",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/3YjcmT6mQtc3eU0dg0AxSkIbpg.png?width=430&height=265",
+    "alt": "SEG architects logo",
+    "shown": "123×76",
+    "natural": "430×265",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/f4z4jYuNnhIupDKHI5e9m4QlWdQ.svg?width=219&height=72",
+    "alt": "Cosima logo",
+    "shown": "123×40",
+    "natural": "219×72",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/JM4C03ucXs0wdJ1GseOMDBpSSo.svg?width=268&height=59",
+    "alt": "Colonies logo",
+    "shown": "123×27",
+    "natural": "268×59",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/HzsFUrDpqNCzj9qDl7Ntr0qKA.svg?width=187&height=84",
+    "alt": "Homies logo",
+    "shown": "123×55",
+    "natural": "187×84",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/rMXncClxdwTBuqHFQzNAvTWQ3Z4.svg?width=226&height=70",
+    "alt": "Allihop logo",
+    "shown": "123×38",
+    "natural": "226×70",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/aYXkxYjonimS1Tw0n5Qr83Xe8.svg?width=96&height=164",
+    "alt": "Nine Yard Design logo",
+    "shown": "123×150",
+    "natural": "96×164",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   },
+   {
+    "src": "https://framerusercontent.com/images/SepuohRFHOWgTCEoqWgFCQ9rZE.svg?width=315&height=50",
+    "alt": "Flexas logo",
+    "shown": "123×20",
+    "natural": "315×50",
+    "fit": "cover",
+    "radius": "0px",
+    "loading": "auto",
+    "filter": ""
+   }
+  ],
+  "svgInline": 63,
+  "videos": [
+   {
+    "src": "https://files.rayon.design/Video/hero-video-desktop.mp4",
+    "autoplay": false,
+    "loop": true,
+    "muted": true,
+    "poster": "",
+    "size": "0×0"
+   },
+   {
+    "src": "https://files.rayon.design/Video/video-feature.mp4",
+    "autoplay": false,
+    "loop": true,
+    "muted": true,
+    "poster": "",
+    "size": "0×0"
+   },
+   {
+    "src": "https://files.rayon.design/Video/video-academy.mp4",
+    "autoplay": false,
+    "loop": true,
+    "muted": true,
+    "poster": "https://framerusercontent.com/images/vTagv4KZdMaVeHkGsJQTygzNaNQ.jpg?width=1600&height=844",
+    "size": "0×0"
+   }
+  ],
+  "canvas": [],
+  "iframes": [
+   "https://framer.com/edit?framerSiteId=b5b25e78b650251c19ad781b047d43f43e0bb19443fef98e07ff955fa8b4ff88&source=www.rayon.d"
+  ],
+  "bgImages": [
+   "url(\"https://framerusercontent.com/images/9c47fOR3CNoSsEtr6IEYJoKM.svg?width=126&height=126\")"
+  ]
+ },
+ "motion": {
+  "keyframes": [
+   {
+    "name": "__framer-editorbar-spinner-spin",
+    "steps": [
+     "100% { transform: rotate(360deg) }"
+    ]
+   },
+   {
+    "name": "rtr-move",
+    "steps": [
+     "0% { transform: translateY(0.6em) }",
+     "100% { transform: none }"
+    ]
+   },
+   {
+    "name": "rtr-fade",
+    "steps": [
+     "0% { opacity: 0 }",
+     "100% { opacity: 1 }"
+    ]
+   },
+   {
+    "name": "rtr-tint",
+    "steps": [
+     "0% { color: rgb(255, 85, 0) }"
+    ]
+   },
+   {
+    "name": "rtr-after",
+    "steps": [
+     "0% { opacity: 0; transform: translateY(16px) }",
+     "100% { opacity: 1; transform: none }"
+    ]
+   },
+   {
+    "name": "rtr-move",
+    "steps": [
+     "0% { transform: translateY(0.6em) }",
+     "100% { transform: none }"
+    ]
+   },
+   {
+    "name": "rtr-fade",
+    "steps": [
+     "0% { opacity: 0 }",
+     "100% { opacity: 1 }"
+    ]
+   },
+   {
+    "name": "rtr-tint",
+    "steps": [
+     "0% { color: rgb(255, 85, 0) }"
+    ]
+   },
+   {
+    "name": "rtr-after",
+    "steps": [
+     "0% { opacity: 0; transform: translateY(16px) }",
+     "100% { opacity: 1; transform: none }"
+    ]
+   },
+   {
+    "name": "rtr-move",
+    "steps": [
+     "0% { transform: translateY(0.6em) }",
+     "100% { transform: none }"
+    ]
+   },
+   {
+    "name": "rtr-fade",
+    "steps": [
+     "0% { opacity: 0 }",
+     "100% { opacity: 1 }"
+    ]
+   },
+   {
+    "name": "rtr-tint",
+    "steps": [
+     "0% { color: rgb(255, 85, 0) }"
+    ]
+   },
+   {
+    "name": "rtr-after",
+    "steps": [
+     "0% { opacity: 0; transform: translateY(16px) }",
+     "100% { opacity: 1; transform: none }"
+    ]
+   },
+   {
+    "name": "rtr-move",
+    "steps": [
+     "0% { transform: translateY(0.6em) }",
+     "100% { transform: none }"
+    ]
+   },
+   {
+    "name": "rtr-fade",
+    "steps": [
+     "0% { opacity: 0 }",
+     "100% { opacity: 1 }"
+    ]
+   },
+   {
+    "name": "rtr-tint",
+    "steps": [
+     "0% { color: rgb(255, 85, 0) }"
+    ]
+   },
+   {
+    "name": "rtr-after",
+    "steps": [
+     "0% { opacity: 0; transform: translateY(16px) }",
+     "100% { opacity: 1; transform: none }"
+    ]
+   }
+  ],
+  "animationRules": [
+   "#__framer-editorbar-button  →  unset",
+   ".__framer-editorbar-spinner  →  600ms linear 0s infinite normal none running __framer-editorbar-spinner-spin",
+   ".rtr-w  →  0s linear 3s 1 normal forwards running rtr-fade",
+   ".rtr-go .rtr-w  →  rtr-move 0.9s cubic-bezier(0.21, 0.88, 0.38, 1) var(--rtr-d,0s) both,rtr-fade 0.6s cubic-bezier(0.21, 0.88, 0.38, 1) var(--rtr-d,0s) both,rtr-tint 0.6s cubic-bezier(0.21, 0.88, 0.38, 1) calc(var(--rtr-d,0s) + 0.2s) both",
+   ".rtr-after  →  0.9s cubic-bezier(0.21, 0.88, 0.22, 0.98) 2.5s 1 normal both running rtr-after",
+   ".rtr-w, .rtr-after  →  auto ease 0s 1 normal none running none",
+   ".__framer-editorbar-spinner  →  display: block; width: 16px; height: 16px; transform-origin: 50% 50%; will-change: transform; animation: __framer-editor"
+  ],
+  "interactionRules": [
+   "[data-framer-component-type=\"Text\"] a:hover, [data-framer-component-type=\"Text\"] { --font-family: var(--framer-link-hover-font-family,var(--framer-link-font-family,var(--framer-font-family))); --font-style: var(--framer-link-hover-font-style,var(--frame }",
+   "a.framer-text:where(:not(.framer-image)):hover, a.framer-text:hover span.framer- { font-family: var(--framer-font-family-preview,var(--framer-link-hover-font-family,var(--framer-link-font-family,var(--framer-blockquote-font-family,var(--framer-font-fami }",
+   "a.framer-text:hover, span.framer-text[data-nested-link]:hover { color: var(--framer-link-hover-text-color,var(--framer-link-text-color,var(--framer-blockquote-text-color,var(--framer-text-color,#000)))); text-decoration-line: var(--fr }",
+   "code.framer-text a.framer-text:hover, code.framer-text span.framer-text[data-nes { color: var(--framer-link-hover-text-color,var(--framer-link-text-color,var(--framer-blockquote-text-color,var(--framer-code-text-color,var(--framer-text-color,#000))))) }",
+   "a.framer-text:where(:not(.framer-image))[data-framer-page-link-current]:hover, a { color: inherit; font-family: var(--framer-font-family-preview,var(--framer-link-hover-font-family,var(--framer-link-current-font-family,var(--framer-link-font-family,var( }",
+   "a.framer-text[data-framer-page-link-current]:hover, span.framer-text[data-framer { color: var(--framer-link-hover-text-color,var(--framer-link-current-text-color,var(--framer-link-text-color,var(--framer-text-color,#000)))); text-decoration-line: var(-- }",
+   "code.framer-text a.framer-text[data-framer-page-link-current]:hover, code.framer { color: var(--framer-link-hover-text-color,var(--framer-link-current-text-color,var(--framer-link-text-color,var(--framer-code-text-color,var(--framer-text-color,#000))))) }",
+   "[data-framer-component-type=\"DeprecatedRichText\"] a:hover, [data-framer-componen { font-family: var(--framer-link-hover-font-family,var(--framer-link-font-family,var(--framer-font-family,Inter, Inter Placeholder, sans-serif))); font-style: var(--framer- }",
+   "[data-framer-component-type=\"DeprecatedRichText\"] a[data-framer-page-link-curren { font-family: var(--framer-link-hover-font-family,var(--framer-link-current-font-family,var(--framer-link-font-family,var(--framer-font-family,Inter, Inter Placeholder, sa }",
+   "[data-framer-cursor=\"grab\"]:active { cursor: grabbing }",
+   ":focus:not(:focus-visible) { outline-color: initial; outline-style: none; outline-width: initial }",
+   ":focus-visible { outline-offset: 2px; outline-color: ; outline-style: ; outline-width:  }",
+   "code.framer-text a.framer-text:hover,code.framer-text span.framer-text[data-nested-link]:h { color:var(--framer-link-hover-text-color,var(--framer-link-text-color,var(--framer-blockquote-text-color,var(--framer-code-text-color,var(--framer-text-color,#000))))) }",
+   "code.framer-text a.framer-text[data-framer-page-link-current]:hover,code.framer-text span. { color:var(--framer-link-hover-text-color,var(--framer-link-current-text-color,var(--framer-link-text-color,var(--framer-code-text-color,var(--framer-text-color,#000))))) }",
+   "[data-framer-cursor=grab]:active { cursor:grabbing }",
+   "/* Focus: hidden on mouse/touch, kept for keyboard navigation in brand orange (fixed colou { outline: none !important; }",
+   ":focus-visible { outline: 2px solid var(--token-3cd99f13-5d0e-48a8-a27b-961858eef7c3, #FF5500) !important; outline-offset: 2px; }"
+  ],
+  "live": [
+   {
+    "el": "div",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -10, -10)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -10)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -10, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -42.69)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.framer-text.rtr-w",
+    "text": "Interior",
+    "animation": {
+     "name": "rtr-move, rtr-fade, rtr-tint",
+     "duration": "0.9s, 0.6s, 0.6s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.38, 1), cubic-bezier(0.21, 0.88, 0.38, 1), cubic-bezier(0.21, 0.88, 0.38, 1)",
+     "delay": "0s, 0s, 0.2s",
+     "count": "1, 1, 1",
+     "direction": "normal, normal, normal",
+     "fill": "both, both, both",
+     "state": "running, running, running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "transform, opacity, color",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.framer-text.rtr-w",
+    "text": "Design,",
+    "animation": {
+     "name": "rtr-move, rtr-fade, rtr-tint",
+     "duration": "0.9s, 0.6s, 0.6s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.38, 1), cubic-bezier(0.21, 0.88, 0.38, 1), cubic-bezier(0.21, 0.88, 0.38, 1)",
+     "delay": "0s, 0s, 0.2s",
+     "count": "1, 1, 1",
+     "direction": "normal, normal, normal",
+     "fill": "both, both, both",
+     "state": "running, running, running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "transform, opacity, color",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.framer-text.rtr-w",
+    "text": "All",
+    "animation": {
+     "name": "rtr-move, rtr-fade, rtr-tint",
+     "duration": "0.9s, 0.6s, 0.6s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.38, 1), cubic-bezier(0.21, 0.88, 0.38, 1), cubic-bezier(0.21, 0.88, 0.38, 1)",
+     "delay": "0.12s, 0.12s, 0.32s",
+     "count": "1, 1, 1",
+     "direction": "normal, normal, normal",
+     "fill": "both, both, both",
+     "state": "running, running, running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "transform, opacity, color",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.framer-text.rtr-w",
+    "text": "In",
+    "animation": {
+     "name": "rtr-move, rtr-fade, rtr-tint",
+     "duration": "0.9s, 0.6s, 0.6s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.38, 1), cubic-bezier(0.21, 0.88, 0.38, 1), cubic-bezier(0.21, 0.88, 0.38, 1)",
+     "delay": "0.12s, 0.12s, 0.32s",
+     "count": "1, 1, 1",
+     "direction": "normal, normal, normal",
+     "fill": "both, both, both",
+     "state": "running, running, running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "transform, opacity, color",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.framer-text.rtr-w",
+    "text": "One",
+    "animation": {
+     "name": "rtr-move, rtr-fade, rtr-tint",
+     "duration": "0.9s, 0.6s, 0.6s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.38, 1), cubic-bezier(0.21, 0.88, 0.38, 1), cubic-bezier(0.21, 0.88, 0.38, 1)",
+     "delay": "0.12s, 0.12s, 0.32s",
+     "count": "1, 1, 1",
+     "direction": "normal, normal, normal",
+     "fill": "both, both, both",
+     "state": "running, running, running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "transform, opacity, color",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.framer-text.rtr-w",
+    "text": "Place.",
+    "animation": {
+     "name": "rtr-move, rtr-fade, rtr-tint",
+     "duration": "0.9s, 0.6s, 0.6s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.38, 1), cubic-bezier(0.21, 0.88, 0.38, 1), cubic-bezier(0.21, 0.88, 0.38, 1)",
+     "delay": "0.12s, 0.12s, 0.32s",
+     "count": "1, 1, 1",
+     "direction": "normal, normal, normal",
+     "fill": "both, both, both",
+     "state": "running, running, running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "transform, opacity, color",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.framer-6g3ol0.rtr-after",
+    "text": "Do it all, much faster, with AI",
+    "animation": {
+     "name": "rtr-after",
+     "duration": "0.9s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.22, 0.98)",
+     "delay": "0.5s",
+     "count": "1",
+     "direction": "normal",
+     "fill": "both",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.framer-1r1502k.rtr-after",
+    "text": "Try Rayon for free Book a demo",
+    "animation": {
+     "name": "rtr-after",
+     "duration": "0.9s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.22, 0.98)",
+     "delay": "0.6s",
+     "count": "1",
+     "direction": "normal",
+     "fill": "both",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.framer-17xle79.rtr-after",
+    "text": "Draw Visualize Present Specify",
+    "animation": {
+     "name": "rtr-after",
+     "duration": "0.9s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.22, 0.98)",
+     "delay": "0.8s",
+     "count": "1",
+     "direction": "normal",
+     "fill": "both",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.framer-1612po6-container",
+    "text": "Draw Visualize Present Specify",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0.924617, 0, 0, 0.924617, 0, 0)",
+    "opacity": "1",
+    "willChange": "transform",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform, width",
+     "duration": "0.42s, 0.42s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.22, 0.98), cubic-bezier(0.21, 0.88, 0.22, 0.98)",
+     "delay": "0s, 0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "button",
+    "text": "Draw",
+    "animation": null,
+    "transition": {
+     "property": "width, padding, color",
+     "duration": "0.42s, 0.42s, 0.42s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.22, 0.98), cubic-bezier(0.21, 0.88, 0.22, 0.98), cubic-bezier(0.21, 0.88, 0.22, 0.98)",
+     "delay": "0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "opacity, transform",
+     "duration": "0.42s, 0.42s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.22, 0.98), cubic-bezier(0.21, 0.88, 0.22, 0.98)",
+     "delay": "0s, 0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, -8)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "button",
+    "text": "Visualize",
+    "animation": null,
+    "transition": {
+     "property": "width, padding, color",
+     "duration": "0.42s, 0.42s, 0.42s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.22, 0.98), cubic-bezier(0.21, 0.88, 0.22, 0.98), cubic-bezier(0.21, 0.88, 0.22, 0.98)",
+     "delay": "0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "button",
+    "text": "Present",
+    "animation": null,
+    "transition": {
+     "property": "width, padding, color",
+     "duration": "0.42s, 0.42s, 0.42s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.22, 0.98), cubic-bezier(0.21, 0.88, 0.22, 0.98), cubic-bezier(0.21, 0.88, 0.22, 0.98)",
+     "delay": "0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "button",
+    "text": "Specify",
+    "animation": null,
+    "transition": {
+     "property": "width, padding, color",
+     "duration": "0.42s, 0.42s, 0.42s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.22, 0.98), cubic-bezier(0.21, 0.88, 0.22, 0.98), cubic-bezier(0.21, 0.88, 0.22, 0.98)",
+     "delay": "0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div",
+    "text": "Mercer - Concept deck Residential ",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "transform",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.framer-grxbco",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -152.5, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.framer-1d8fh2",
+    "text": "Read more Rayon has significantly ",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -93.5)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.framer-fapdc4-container",
+    "text": "Join today",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -51.0781, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.framer-fapdc4-container",
+    "text": "Join us",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -39.9531, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.framer-fapdc4-container",
+    "text": "Meet creators",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -62.8203, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -12, -12)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -12)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -12, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.framer-text.framer-styles-preset-1ct9u7n",
+    "text": "Terms",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.6s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.38, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.framer-text.framer-styles-preset-1ct9u7n",
+    "text": "Privacy Policy",
+    "animation": null,
+    "transition": {
+     "property": "color",
+     "duration": "0.6s",
+     "easing": "cubic-bezier(0.21, 0.88, 0.38, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path#HLE2KBXxw",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 6, 9)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path#DAe82Eor1",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 12, 5)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path#ob6OZJsmz",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 6, 9)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path#sVN6YVZ9m",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 9, 6)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path#NOwdtLwVs",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 4, 4)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "g#QhaPjKD_N",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 3, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path#SG9DJZZAy",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 8, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path#Kf4wUvyrr",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 4)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path#MMSdA_mTT",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 4.5, 7)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "g#frYlHyexA",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0.994522, -0.104528, 0.104528, 0.994522, 1.4057, 6.16004)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path#nHvtyk6Az",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path#MYniQwG8k",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 2, 5)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "g#GinkKMkcV",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0.965926, 0.258819, -0.258819, 0.965926, 7.75736, 0.651531)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   }
+  ],
+  "wapi": [
+   {
+    "name": "rtr-move",
+    "target": "span.framer-text",
+    "duration": 900,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-fade",
+    "target": "span.framer-text",
+    "duration": 600,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-tint",
+    "target": "span.framer-text",
+    "duration": 600,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-move",
+    "target": "span.framer-text",
+    "duration": 900,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-fade",
+    "target": "span.framer-text",
+    "duration": 600,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-tint",
+    "target": "span.framer-text",
+    "duration": 600,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-move",
+    "target": "span.framer-text",
+    "duration": 900,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-fade",
+    "target": "span.framer-text",
+    "duration": 600,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-tint",
+    "target": "span.framer-text",
+    "duration": 600,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-move",
+    "target": "span.framer-text",
+    "duration": 900,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-fade",
+    "target": "span.framer-text",
+    "duration": 600,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-tint",
+    "target": "span.framer-text",
+    "duration": 600,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-move",
+    "target": "span.framer-text",
+    "duration": 900,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-fade",
+    "target": "span.framer-text",
+    "duration": 600,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-tint",
+    "target": "span.framer-text",
+    "duration": 600,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-move",
+    "target": "span.framer-text",
+    "duration": 900,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-fade",
+    "target": "span.framer-text",
+    "duration": 600,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-tint",
+    "target": "span.framer-text",
+    "duration": 600,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-after",
+    "target": "div.framer-6g3ol0",
+    "duration": 900,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-after",
+    "target": "div.framer-1r1502k",
+    "duration": 900,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "rtr-after",
+    "target": "div.framer-17xle79",
+    "duration": 900,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   }
+  ],
+  "hover": [],
+  "scroll": [
+   {
+    "el": "nav.framer-MgkMW.framer-gyMnm",
+    "attr": "style",
+    "from": "backdrop-filter: blur(20px); background-color: rgba(237, 235, 232, 0.5",
+    "to": "backdrop-filter: blur(20px); background-color: rgba(237, 235, 232, 0.5",
+    "y": 0
+   },
+   {
+    "el": "div.framer-8zyh6g",
+    "attr": "style",
+    "from": "transform: translate3d(0px, -10.3582px, 0px) scale(1, 0.636554); trans",
+    "to": "transform: translate3d(0px, -9.37724px, 0px) scale(1, 0.670974) scale(",
+    "y": 0
+   },
+   {
+    "el": "div.framer-r43ips-container",
+    "attr": "style",
+    "from": "transform: translate3d(0px, -70.9515px, 0px) scale(1, 0.636554) scale(",
+    "to": "transform: translate3d(0px, -64.232px, 0px) scale(1, 0.670974); transf",
+    "y": 0
+   },
+   {
+    "el": "div.framer-1612po6-container",
+    "attr": "style",
+    "from": "will-change: transform; opacity: 1; transform: scale(0.924617);",
+    "to": "will-change: transform; opacity: 1; transform: scale(0.925);",
+    "y": 2
+   },
+   {
+    "el": "div.framer-sfbr39",
+    "attr": "style",
+    "from": "will-change:transform;opacity:1;transform:none",
+    "to": "will-change: transform; opacity: 1; transform: translateY(-0.16px);",
+    "y": 2
+   },
+   {
+    "el": "svg",
+    "attr": "style",
+    "from": "--1m973uw: rgb(3, 3, 3); --js9iwy: 2; transform: none; transform-origi",
+    "to": "--1m973uw: rgb(3, 3, 3); --js9iwy: 2; transform: none; transform-origi",
+    "y": 25
+   },
+   {
+    "el": "ul",
+    "attr": "style",
+    "from": "display: flex; position: relative; list-style-type: none; padding: 0px",
+    "to": "display: flex; position: relative; list-style-type: none; padding: 0px",
+    "y": 530
+   },
+   {
+    "el": "li.ticker-item",
+    "attr": "style",
+    "from": "flex-grow:0;flex-shrink:0;position:relative;height:fit-content;width:f",
+    "to": "flex-grow: 0; flex-shrink: 0; position: relative; height: fit-content;",
+    "y": 530
+   }
+  ],
+  "headerAfterScroll": {
+   "bg": "rgba(0, 0, 0, 0)",
+   "height": 73,
+   "shadow": "none",
+   "blur": "none",
+   "transform": "none",
+   "position": "fixed",
+   "class": "framer-12gizas"
+  }
+ },
+ "responsive": {
+  "mediaQueries": [
+   "(prefers-color-scheme: dark)",
+   "(min-width: 1100px) and (max-width: 1439.98px)",
+   "(max-width: 809.98px)",
+   "(min-width: 810px) and (max-width: 1099.98px)",
+   "(max-width: 1439px) and (min-width: 810px)",
+   "(max-width: 809px) and (min-width: 0)",
+   "(max-width: 1099px) and (min-width: 810px)",
+   "(prefers-reduced-motion: reduce)",
+   "(min-width: 810px)",
+   "(prefers-color-scheme:dark)",
+   "(min-width:1100px) and (max-width:1439.98px)",
+   "(max-width:809.98px)",
+   "(min-width:810px) and (max-width:1099.98px)",
+   "(max-width:1439px) and (min-width:810px)",
+   "(max-width:809px) and (min-width:0)",
+   "(max-width:1099px) and (min-width:810px)",
+   "(min-width:810px)"
+  ],
+  "atWidth": {
+   "1440": {
+    "grids": [
+     "414.5px 414.5px",
+     "92.6562px 92.6562px 92.6562px 92.6562px 92.6562px 92.6562px 92.6562px 92.6562px 92.6562px 92.6562px 92.6562px 92.6562px",
+     "92.6562px 92.6562px 92.6562px 92.6562px 92.6562px 92.6562px 92.6562px 92.6562px 92.6562px 92.6562px 92.6562px 92.6562px"
+    ],
+    "bodyWidth": 1440,
+    "navVisible": true,
+    "burger": false,
+    "fontBase": "12px"
+   },
+   "1024": {
+    "grids": [
+     "414.5px 414.5px",
+     "58px 58px 58px 58px 58px 58px 58px 58px 58px 58px 58px 58px",
+     "58px 58px 58px 58px 58px 58px 58px 58px 58px 58px 58px 58px",
+     "58px 58px 58px 58px 58px 58px 58px 58px 58px 58px 58px 58px"
+    ],
+    "bodyWidth": 1024,
+    "navVisible": true,
+    "burger": false,
+    "fontBase": "12px"
+   },
+   "834": {
+    "grids": [
+     "381px 381px",
+     "42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px",
+     "42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px",
+     "42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px 42.1562px"
+    ],
+    "bodyWidth": 834,
+    "navVisible": true,
+    "burger": false,
+    "fontBase": "12px"
+   },
+   "390": {
+    "grids": [
+     "11.1562px 11.1562px 11.1562px 11.1562px 11.1562px 11.1562px 11.1562px 11.1562px 11.1562px 11.1562px 11.1562px 11.1562px"
+    ],
+    "bodyWidth": 390,
+    "navVisible": true,
+    "burger": false,
+    "fontBase": "12px"
+   }
+  }
+ },
+ "fontFaces": [
+  "\"Fragment Mono\" · 400 · url(\"https://fonts.gstatic.com/s/fragmentmono/v6/4iCr6K5wfMRRjxp0DA6-2CLnB45HhrU",
+  "\"Fragment Mono\" · 400 · url(\"https://fonts.gstatic.com/s/fragmentmono/v6/4iCr6K5wfMRRjxp0DA6-2CLnB41HhrU",
+  "\"Fragment Mono\" · 400 · url(\"https://fonts.gstatic.com/s/fragmentmono/v6/4iCr6K5wfMRRjxp0DA6-2CLnB4NHhg.",
+  "\"Geist Mono\" · 600 · url(\"https://fonts.gstatic.com/s/geistmono/v6/or3yQ6H-1_WfwkMZI_qYPLs1a-t7PU0Abe",
+  "\"Geist Mono\" · 700 · url(\"https://fonts.gstatic.com/s/geistmono/v6/or3yQ6H-1_WfwkMZI_qYPLs1a-t7PU0Abe",
+  "\"Geist Mono\" · 700 · url(\"https://fonts.gstatic.com/s/geistmono/v6/or3wQ6H-1_WfwkMZI_qYFrIHlDMSVteuav",
+  "\"Geist Mono\" · 400 · url(\"https://fonts.gstatic.com/s/geistmono/v6/or3wQ6H-1_WfwkMZI_qYFrIHlDMSVteuav",
+  "Geist · 300 · url(\"https://fonts.gstatic.com/s/geist/v5/gyBhhwUxId8gMGYQMKR3pzfaWI_RwuM4mJPby1",
+  "Geist · 400 · url(\"https://fonts.gstatic.com/s/geist/v5/gyBhhwUxId8gMGYQMKR3pzfaWI_RnOM4mJPby1",
+  "\"KMR Waldenburg Medium\" · 500 · url(\"https://framerusercontent.com/assets/1RQJOHXnOwt66JCMVzRfh8kU6E.woff2\")",
+  "\"KMR Waldenburg Fett\" · 700 · url(\"https://framerusercontent.com/assets/G6f6GwZp1KGOdC4oYvwvjsnvTg.woff2\")",
+  "\"KMR Waldenburg Regular\" · 400 · url(\"https://framerusercontent.com/assets/9MfzGVYlhEPawXN0KVD2f0bjtqg.woff2\")",
+  "\"KMR Waldenburg Bold\" · 700 · url(\"https://framerusercontent.com/assets/FMG1RBLZmqdiGClr0O8gyO1qBr4.woff2\")",
+  "\"KMR Waldenburg Halbfett\" · 500 · url(\"https://framerusercontent.com/assets/l1NY9jVNaYT5hLnu5Ng9EKcJjUE.woff2\")"
+ ],
+ "tech": {
+  "detected": [
+   "Framer Motion",
+   "Google Fonts"
+  ],
+  "generator": "Framer fd4290c",
+  "scripts": [
+   "https://analytics.ahrefs.com/analytics.js",
+   "https://events.framer.com/script?v=2",
+   "https://framerusercontent.com/sites/6u5xySVybtagkuI4jWLg2d/script_main.bjy1_APj.mjs"
+  ],
+  "stylesheets": [],
+  "dataAttrs": [
+   "data-framer-font-css",
+   "data-framer-css-ssr-minified",
+   "data-framer-components",
+   "data-framer-generated-canonical",
+   "data-framer-hydrate-v2",
+   "data-framer-ssr-released-at",
+   "data-framer-page-optimized-at",
+   "data-framer-generated-page",
+   "data-framer-html-style",
+   "data-framer-name",
+   "data-framer-page-link-current",
+   "data-framer-background-image-wrapper",
+   "data-framer-component-type",
+   "data-framer-root"
+  ]
+ },
+ "content": {
+  "h1": [
+   "Interior Design, All In One Place."
+  ],
+  "nav": [
+   "Product",
+   "Resources",
+   "Company",
+   "Pricing",
+   "Download",
+   "Login",
+   "Connect to",
+   "Try Rayon",
+   "Features\n\nRayon’s main functionalities",
+   "Roles\n\nWho Rayon is useful for",
+   "Customers\n\nPeople who chose Rayon"
+  ],
+  "ctas": [
+   "Product",
+   "Resources",
+   "Company",
+   "Draw",
+   "Visualize",
+   "Present",
+   "Specify",
+   "Explore all projects",
+   "Decline",
+   "Accept"
+  ],
+  "sections": [
+   "Trusted by teams who design real spaces.",
+   "Made by interior designers with Rayon.",
+   "A new and complete \ndesign toolbox",
+   "More features",
+   "Rayon Academy",
+   "Hear it from our users",
+   "Welcome to the Rayon Community",
+   "Rayon for Desktop"
+  ],
+  "footer": "Interior Design, All in one place Try Rayon for free Book a demo Rayon Features Pricing Roles Customers Resources Documentation Student community Creator community User community Community forum Academy Blog Knowledge base Student Signup Rayon MCP Company Team Manifesto Careers Socials Instagram YouTube TikTok LinkedIn",
+  "wordCount": 918
+ },
+ "requests": {
+  "document": 2,
+  "script": 60,
+  "image": 74,
+  "font": 5,
+  "media": 1,
+  "xhr": 1,
+  "other": 1,
+  "fetch": 14,
+  "ping": 1
+ },
+ "consoleErrors": [],
+ "screens": {
+  "desktop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_fold.png",
+  "desktop_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_full.png",
+  "laptop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/laptop_fold.png",
+  "tablet_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/tablet_fold.png",
+  "mobile_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_fold.png",
+  "mobile_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_full.png"
+ },
+ "htmlBytes": 728214,
+ "cssBytes": 238642
+}

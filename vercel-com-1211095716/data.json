@@ -1,0 +1,2824 @@
+{
+ "url": "https://vercel.com",
+ "scannedAt": "2026-12-11 09:57",
+ "loadSeconds": 5.7,
+ "meta": {
+  "url": "https://vercel.com/",
+  "title": "Agentic Infrastructure - Vercel",
+  "desc": "The autonomous stack for every app and agent.",
+  "lang": "en",
+  "dir": "ltr",
+  "viewport": "width=device-width, initial-scale=1, maximum-scale=1",
+  "og": [
+   "og:title = Agentic Infrastructure - Vercel",
+   "og:description = The autonomous stack for every app and agent.",
+   "og:url = https://vercel.com",
+   "og:site_name = Vercel",
+   "og:locale = en_US",
+   "og:image = https://lishhsx6kmthaacj.public.blob.vercel-storage.com/og-home-not-x.png",
+   "og:type = website"
+  ],
+  "charset": "UTF-8",
+  "nodes": 1347,
+  "visible": 522
+ },
+ "structure": [
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "flex min-w-0",
+   "role": "",
+   "h": 5333,
+   "w": 1440,
+   "top": 0,
+   "display": "flex",
+   "position": "static",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "row / normal / normal / gap normal",
+   "text": "Products Resources Enterprise Pricing Get a Demo Log In Sign Up New The State of Production AI in 2026 Read th",
+   "depth": 0,
+   "children": 2
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "group/marketing-layout @container min-w-0 flex-1 has-[>[data-back-to-basics]]:relative has-[>[data-back-to-basics]]:[--c",
+   "role": "",
+   "h": 5333,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "static",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "Products Resources Enterprise Pricing Get a Demo Log In Sign Up New The State of Production AI in 2026 Read th",
+   "depth": 1,
+   "children": 6
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "inset-0 pointer-events-none fixed z-[100000] h-full w-full",
+   "role": "",
+   "h": 900,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "",
+   "depth": 0,
+   "children": 1
+  }
+ ],
+ "landmarks": [
+  "header: 5",
+  "nav: 3",
+  "main: 1",
+  "section: 10",
+  "aside: 1",
+  "footer: 1"
+ ],
+ "design": {
+  "background": [
+   {
+    "v": "#ffffff",
+    "n": 12
+   },
+   {
+    "v": "#fafafa",
+    "n": 6
+   },
+   {
+    "v": "#171717",
+    "n": 3
+   },
+   {
+    "v": "oklab(0.730438 -0.0555127 -0.136139 / 0.8)",
+    "n": 3
+   },
+   {
+    "v": "#666666",
+    "n": 1
+   }
+  ],
+  "text": [
+   {
+    "v": "#171717",
+    "n": 72
+   },
+   {
+    "v": "#4d4d4d",
+    "n": 12
+   },
+   {
+    "v": "#ffffff",
+    "n": 4
+   },
+   {
+    "v": "#0068d6",
+    "n": 2
+   }
+  ],
+  "border": [
+   {
+    "v": "oklab(0.999998 -0.00000980496 0.0000234246 / 0.4) 1px solid",
+    "n": 3
+   }
+  ],
+  "fontFamilies": [
+   {
+    "v": "GeistSans",
+    "n": 90
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "16px",
+    "n": 48
+   },
+   {
+    "v": "14px",
+    "n": 32
+   },
+   {
+    "v": "24px",
+    "n": 5
+   },
+   {
+    "v": "12px",
+    "n": 2
+   },
+   {
+    "v": "56px",
+    "n": 2
+   },
+   {
+    "v": "64px",
+    "n": 1
+   }
+  ],
+  "fontWeights": [
+   {
+    "v": "400",
+    "n": 56
+   },
+   {
+    "v": "500",
+    "n": 24
+   },
+   {
+    "v": "450",
+    "n": 10
+   }
+  ],
+  "lineHeights": [
+   {
+    "v": "24px",
+    "n": 50
+   },
+   {
+    "v": "20px",
+    "n": 24
+   },
+   {
+    "v": "21px",
+    "n": 8
+   },
+   {
+    "v": "32px",
+    "n": 5
+   },
+   {
+    "v": "56px",
+    "n": 2
+   },
+   {
+    "v": "64px",
+    "n": 1
+   }
+  ],
+  "letterSpacing": [
+   {
+    "v": "-0.96px",
+    "n": 5
+   },
+   {
+    "v": "-0.32px",
+    "n": 3
+   },
+   {
+    "v": "-3.36px",
+    "n": 2
+   },
+   {
+    "v": "-3.84px",
+    "n": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "3.35544e+07px",
+    "n": 20
+   },
+   {
+    "v": "6px",
+    "n": 6
+   },
+   {
+    "v": "20px",
+    "n": 6
+   },
+   {
+    "v": "4px",
+    "n": 3
+   },
+   {
+    "v": "8px",
+    "n": 3
+   },
+   {
+    "v": "7px 7px 0px",
+    "n": 1
+   }
+  ],
+  "shadows": [
+   {
+    "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0",
+    "n": 11
+   }
+  ],
+  "gaps": [
+   {
+    "v": "6px",
+    "n": 88
+   },
+   {
+    "v": "12px",
+    "n": 8
+   },
+   {
+    "v": "4px",
+    "n": 6
+   },
+   {
+    "v": "10px",
+    "n": 4
+   },
+   {
+    "v": "4px 20px",
+    "n": 4
+   },
+   {
+    "v": "44px",
+    "n": 3
+   },
+   {
+    "v": "normal 20px",
+    "n": 3
+   },
+   {
+    "v": "40px",
+    "n": 3
+   },
+   {
+    "v": "3px",
+    "n": 2
+   },
+   {
+    "v": "8px",
+    "n": 2
+   }
+  ],
+  "paddings": [
+   {
+    "v": "2px 0px",
+    "n": 81
+   },
+   {
+    "v": "2px",
+    "n": 80
+   },
+   {
+    "v": "0px 6px",
+    "n": 11
+   },
+   {
+    "v": "0px 16px",
+    "n": 5
+   },
+   {
+    "v": "2px 8px",
+    "n": 5
+   },
+   {
+    "v": "0px 12px",
+    "n": 4
+   },
+   {
+    "v": "0px 24px",
+    "n": 3
+   },
+   {
+    "v": "20px",
+    "n": 3
+   },
+   {
+    "v": "16px",
+    "n": 3
+   },
+   {
+    "v": "6px 8px 6px 12px",
+    "n": 2
+   },
+   {
+    "v": "6px 12px",
+    "n": 2
+   },
+   {
+    "v": "8px",
+    "n": 1
+   }
+  ],
+  "bodyBg": "#fafafa",
+  "bodyColor": "#171717",
+  "bodyFont": "GeistSans, \"GeistSans Fallback\"",
+  "scrollBehavior": "auto",
+  "pageHeight": 5333
+ },
+ "cssVars": {
+  "--geist-cyan": "#50e3c2",
+  "--geist-warning": "#f5a623",
+  "--geist-error": "#e00",
+  "--ds-black": "#000",
+  "--ds-white": "#fff",
+  "--ds-blue-100": "hsla(var(--ds-blue-100-value), 1)",
+  "--ds-blue-200": "hsla(var(--ds-blue-200-value), 1)",
+  "--ds-blue-300": "hsla(var(--ds-blue-300-value), 1)",
+  "--ds-blue-400": "hsla(var(--ds-blue-400-value), 1)",
+  "--ds-blue-500": "hsla(var(--ds-blue-500-value), 1)",
+  "--ds-blue-600": "hsla(var(--ds-blue-600-value), 1)",
+  "--ds-blue-700": "hsla(var(--ds-blue-700-value), 1)",
+  "--ds-blue-800": "hsla(var(--ds-blue-800-value), 1)",
+  "--ds-blue-900": "hsla(var(--ds-blue-900-value), 1)",
+  "--ds-blue-1000": "hsla(var(--ds-blue-1000-value), 1)",
+  "--ds-red-100": "hsla(var(--ds-red-100-value), 1)",
+  "--ds-red-200": "hsla(var(--ds-red-200-value), 1)",
+  "--ds-red-300": "hsla(var(--ds-red-300-value), 1)",
+  "--ds-red-400": "hsla(var(--ds-red-400-value), 1)",
+  "--ds-red-500": "hsla(var(--ds-red-500-value), 1)",
+  "--ds-red-600": "hsla(var(--ds-red-600-value), 1)",
+  "--ds-red-700": "hsla(var(--ds-red-700-value), 1)",
+  "--ds-red-800": "hsla(var(--ds-red-800-value), 1)",
+  "--ds-red-900": "hsla(var(--ds-red-900-value), 1)",
+  "--ds-red-1000": "hsla(var(--ds-red-1000-value), 1)",
+  "--ds-amber-100": "hsla(var(--ds-amber-100-value), 1)",
+  "--ds-amber-200": "hsla(var(--ds-amber-200-value), 1)",
+  "--ds-amber-300": "hsla(var(--ds-amber-300-value), 1)",
+  "--ds-amber-400": "hsla(var(--ds-amber-400-value), 1)",
+  "--ds-amber-500": "hsla(var(--ds-amber-500-value), 1)",
+  "--ds-amber-600": "hsla(var(--ds-amber-600-value), 1)",
+  "--ds-amber-700": "hsla(var(--ds-amber-700-value), 1)",
+  "--ds-amber-800": "hsla(var(--ds-amber-800-value), 1)",
+  "--ds-amber-900": "hsla(var(--ds-amber-900-value), 1)",
+  "--ds-amber-1000": "hsla(var(--ds-amber-1000-value), 1)",
+  "--ds-green-100": "hsla(var(--ds-green-100-value), 1)",
+  "--ds-green-200": "hsla(var(--ds-green-200-value), 1)",
+  "--ds-green-300": "hsla(var(--ds-green-300-value), 1)",
+  "--ds-green-400": "hsla(var(--ds-green-400-value), 1)",
+  "--ds-green-500": "hsla(var(--ds-green-500-value), 1)",
+  "--ds-green-600": "hsla(var(--ds-green-600-value), 1)",
+  "--ds-green-700": "hsla(var(--ds-green-700-value), 1)",
+  "--ds-green-800": "hsla(var(--ds-green-800-value), 1)",
+  "--ds-green-900": "hsla(var(--ds-green-900-value), 1)",
+  "--ds-green-1000": "hsla(var(--ds-green-1000-value), 1)",
+  "--ds-teal-100": "hsla(var(--ds-teal-100-value), 1)",
+  "--ds-teal-200": "hsla(var(--ds-teal-200-value), 1)",
+  "--ds-teal-300": "hsla(var(--ds-teal-300-value), 1)",
+  "--ds-teal-400": "hsla(var(--ds-teal-400-value), 1)",
+  "--ds-teal-500": "hsla(var(--ds-teal-500-value), 1)",
+  "--ds-teal-600": "hsla(var(--ds-teal-600-value), 1)",
+  "--ds-teal-700": "hsla(var(--ds-teal-700-value), 1)",
+  "--ds-teal-800": "hsla(var(--ds-teal-800-value), 1)",
+  "--ds-teal-900": "hsla(var(--ds-teal-900-value), 1)",
+  "--ds-teal-1000": "hsla(var(--ds-teal-1000-value), 1)",
+  "--ds-purple-100": "hsla(var(--ds-purple-100-value), 1)",
+  "--ds-purple-200": "hsla(var(--ds-purple-200-value), 1)",
+  "--ds-purple-300": "hsla(var(--ds-purple-300-value), 1)",
+  "--ds-purple-400": "hsla(var(--ds-purple-400-value), 1)",
+  "--ds-purple-500": "hsla(var(--ds-purple-500-value), 1)",
+  "--ds-purple-600": "hsla(var(--ds-purple-600-value), 1)",
+  "--ds-purple-700": "hsla(var(--ds-purple-700-value), 1)",
+  "--ds-purple-800": "hsla(var(--ds-purple-800-value), 1)",
+  "--ds-purple-900": "hsla(var(--ds-purple-900-value), 1)",
+  "--ds-purple-1000": "hsla(var(--ds-purple-1000-value), 1)",
+  "--ds-pink-100": "hsla(var(--ds-pink-100-value), 1)",
+  "--ds-pink-200": "hsla(var(--ds-pink-200-value), 1)",
+  "--ds-pink-300": "hsla(var(--ds-pink-300-value), 1)",
+  "--ds-pink-400": "hsla(var(--ds-pink-400-value), 1)",
+  "--ds-pink-500": "hsla(var(--ds-pink-500-value), 1)",
+  "--ds-pink-600": "hsla(var(--ds-pink-600-value), 1)",
+  "--ds-pink-700": "hsla(var(--ds-pink-700-value), 1)",
+  "--ds-pink-800": "hsla(var(--ds-pink-800-value), 1)",
+  "--ds-pink-900": "hsla(var(--ds-pink-900-value), 1)",
+  "--ds-pink-1000": "hsla(var(--ds-pink-1000-value), 1)",
+  "--geist-space": "4px",
+  "--geist-space-2x": "8px",
+  "--geist-space-3x": "12px",
+  "--geist-space-4x": "16px",
+  "--geist-space-6x": "24px",
+  "--geist-space-8x": "32px",
+  "--geist-space-10x": "40px",
+  "--geist-space-16x": "64px",
+  "--geist-space-24x": "96px",
+  "--geist-space-32x": "128px",
+  "--geist-space-48x": "192px",
+  "--geist-space-64x": "256px",
+  "--geist-space-small": "32px",
+  "--geist-space-medium": "36px",
+  "--geist-space-large": "40px",
+  "--geist-space-gap": "24px",
+  "--geist-space-gap-half": "12px",
+  "--geist-space-gap-quarter": "var(--geist-space-2x)",
+  "--geist-gap": "var(--geist-space-gap)",
+  "--geist-gap-half": "var(--geist-space-gap-half)",
+  "--geist-gap-quarter": "var(--geist-space-gap-quarter)",
+  "--geist-gap-double": "var(--geist-space-large)",
+  "--geist-gap-section": "var(--geist-space-small)",
+  "--geist-space-negative": "-4px",
+  "--geist-space-2x-negative": "-8px",
+  "--geist-space-4x-negative": "-16px",
+  "--geist-space-8x-negative": "-32px",
+  "--geist-space-16x-negative": "-64px",
+  "--geist-space-24x-negative": "-96px",
+  "--geist-space-32x-negative": "-128px",
+  "--geist-space-48x-negative": "-192px",
+  "--geist-space-64x-negative": "-256px",
+  "--geist-space-small-negative": "-32px",
+  "--geist-space-medium-negative": "-36px",
+  "--geist-space-large-negative": "-40px",
+  "--geist-space-gap-negative": "-24px",
+  "--geist-space-gap-half-negative": "-12px",
+  "--geist-space-gap-quarter-negative": "var(--geist-space-2x-negative)",
+  "--geist-gap-negative": "var(--geist-space-gap-negative)",
+  "--geist-gap-half-negative": "var(--geist-space-gap-half-negative)",
+  "--geist-gap-quarter-negative": "var(--geist-space-gap-quarter-negative)",
+  "--geist-gap-double-negative": "var(--geist-space-large-negative)",
+  "--geist-page-margin": "var(--geist-space-gap)",
+  "--geist-page-width": "1200px",
+  "--geist-page-width-with-margin": "calc(var(--geist-page-width) + calc(2 * var(--geist-page-mar",
+  "--ds-page-width": "1400px",
+  "--ds-page-width-with-margin": "calc(var(--ds-page-width) + calc(2 * var(--geist-page-margin",
+  "--geist-radius": "6px",
+  "--geist-marketing-radius": "8px",
+  "--geist-text-gradient": "linear-gradient(180deg, #000c 0%, #000 100%)",
+  "--font-sans-fallback": "\"Inter\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", \"Rob",
+  "--font-mono-fallback": "Menlo, Monaco, Lucida Console, Liberation Mono, DejaVu Sans ",
+  "--header-height": "64px",
+  "--header-zindex": "75",
+  "--header-border-bottom": "0 1px 0 0 #0000001a",
+  "--ds-z-drawer": "200",
+  "--ds-z-modal": "300",
+  "--ds-z-menu": "2001",
+  "--ds-z-toast": "5000",
+  "--ds-z-tooltip": "99999",
+  "--header-sub-menu-height": "46px",
+  "--header-import-flow-background": "#fafafacc",
+  "--footer-height": "79px",
+  "--geist-form-large-font": "1rem",
+  "--geist-form-large-line-height": "1.5rem",
+  "--geist-form-large-height": "var(--geist-space-large)",
+  "--geist-form-small-font": ".875rem",
+  "--geist-form-small-line-height": ".875rem",
+  "--geist-form-small-height": "var(--geist-space-small)",
+  "--geist-form-font": ".875rem",
+  "--geist-form-line-height": "1.25rem",
+  "--geist-form-height": "var(--geist-space-medium)",
+  "--ds-shadow-background-border": "0 0 0 1px var(--ds-background-200)",
+  "--ds-shadow-border-base": "0 0 0 1px #00000014",
+  "--ds-shadow-border-inset": "inset 0 0 0 1px #00000014",
+  "--ds-shadow-border": "var(--ds-shadow-border-base), var(--ds-shadow-background-bor",
+  "--ds-shadow-2xs": "0px 1px 1px #0000000a",
+  "--ds-shadow-xs": "0px 1px 2px #0000000a",
+  "--ds-shadow-small": "0px 2px 2px #0000000a",
+  "--ds-shadow-border-small": "var(--ds-shadow-border-base), var(--ds-shadow-small), var(--",
+  "--ds-shadow-medium": "0px 2px 2px #0000000a, 0px 8px 8px -8px #0000000a",
+  "--ds-shadow-border-medium": "var(--ds-shadow-border-base), var(--ds-shadow-medium), var(-",
+  "--ds-shadow-large": "0px 2px 2px #0000000a, 0px 8px 16px -4px #0000000a",
+  "--ds-shadow-border-large": "var(--ds-shadow-border-base), var(--ds-shadow-large), var(--",
+  "--ds-shadow-xl": "0px 1px 1px #00000005, 0px 4px 8px -4px #0000000a, 0px 16px ",
+  "--ds-shadow-2xl": "0px 1px 1px #00000005, 0px 8px 16px -4px #0000000a, 0px 24px",
+  "--ds-shadow-tooltip": "var(--ds-shadow-border-base), 0px 1px 1px #00000005, 0px 4px",
+  "--ds-shadow-menu": "var(--ds-shadow-border-base), 0px 1px 1px #00000005, 0px 4px",
+  "--ds-shadow-modal": "var(--ds-shadow-border-base), 0px 1px 1px #00000005, 0px 8px",
+  "--ds-shadow-modal-elevated": "0px 0px 0px 1px #00000014, 0px 32px 72px -12px #0000000f, 0p",
+  "--ds-shadow-fullscreen": "var(--ds-shadow-border-base), 0px 1px 1px #00000005, 0px 8px",
+  "--ds-focus-ring": "0 0 0 2px var(--ds-background-100), 0 0 0 4px var(--ds-focus",
+  "--ds-focus-ring-outline": "2px solid var(--ds-focus-color)",
+  "--ds-overlay-backdrop-color": "var(--ds-gray-100)",
+  "--ds-overlay-backdrop-opacity": ".8",
+  "--ds-motion-timing-swift": "cubic-bezier(.175, .885, .32, 1.1)",
+  "--ds-motion-overlay-scale": ".96",
+  "--ds-motion-overlay-timing": "var(--ds-motion-timing-swift)",
+  "--ds-motion-overlay-duration": ".3s",
+  "--ds-motion-popover-timing": "var(--ds-motion-timing-swift)",
+  "--ds-motion-popover-duration": ".2s",
+  "--ds-size-small": "var(--geist-space-small)",
+  "--ds-size-medium": "var(--geist-space-medium)",
+  "--ds-size-large": "var(--geist-space-large)",
+  "--ds-control-decoration-size": "14px",
+  "--ds-popover-padding": "6px",
+  "--ds-popover-row-height": "var(--geist-space-medium)",
+  "--ds-popover-row-radius": "6px",
+  "--ds-popover-row-padding": "0 8px",
+  "--geist-success-lighter": "#d3e5ff",
+  "--geist-success-light": "#3291ff",
+  "--geist-success": "#0070f3",
+  "--geist-success-dark": "#0761d1",
+  "--geist-error-lighter": "#f7d4d6",
+  "--geist-error-light": "#ff1a1a",
+  "--geist-error-dark": "#c50000",
+  "--geist-warning-lighter": "#ffefcf",
+  "--geist-warning-light": "#f7b955",
+  "--geist-warning-dark": "#ab570a",
+  "--geist-violet-lighter": "#d8ccf1",
+  "--geist-violet-light": "#8a63d2",
+  "--geist-violet": "#7928ca",
+  "--geist-violet-dark": "#4c2889",
+  "--geist-violet-background": "#fff",
+  "--geist-violet-background-secondary": "#291c3a",
+  "--geist-violet-background-tertiary": "#eae5f4",
+  "--geist-background-rgb": "255, 255, 255",
+  "--geist-foreground-rgb": "0, 0, 0",
+  "--geist-console-header": "#efe7ed",
+  "--geist-console-purple": "#7928ca",
+  "--geist-console-text-color-default": "var(--geist-foreground)",
+  "--geist-console-text-color-blue": "#0070f3",
+  "--geist-console-text-color-pink": "#eb367f",
+  "--geist-console-text-color-purple": "#7928ca",
+  "--geist-cyan-lighter": "#aaffec",
+  "--geist-cyan-light": "#79ffe1",
+  "--geist-cyan-dark": "#29bc9b",
+  "--geist-highlight-purple": "#f81ce5",
+  "--geist-highlight-magenta": "#eb367f",
+  "--geist-highlight-pink": "#ff0080",
+  "--geist-highlight-yellow": "#fff500",
+  "--geist-foreground": "#000",
+  "--geist-background": "#fff",
+  "--geist-selection": "var(--ds-gray-1000)",
+  "--geist-selection-text-color": "var(--ds-gray-100)",
+  "--accents-1": "#fafafa",
+  "--accents-2": "#eaeaea",
+  "--accents-3": "#999",
+  "--accents-4": "#888",
+  "--accents-5": "#666",
+  "--accents-6": "#444",
+  "--accents-7": "#333",
+  "--accents-8": "#111",
+  "--geist-link-color": "var(--ds-blue-700)",
+  "--geist-marketing-gray": "#fafbfc",
+  "--geist-code": "var(--geist-foreground)",
+  "--geist-secondary-lighter": "var(--accents-2)",
+  "--geist-secondary-light": "var(--accents-3)",
+  "--geist-secondary": "var(--accents-5)",
+  "--geist-secondary-dark": "var(--accents-7)",
+  "--dropdown-box-shadow": "0 4px 4px 0 #00000005",
+  "--dropdown-triangle-stroke": "#fff",
+  "--scroller-start": "#fff",
+  "--scroller-end": "#fff0",
+  "--shadow-smallest": "0px 2px 4px #0000001a",
+  "--shadow-extra-small": "0px 4px 8px #0000001f",
+  "--shadow-small": "0 5px 10px #0000001f",
+  "--shadow-medium": "0 8px 30px #0000001f",
+  "--shadow-large": "0 30px 60px #0000001f",
+  "--shadow-hover": "0 30px 60px #0000001f",
+  "--shadow-sticky": "0 12px 10px -10px #0000001f",
+  "--wv-green": "#0cce6b",
+  "--wv-orange": "#ffa400",
+  "--wv-red": "#ff4e42",
+  "--develop-start-gradient": "#007cf0",
+  "--develop-end-gradient": "#00dfd8",
+  "--develop-line-end": "#019ae9",
+  "--develop-text": "#0a72ef",
+  "--preview-start-gradient": "#7928ca",
+  "--preview-end-gradient": "#ff0080",
+  "--preview-line-end": "#9a1fb8",
+  "--preview-text": "#de1d8d",
+  "--ship-start-gradient": "#ff4d4d",
+  "--ship-end-gradient": "#f9cb28",
+  "--ship-line-end": "#f9cb28",
+  "--ship-text": "#ff5b4f",
+  "--next-icon-border": "#000",
+  "--banner-height": "0px",
+  "--vh100-offset": "calc(var(--header-height) + var(--banner-height))",
+  "--ds-gray-100-value": "0, 0%, 95%",
+  "--ds-gray-200-value": "0, 0%, 92%",
+  "--ds-gray-300-value": "0, 0%, 90%",
+  "--ds-gray-400-value": "0, 0%, 92%",
+  "--ds-gray-500-value": "0, 0%, 79%",
+  "--ds-gray-600-value": "0, 0%, 66%",
+  "--ds-gray-700-value": "0, 0%, 56%",
+  "--ds-gray-800-value": "0, 0%, 49%",
+  "--ds-gray-900-value": "0, 0%, 30%",
+  "--ds-gray-1000-value": "0, 0%, 9%",
+  "--ds-gray-alpha-100": "#0000000d",
+  "--ds-gray-alpha-200": "#00000014",
+  "--ds-gray-alpha-300": "#0000001a",
+  "--ds-gray-alpha-400": "#00000014",
+  "--ds-gray-alpha-500": "#00000036",
+  "--ds-gray-alpha-600": "#00000057",
+  "--ds-gray-alpha-700": "#00000070",
+  "--ds-gray-alpha-800": "#00000082",
+  "--ds-gray-alpha-900": "#000000b3",
+  "--ds-gray-alpha-1000": "#000000e8",
+  "--ds-background-100-value": "0, 0%, 100%",
+  "--ds-background-200-value": "0, 0%, 98%",
+  "--ds-gray-100": "hsla(var(--ds-gray-100-value), 1)",
+  "--ds-gray-200": "hsla(var(--ds-gray-200-value), 1)",
+  "--ds-gray-300": "hsla(var(--ds-gray-300-value), 1)",
+  "--ds-gray-400": "hsla(var(--ds-gray-400-value), 1)",
+  "--ds-gray-500": "hsla(var(--ds-gray-500-value), 1)",
+  "--ds-gray-600": "hsla(var(--ds-gray-600-value), 1)",
+  "--ds-gray-700": "hsla(var(--ds-gray-700-value), 1)",
+  "--ds-gray-800": "hsla(var(--ds-gray-800-value), 1)",
+  "--ds-gray-900": "hsla(var(--ds-gray-900-value), 1)",
+  "--ds-gray-1000": "hsla(var(--ds-gray-1000-value), 1)",
+  "--ds-background-100": "hsla(var(--ds-background-100-value), 1)",
+  "--ds-background-200": "hsla(var(--ds-background-200-value), 1)",
+  "--ds-blue-100-value": "212, 100%, 97%",
+  "--ds-blue-200-value": "210, 100%, 96%",
+  "--ds-blue-300-value": "210, 100%, 94%",
+  "--ds-blue-400-value": "209, 100%, 90%",
+  "--ds-blue-500-value": "209, 100%, 80%",
+  "--ds-blue-600-value": "208, 100%, 66%",
+  "--ds-blue-700-value": "212, 100%, 48%",
+  "--ds-blue-800-value": "212, 100%, 41%",
+  "--ds-blue-900-value": "211, 100%, 42%",
+  "--ds-blue-1000-value": "211, 100%, 15%",
+  "--ds-red-100-value": "0, 100%, 97%",
+  "--ds-red-200-value": "0, 100%, 96%",
+  "--ds-red-300-value": "0, 100%, 95%",
+  "--ds-red-400-value": "0, 90%, 92%",
+  "--ds-red-500-value": "0, 82%, 85%",
+  "--ds-red-600-value": "359, 90%, 71%",
+  "--ds-red-700-value": "358, 75%, 59%",
+  "--ds-red-800-value": "358, 70%, 52%",
+  "--ds-red-900-value": "358, 66%, 48%",
+  "--ds-red-1000-value": "355, 49%, 15%",
+  "--ds-amber-100-value": "39, 100%, 95%",
+  "--ds-amber-200-value": "44, 100%, 92%",
+  "--ds-amber-300-value": "43, 96%, 90%",
+  "--ds-amber-400-value": "42, 100%, 78%",
+  "--ds-amber-500-value": "38, 100%, 71%",
+  "--ds-amber-600-value": "36, 90%, 62%",
+  "--ds-amber-700-value": "39, 100%, 57%",
+  "--ds-amber-800-value": "35, 100%, 52%",
+  "--ds-amber-900-value": "30, 100%, 32%",
+  "--ds-amber-1000-value": "20, 79%, 17%",
+  "--ds-green-100-value": "120, 60%, 96%",
+  "--ds-green-200-value": "120, 60%, 95%",
+  "--ds-green-300-value": "120, 60%, 91%",
+  "--ds-green-400-value": "122, 60%, 86%",
+  "--ds-green-500-value": "124, 60%, 75%",
+  "--ds-green-600-value": "125, 60%, 64%",
+  "--ds-green-700-value": "131, 41%, 46%",
+  "--ds-green-800-value": "132, 43%, 39%",
+  "--ds-green-900-value": "133, 50%, 32%",
+  "--ds-green-1000-value": "128, 29%, 15%",
+  "--ds-teal-100-value": "169, 70%, 96%",
+  "--ds-teal-200-value": "167, 70%, 94%",
+  "--ds-teal-300-value": "168, 70%, 90%",
+  "--ds-teal-400-value": "170, 70%, 85%",
+  "--ds-teal-500-value": "170, 70%, 72%",
+  "--ds-teal-600-value": "170, 70%, 57%",
+  "--ds-teal-700-value": "173, 80%, 36%",
+  "--ds-teal-800-value": "173, 83%, 30%",
+  "--ds-teal-900-value": "174, 91%, 25%",
+  "--ds-teal-1000-value": "171, 80%, 13%",
+  "--ds-purple-100-value": "276, 100%, 97%",
+  "--ds-purple-200-value": "277, 87%, 97%",
+  "--ds-purple-300-value": "274, 78%, 95%",
+  "--ds-purple-400-value": "276, 71%, 92%",
+  "--ds-purple-500-value": "274, 70%, 82%",
+  "--ds-purple-600-value": "273, 72%, 73%",
+  "--ds-purple-700-value": "272, 51%, 54%",
+  "--ds-purple-800-value": "272, 47%, 45%",
+  "--ds-purple-900-value": "274, 71%, 43%",
+  "--ds-purple-1000-value": "276, 100%, 15%",
+  "--ds-pink-100-value": "330, 100%, 96%",
+  "--ds-pink-200-value": "340, 90%, 96%",
+  "--ds-pink-300-value": "340, 82%, 94%",
+  "--ds-pink-400-value": "341, 76%, 91%",
+  "--ds-pink-500-value": "340, 75%, 84%",
+  "--ds-pink-600-value": "341, 75%, 73%",
+  "--ds-pink-700-value": "336, 80%, 58%",
+  "--ds-pink-800-value": "336, 74%, 51%",
+  "--ds-pink-900-value": "336, 65%, 45%",
+  "--ds-pink-1000-value": "333, 74%, 15%",
+  "--ds-contrast-fg": "#fff",
+  "--ds-focus-border": "0 0 0 1px var(--ds-gray-alpha-600), 0px 0px 0px 4px #0000002",
+  "--ds-focus-color": "var(--ds-blue-700)",
+  "--banner-min-height": "64px",
+  "--font-sans": "var(--font-geist-sans)",
+  "--font-mono": "var(--font-geist-mono)"
+ },
+ "containers": [
+  {
+   "v": "1392px",
+   "n": 25
+  },
+  {
+   "v": "685px",
+   "n": 16
+  },
+  {
+   "v": "921px",
+   "n": 14
+  },
+  {
+   "v": "1440px",
+   "n": 12
+  },
+  {
+   "v": "333px",
+   "n": 9
+  },
+  {
+   "v": "1080px",
+   "n": 5
+  },
+  {
+   "v": "340px",
+   "n": 3
+  },
+  {
+   "v": "444px",
+   "n": 2
+  }
+ ],
+ "components": {
+  "buttons": [
+   {
+    "text": "Products",
+    "bg": "",
+    "color": "#4d4d4d",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "14px/400",
+    "shadow": "بلا",
+    "size": "94×32",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "بلا",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px 0px 8px",
+    "font": "16px/500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rg",
+    "size": "262×40",
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "",
+    "bg": "",
+    "color": "#8f8f8f",
+    "border": "بلا",
+    "radius": "4px",
+    "pad": "0px",
+    "font": "14px/400",
+    "shadow": "بلا",
+    "size": "24×24",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   }
+  ],
+  "links": [
+   {
+    "text": "",
+    "bg": "",
+    "color": "#171717",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "8px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "37×34",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Enterprise",
+    "bg": "",
+    "color": "#4d4d4d",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "14px/400",
+    "shadow": "بلا",
+    "size": "89×32",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Get a Demo",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "بلا",
+    "radius": "6px",
+    "pad": "0px 6px",
+    "font": "14px/500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rg",
+    "size": "101×32",
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Sign Up",
+    "bg": "#171717",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "6px",
+    "pad": "0px 6px",
+    "font": "14px/500",
+    "shadow": "بلا",
+    "size": "75×32",
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Deploy now",
+    "bg": "#171717",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "font": "16px/500",
+    "shadow": "بلا",
+    "size": "124×40",
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "Talk to sales",
+    "bg": "#ffffff",
+    "color": "#171717",
+    "border": "بلا",
+    "radius": "3.35544e+07px",
+    "pad": "0px 12px",
+    "font": "16px/500",
+    "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rg",
+    "size": "130×40",
+    "transition": "0.15s cubic-bezier(0.4, 0, 0.2, 1)",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "",
+    "bg": "",
+    "color": "#4d4d4d",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "2px",
+    "font": "14px/400",
+    "shadow": "بلا",
+    "size": "50×24",
+    "transition": "color 0.1s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.1s cubic-bezier(0.4, 0, 0.2, 1",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "",
+    "bg": "",
+    "color": "#171717",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "14px/400",
+    "shadow": "بلا",
+    "size": "212×32",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   }
+  ],
+  "inputs": [],
+  "cards": [
+   {
+    "text": "Drop to deploy Loading Agentic Infrastruct",
+    "bg": "",
+    "color": "#171717",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "40px 0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "1392×728",
+    "transition": "all",
+    "cursor": "auto",
+    "display": "flex"
+   },
+   {
+    "text": "Agentic Infrastructure Deploy now Talk to ",
+    "bg": "",
+    "color": "#171717",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "444×200",
+    "transition": "opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+    "cursor": "auto",
+    "display": "flex"
+   },
+   {
+    "text": "Build agents on infrastructure that thinks",
+    "bg": "",
+    "color": "#171717",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "1392×112",
+    "transition": "all",
+    "cursor": "auto",
+    "display": "grid"
+   },
+   {
+    "text": "Notion powers millions of agent conversati",
+    "bg": "",
+    "color": "#171717",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "1392×461",
+    "transition": "all",
+    "cursor": "auto",
+    "display": "grid"
+   },
+   {
+    "text": "",
+    "bg": "#fafafa",
+    "color": "#171717",
+    "border": "بلا",
+    "radius": "6px",
+    "pad": "20px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "685×580",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "",
+    "bg": "#fafafa",
+    "color": "#171717",
+    "border": "بلا",
+    "radius": "6px",
+    "pad": "20px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "685×280",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   },
+   {
+    "text": "",
+    "bg": "",
+    "color": "#171717",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "340×142",
+    "transition": "all",
+    "cursor": "pointer",
+    "display": "flex"
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Agentic Infrastructure",
+    "size": "64px",
+    "weight": "400",
+    "color": "#171717",
+    "family": "GeistSans",
+    "lh": "64px",
+    "spacing": "-3.84px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "Build agents on infrastructure that thinks like them",
+    "size": "56px",
+    "weight": "450",
+    "color": "#171717",
+    "family": "GeistSans",
+    "lh": "56px",
+    "spacing": "-3.36px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "Ship apps that scale from zero to millions instantly",
+    "size": "56px",
+    "weight": "450",
+    "color": "#171717",
+    "family": "GeistSans",
+    "lh": "56px",
+    "spacing": "-3.36px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "size": "56px",
+    "weight": "450",
+    "color": "#171717",
+    "family": "GeistSans",
+    "lh": "56px",
+    "spacing": "-3.36px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "size": "56px",
+    "weight": "450",
+    "color": "#171717",
+    "family": "GeistSans",
+    "lh": "56px",
+    "spacing": "-3.36px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "size": "56px",
+    "weight": "450",
+    "color": "#171717",
+    "family": "GeistSans",
+    "lh": "56px",
+    "spacing": "-3.36px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "size": "14px",
+    "weight": "500",
+    "color": "#171717",
+    "family": "GeistSans",
+    "lh": "20px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "size": "14px",
+    "weight": "500",
+    "color": "#171717",
+    "family": "GeistSans",
+    "lh": "20px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "size": "14px",
+    "weight": "500",
+    "color": "#171717",
+    "family": "GeistSans",
+    "lh": "20px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "size": "14px",
+    "weight": "500",
+    "color": "#171717",
+    "family": "GeistSans",
+    "lh": "20px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "size": "14px",
+    "weight": "500",
+    "color": "#171717",
+    "family": "GeistSans",
+    "lh": "20px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "size": "14px",
+    "weight": "500",
+    "color": "#171717",
+    "family": "GeistSans",
+    "lh": "20px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "size": "14px",
+    "weight": "500",
+    "color": "#171717",
+    "family": "GeistSans",
+    "lh": "20px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "",
+    "size": "14px",
+    "weight": "500",
+    "color": "#171717",
+    "family": "GeistSans",
+    "lh": "20px",
+    "spacing": "normal",
+    "transform": "none"
+   }
+  ]
+ },
+ "header": {
+  "position": "sticky",
+  "height": 64,
+  "bg": "",
+  "blur": "بلا",
+  "zIndex": "75",
+  "shadow": "بلا",
+  "border": "0px",
+  "transition": "opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+  "items": []
+ },
+ "media": {
+  "images": [
+   {
+    "src": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/notion-desktop-light.webp",
+    "alt": "Build agents on infrastructure that thinks like them",
+    "shown": "921×486",
+    "natural": "950×500",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/zapier-desktop-light.webp",
+    "alt": "Ship apps that scale from zero to millions instantly",
+    "shown": "921×516",
+    "natural": "633×355",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/mintlify-desktop-light.webp",
+    "alt": "Host platforms that serve every customer",
+    "shown": "921×516",
+    "natural": "0×0",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "lazy",
+    "filter": ""
+   },
+   {
+    "src": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/logo-claude-color-light.44opgk1h22zu1.svg",
+    "alt": "",
+    "shown": "14×14",
+    "natural": "16×16",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "eager",
+    "filter": ""
+   },
+   {
+    "src": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/logo-cursor-color-light.404d-vkjpq-4k.svg",
+    "alt": "",
+    "shown": "14×14",
+    "natural": "16×16",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "eager",
+    "filter": ""
+   },
+   {
+    "src": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/logo-codex-color-light.3hz32jr-5un43.svg",
+    "alt": "",
+    "shown": "14×14",
+    "natural": "16×16",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "eager",
+    "filter": ""
+   },
+   {
+    "src": "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/media/vercel-light.3_gxxexgi1nmy.svg",
+    "alt": "Vercel",
+    "shown": "16×14",
+    "natural": "115×100",
+    "fit": "fill",
+    "radius": "0px",
+    "loading": "eager",
+    "filter": ""
+   }
+  ],
+  "svgInline": 47,
+  "videos": [],
+  "canvas": [
+   {
+    "size": "1080×720",
+    "webgl": false
+   }
+  ],
+  "iframes": [],
+  "bgImages": []
+ },
+ "motion": {
+  "keyframes": [
+   {
+    "name": "soft-fade-in",
+    "steps": [
+     "0% { opacity: 0.3 }",
+     "100% { opacity: 1 }"
+    ]
+   },
+   {
+    "name": "show",
+    "steps": [
+     "0% { transform: translate3d(0, var(--translate-y-start), 0); opacity: 0 }",
+     "100% { transform: translate3d(0, var(--translate-y-end), 0); opacity: 1 }"
+    ]
+   },
+   {
+    "name": "hide",
+    "steps": [
+     "0% { transform: translate3d(0, var(--translate-y-end), 0); opacity: 1 }",
+     "100% { transform: translate3d(0, var(--translate-y-start), 0); opacity: 0 }"
+    ]
+   },
+   {
+    "name": "fade-in",
+    "steps": [
+     "0% { opacity: 0 }",
+     "100% { opacity: 1 }"
+    ]
+   },
+   {
+    "name": "fade-out",
+    "steps": [
+     "0% { opacity: 1 }",
+     "100% { opacity: 0 }"
+    ]
+   },
+   {
+    "name": "spinner-opacity",
+    "steps": [
+     "0% { opacity: 1 }",
+     "100% { opacity: 0.15 }"
+    ]
+   },
+   {
+    "name": "slide-in",
+    "steps": [
+     "0% { opacity: 0; transform: translateY(75%) }",
+     "100% { opacity: 1; transform: translateY(0px) }"
+    ]
+   },
+   {
+    "name": "fade-slide-in",
+    "steps": [
+     "0% { opacity: 0; transform: translateY(-8px) }",
+     "100% { opacity: 1; transform: translateY(0px) }"
+    ]
+   },
+   {
+    "name": "blue-glow",
+    "steps": [
+     "0%, 100% { box-shadow: 0 0 10px var(--ds-blue-200), 0 0 20px var(--ds-blue-100) }",
+     "50% { box-shadow: 0 0 30px var(--ds-blue-400), 0 0 60px var(--ds-blue-200) }"
+    ]
+   },
+   {
+    "name": "thinking-loader",
+    "steps": [
+     "0% { background-position-x: 100%; background-position-y: center }",
+     "100% { background-position-x: 0%; background-position-y: center }"
+    ]
+   },
+   {
+    "name": "bar-pulse",
+    "steps": [
+     "0%, 100% { transform: scaleY(0.5) }",
+     "50% { transform: scaleY(1) }"
+    ]
+   },
+   {
+    "name": "logo-carousel",
+    "steps": [
+     "0% { opacity: 0 }",
+     "3% { opacity: 1 }",
+     "22% { opacity: 1 }",
+     "25% { opacity: 0 }",
+     "100% { opacity: 0 }"
+    ]
+   },
+   {
+    "name": "sandbox-left",
+    "steps": [
+     "0% { transform: translate(0px) rotate(0deg) }",
+     "50% { transform: translate(-80px) rotate(-6deg) }",
+     "100% { z-index: 0; opacity: 0.5; transform: translate(0px) rotate(0deg) }"
+    ]
+   },
+   {
+    "name": "sandbox-right",
+    "steps": [
+     "0% { transform: translate(0px) rotate(0deg) }",
+     "50% { transform: translate(80px) rotate(6deg) }",
+     "100% { z-index: 10; transform: translate(0px) rotate(0deg) }"
+    ]
+   },
+   {
+    "name": "sandbox-left-reverse",
+    "steps": [
+     "0% { z-index: 0; opacity: 0.5; transform: translate(0px) rotate(0deg) }",
+     "50% { transform: translate(-80px) rotate(-6deg) }",
+     "100% { z-index: 10; opacity: 1; transform: translate(0px) rotate(0deg) }"
+    ]
+   },
+   {
+    "name": "sandbox-right-reverse",
+    "steps": [
+     "0% { z-index: 10; transform: translate(0px) rotate(0deg) }",
+     "50% { transform: translate(80px) rotate(6deg) }",
+     "100% { z-index: 0; transform: translate(0px) rotate(0deg) }"
+    ]
+   },
+   {
+    "name": "blink",
+    "steps": [
+     "0% { opacity: 0.2 }",
+     "20% { opacity: 1 }",
+     "100% { opacity: 0.2 }"
+    ]
+   },
+   {
+    "name": "flip-front",
+    "steps": [
+     "0% { transform: rotateY(0deg) }",
+     "100% { transform: rotateY(180deg) }"
+    ]
+   },
+   {
+    "name": "flip-back",
+    "steps": [
+     "0% { transform: rotateY(180deg) }",
+     "100% { transform: rotateY(0deg) }"
+    ]
+   },
+   {
+    "name": "accordion-down",
+    "steps": [
+     "0% { height: 0px }",
+     "100% { height: var(--radix-accordion-content-height,var(--bits-accordion-content-height,var(--reka-accordion-content-height,var(--kb-accordion-content-height,var(--ngp-accordion-content-height,auto))))) }"
+    ]
+   },
+   {
+    "name": "accordion-up",
+    "steps": [
+     "0% { height: var(--radix-accordion-content-height,var(--bits-accordion-content-height,var(--reka-accordion-content-height,var(--kb-accordion-content-height,var(--ngp-accordion-content-height,auto))))) }",
+     "100% { height: 0px }"
+    ]
+   },
+   {
+    "name": "marquee",
+    "steps": [
+     "0% { transform: translate(0px) }",
+     "100% { transform: translateX(calc(-100% - var(--marquee-gap))) }"
+    ]
+   },
+   {
+    "name": "fadein-inplace",
+    "steps": [
+     "0% { opacity: 0 }",
+     "100% { opacity: 1 }"
+    ]
+   },
+   {
+    "name": "slideUpFadeIn",
+    "steps": [
+     "0% { opacity: 0; transform: translateY(8px) }",
+     "100% { opacity: 1; transform: translateY(0px) }"
+    ]
+   },
+   {
+    "name": "barPulse",
+    "steps": [
+     "0%, 100% { transform: scaleY(1) }",
+     "50% { transform: scaleY(0.4) }"
+    ]
+   },
+   {
+    "name": "progress-bar",
+    "steps": [
+     "0% { transform: scaleX(0) }",
+     "100% { transform: scaleX(1) }"
+    ]
+   },
+   {
+    "name": "border-trail",
+    "steps": [
+     "0% { offset-distance: 0% }",
+     "100% { offset-distance: 100% }"
+    ]
+   },
+   {
+    "name": "home-deploy-width",
+    "steps": [
+     "0%, 22.5%, 100% { inline-size: var(--deploy-slot-0) }",
+     "25%, 47.5% { inline-size: var(--deploy-slot-1) }",
+     "50%, 72.5% { inline-size: var(--deploy-slot-2) }",
+     "75%, 97.5% { inline-size: var(--deploy-slot-3) }"
+    ]
+   },
+   {
+    "name": "home-deploy-slot",
+    "steps": [
+     "0%, 22.5%, 100% { opacity: 1; visibility: visible; transform: translateY(0px) rotateX(0deg) }",
+     "25% { opacity: 0; visibility: hidden; transform: translateY(-0.72em) rotateX(68deg) }",
+     "97.5% { opacity: 0; visibility: hidden; transform: translateY(0.72em) rotateX(-68deg) }"
+    ]
+   },
+   {
+    "name": "home-deploy-short-width",
+    "steps": [
+     "0%, 30%, 100% { inline-size: var(--deploy-slot-0) }",
+     "33.3333%, 63.3333% { inline-size: var(--deploy-slot-1) }",
+     "66.6667%, 96.6667% { inline-size: var(--deploy-slot-2) }"
+    ]
+   },
+   {
+    "name": "home-deploy-short-slot",
+    "steps": [
+     "0%, 30%, 100% { opacity: 1; visibility: visible; transform: translateY(0px) rotateX(0deg) }",
+     "33.3333% { opacity: 0; visibility: hidden; transform: translateY(-0.72em) rotateX(68deg) }",
+     "96.6667% { opacity: 0; visibility: hidden; transform: translateY(0.72em) rotateX(-68deg) }"
+    ]
+   },
+   {
+    "name": "float-y",
+    "steps": [
+     "0%, 100% { transform: translateY(0px) }",
+     "50% { transform: translateY(-6px) }"
+    ]
+   },
+   {
+    "name": "bubble-nudge",
+    "steps": [
+     "0%, 100% { transform: translateY(0px) scale(1) }",
+     "25% { transform: translateY(-6px) scale(1.03) }",
+     "55% { transform: translateY(1.5px) scale(0.995) }",
+     "80% { transform: translateY(-0.5px) scale(1.002) }"
+    ]
+   },
+   {
+    "name": "bubble-shimmer",
+    "steps": [
+     "0% { transform: translate(-180%) skew(-12deg) }",
+     "100% { transform: translate(280%) skew(-12deg) }"
+    ]
+   },
+   {
+    "name": "diagonal-tile-shift",
+    "steps": [
+     "0% { transform: translate(0px) }",
+     "100% { transform: translate(50px, 50px) }"
+    ]
+   },
+   {
+    "name": "home-feature-cli-scroll",
+    "steps": [
+     "100% { transform: translateY(var(--cli-scroll-offset)) }"
+    ]
+   },
+   {
+    "name": "home-feature-edge-pulse",
+    "steps": [
+     "0%, 34%, 100% { opacity: 0.24 }",
+     "12%, 17% { opacity: 1 }"
+    ]
+   },
+   {
+    "name": "home-gateway-ripple",
+    "steps": [
+     "0%, 100% { scale: 1 }",
+     "45% { scale: 1.08 }"
+    ]
+   },
+   {
+    "name": "home-sandbox-spin",
+    "steps": [
+     "0%, 100% { d: path(\"M 0 -12 L 20.785 0 L 20.785 24 L 0 36 L -20.785 24 L -20.785 0 Z M -20.785 0 L 0 12 L 20.785 0 M 0 12 L 0 36\") }",
+     "25% { d: path(\"M 7.954 -11.087 L 19.202 4.592 L 19.202 28.592 L -7.954 35.087 L -19.202 19.408 L -19.202 -4.592 Z M -19.202 -4.592 L -7.954 11.087 L 19.202 4.592 M -7.954 11.087 L -7.954 35.087\") }",
+     "49.99% { d: path(\"M 14.697 -8.485 L 14.697 8.485 L 14.697 32.485 L -14.697 32.485 L -14.697 15.515 L -14.697 -8.485 Z M -14.697 -8.485 L -14.697 8.485 L 14.697 8.485 M -14.697 8.485 L -14.697 32.485\") }",
+     "50% { d: path(\"M -14.697 -8.485 L 14.697 -8.485 L 14.697 15.515 L 14.697 32.485 L -14.697 32.485 L -14.697 8.485 Z M -14.697 8.485 L 14.697 8.485 L 14.697 -8.485 M 14.697 8.485 L 14.697 32.485\") }",
+     "75% { d: path(\"M -7.954 -11.087 L 19.202 -4.592 L 19.202 19.408 L 7.954 35.087 L -19.202 28.592 L -19.202 4.592 Z M -19.202 4.592 L 7.954 11.087 L 19.202 -4.592 M 7.954 11.087 L 7.954 35.087\") }"
+    ]
+   },
+   {
+    "name": "spin",
+    "steps": [
+     "100% { transform: rotate(360deg) }"
+    ]
+   },
+   {
+    "name": "Ckk_Qa_loading",
+    "steps": [
+     "0% { background-position:200% 0 }",
+     "to { background-position:-200% 0 }"
+    ]
+   },
+   {
+    "name": "AMTIxG_xsDisappear",
+    "steps": [
+     "90% { opacity:1 }",
+     "to { opacity:0 }"
+    ]
+   },
+   {
+    "name": "AMTIxG_smDisappear",
+    "steps": [
+     "90% { opacity:1 }",
+     "to { opacity:0 }"
+    ]
+   },
+   {
+    "name": "AMTIxG_mdDisappear",
+    "steps": [
+     "90% { opacity:1 }",
+     "to { opacity:0 }"
+    ]
+   },
+   {
+    "name": "AMTIxG_lgDisappear",
+    "steps": [
+     "90% { opacity:1 }",
+     "to { opacity:0 }"
+    ]
+   },
+   {
+    "name": "pFnISG_mount-li",
+    "steps": [
+     "0% { opacity:0 }",
+     "to { opacity:1 }"
+    ]
+   },
+   {
+    "name": "pFnISG_scroll",
+    "steps": [
+     "0% { transform:translate(0,0) }",
+     "to { transform:translate3d(calc(100% / var(--copies) * -1), 0, 0) }"
+    ]
+   },
+   {
+    "name": "eaE5iq_reveal",
+    "steps": [
+     "to { transform:translate(100%) }"
+    ]
+   },
+   {
+    "name": "eaE5iq_fluctuate",
+    "steps": [
+     "0% { opacity:1;height:0 }",
+     "10% { opacity:1;height:24px }",
+     "45% { opacity:1;height:24px }",
+     "80% { opacity:1;height:55.92px }",
+     "82.5% { opacity:1;height:55.92px }",
+     "96.5% { opacity:1;height:0 }",
+     "to { opacity:1;height:0 }"
+    ]
+   },
+   {
+    "name": "knmcua_drawPath",
+    "steps": [
+     "0% { stroke-dashoffset:var(--start-offset,2) }",
+     "to { stroke-dashoffset:var(--end-offset,1) }"
+    ]
+   },
+   {
+    "name": "disV0a_fadeIn",
+    "steps": [
+     "0% { opacity:0 }",
+     "to { opacity:1 }"
+    ]
+   },
+   {
+    "name": "HXoBNa_invisibleReveal",
+    "steps": [
+     "to { opacity:1 }"
+    ]
+   },
+   {
+    "name": "HXoBNa_letterReveal",
+    "steps": [
+     "to { opacity:0;filter:blur(4px);transform:scale(1.3) }"
+    ]
+   },
+   {
+    "name": "FAaERa_glimmer",
+    "steps": [
+     "to { transform:translate(-50%) }"
+    ]
+   },
+   {
+    "name": "CbG1Bq_denyAnim",
+    "steps": [
+     "0% { opacity:0;transform:translate(0%) }",
+     "20% { opacity:1 }",
+     "25% { transform:translate(100%) }",
+     "60% { opacity:1 }",
+     "to { transform:translate(-2vw)translateY(500%) }"
+    ]
+   },
+   {
+    "name": "CbG1Bq_shakeAnim",
+    "steps": [
+     "0% { transform:scaleX(1)translate(-40px)rotate(45deg) }",
+     "20% { transform:scaleX(1)translate(-40px) }",
+     "26% { transform:scaleX(.8)translate(-40px) }",
+     "32% { transform:scaleX(1)translate(-40px) }",
+     "to { transform:scaleX(1)translate(-40px)rotate(-200deg) }"
+    ]
+   },
+   {
+    "name": "CbG1Bq_approveAnim",
+    "steps": [
+     "0% { opacity:0;transform:translate(0%) }",
+     "20% { opacity:1 }",
+     "50% { opacity:1;transform:translate(100%) }",
+     "to { opacity:1;transform:translate(150%) }"
+    ]
+   },
+   {
+    "name": "CbG1Bq_ascendAnim",
+    "steps": [
+     "0% { transform:scale(1)translate(-40px)rotate(-40deg) }",
+     "40% { transform:scale(1)translate(-40px)rotate(0) }",
+     "50% { transform:scale(.9)translate(-40px) }",
+     "to { transform:scale(.5)translate(-40px)rotate(100deg) }"
+    ]
+   },
+   {
+    "name": "CbG1Bq_gate",
+    "steps": [
+     "0% { opacity:0 }",
+     "25% { opacity:0 }",
+     "50% { opacity:1 }",
+     "80% { opacity:0 }"
+    ]
+   },
+   {
+    "name": "CbG1Bq_gateLong",
+    "steps": [
+     "0% { opacity:0 }",
+     "45% { opacity:0 }",
+     "50% { opacity:1 }",
+     "80% { opacity:0 }"
+    ]
+   },
+   {
+    "name": "AvhdMG_postcard-entry",
+    "steps": [
+     "0% { opacity:0 }",
+     "to { opacity:1 }"
+    ]
+   },
+   {
+    "name": "AEUiAq_float",
+    "steps": [
+     "0% { transform:translate(0) }",
+     "50% { transform:translate(var(--x), var(--y)) }",
+     "to { transform:translate(0) }"
+    ]
+   },
+   {
+    "name": "EGTWIa_save-the-date-draw",
+    "steps": [
+     "0% { stroke-dashoffset:1px;visibility:hidden }",
+     "1% { stroke-dashoffset:.99px;visibility:visible }",
+     "to { stroke-dashoffset:0;visibility:visible }"
+    ]
+   },
+   {
+    "name": "ypTYFG_bfcm-map-highlight",
+    "steps": [
+     "0% { opacity:0 }",
+     "3% { opacity:1 }",
+     "9% { opacity:1 }",
+     "14% { opacity:0 }",
+     "to { opacity:0 }"
+    ]
+   },
+   {
+    "name": "iFrvSq_fade-in",
+    "steps": [
+     "0% { opacity:0 }",
+     "to { opacity:1 }"
+    ]
+   },
+   {
+    "name": "qCxnUW_blink",
+    "steps": [
+     "0% { opacity:0 }"
+    ]
+   },
+   {
+    "name": "Rz6VhW_fade-in",
+    "steps": [
+     "0% { opacity:0 }",
+     "to { opacity:1 }"
+    ]
+   },
+   {
+    "name": "modal-appear",
+    "steps": [
+     "0% { opacity:0;transform:translateY(20px) }",
+     "to { opacity:1;transform:translateY(0) }"
+    ]
+   }
+  ],
+  "animationRules": [
+   ".geist-fade-in  →  0.3s cubic-bezier(0.455, 0.03, 0.515, 0.955) 0s 1 normal forwards running soft-fade-in",
+   "dialog.geist-dialog[open]  →  show .4s var(--dialog-open-cubic-bezier) normal, content-fade-in .3s ease normal",
+   "dialog.geist-dialog[open]::backdrop, dialog.geist-dialog[open] + .backdrop  →  fade-in .4s var(--dialog-open-cubic-bezier) normal",
+   "dialog.geist-dialog.hide  →  hide .4s var(--dialog-close-cubic-bezier) normal",
+   "dialog.geist-dialog.hide::backdrop, dialog.geist-dialog.hide + .backdrop  →  fade-out .4s var(--dialog-close-cubic-bezier) normal",
+   ".thinking-loader  →  var(--animate-thinking-loader)",
+   ".thinking-loader-fast  →  var(--animate-thinking-loader-fast)",
+   ".thinking-loader-fast-gray-1000  →  var(--animate-thinking-loader-fast)",
+   ".vF3MAa_pre .vF3MAa_lineNumber  →  unset",
+   ".Ckk_Qa_skeleton  →  8s ease-in-out 0s infinite normal none running Ckk_Qa_loading",
+   ".Ckk_Qa_skeleton  →  auto ease 0s 1 normal none running none",
+   ".RRCuXa_arrow  →  6s ease 0s infinite normal none running RRCuXa_point-down",
+   ".pFnISG_track  →  auto linear 0s infinite normal none running pFnISG_scroll",
+   ".pFnISG_slides li > *  →  1s ease-in-out 0s 1 normal forwards running pFnISG_mount-li",
+   ".eaE5iq_cursor  →  eaE5iq_reveal 2s cubic-bezier(0.33, 0.01, 0.63, 1.01)",
+   ".eaE5iq_cursor::after  →  eaE5iq_fluctuate 2s cubic-bezier(0.33, 0.01, 0.63, 1.01)",
+   ".eaE5iq_skipAnimation .eaE5iq_cursor  →  auto ease 0s 1 normal none running none",
+   ".eaE5iq_skipAnimation .eaE5iq_cursor::after  →  auto ease 0s 1 normal none running none",
+   ".eaE5iq_cursor  →  auto ease 0s 1 normal none running none",
+   ".eaE5iq_cursor::after  →  auto ease 0s 1 normal none running none",
+   ".knmcua_v  →  knmcua_drawPath  ",
+   ".knmcua_zeroBottom  →  knmcua_drawPath  ",
+   ".knmcua_zeroTop  →  knmcua_drawPath  ",
+   ".knmcua_zeroSlash  →  knmcua_drawPath  ",
+   ".knmcua_skipAnimation .knmcua_v, .knmcua_skipAnimation .knmcua_zeroBottom, .knmcua_skipAni  →  auto ease 0s 1 normal none running none",
+   ".knmcua_v, .knmcua_zeroBottom, .knmcua_zeroTop, .knmcua_zeroSlash  →  auto ease 0s 1 normal none running none",
+   ".disV0a_logoutScreen  →  0.5s ease 0s 1 normal forwards running disV0a_fadeIn",
+   ".HXoBNa_invisibleReveal  →  1s ease 1s 1 normal forwards running HXoBNa_invisibleReveal",
+   ".HXoBNa_letterReveal  →  0.5s ease-out 0s 1 normal forwards running HXoBNa_letterReveal",
+   ".FAaERa_glimmer::after  →  1.5s ease-in-out 0s infinite reverse none running FAaERa_glimmer",
+   ".CbG1Bq_deny  →  1s ease-in 0s infinite normal none running CbG1Bq_denyAnim",
+   ".CbG1Bq_shake  →  1s linear 0s infinite normal none running CbG1Bq_shakeAnim",
+   ".CbG1Bq_approve  →  1s ease-in 0s infinite normal none running CbG1Bq_approveAnim",
+   ".CbG1Bq_ascend  →  1s linear 0s infinite normal none running CbG1Bq_ascendAnim",
+   ".CbG1Bq_gate  →  1s ease-out 0s infinite normal none running CbG1Bq_gate",
+   ".CbG1Bq_gateLong  →  1s ease-out 0s infinite normal none running CbG1Bq_gateLong",
+   ".AvhdMG_root  →  0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.35s 1 normal both running AvhdMG_postcard-entry",
+   ".AvhdMG_root  →  auto ease 0s 1 normal none running none",
+   ".AEUiAq_cursor[data-animate=\"true\"]  →  3s ease 0s infinite normal none running AEUiAq_float",
+   ".EGTWIa_penStroke  →  0.2s linear 0s 1 normal both running EGTWIa_save-the-date-draw"
+  ],
+  "interactionRules": [
+   ".geist-no-outline, .geist-kb-outline:focus:not(.focus-visible) { outline-color: initial; outline-style: none; outline-width: initial }",
+   ".geist-hover-dim:hover, .geist-hover-dim:focus, .geist-hover-dim:active { opacity: 0.7 }",
+   ".geist-shadow:hover, .geist-shadow:focus-within { box-shadow: var(--shadow-hover) }",
+   "a.geist-secondary-link:hover { color: var(--accents-4) }",
+   ".geist-dim-link:hover, .geist-dim-link:focus, .geist-dim-link:active { color: var(--geist-foreground) }",
+   "#marketing-header:has(~ main[data-homepage-q426]) a[data-geist-button][href=\"/co { color: var(--ds-gray-1000) }",
+   "#marketing-header:has(~ main[data-homepage-q426]) a[data-geist-button][href=\"/co { --tw-shadow: var(--ds-focus-ring); box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow) }",
+   ".xQbA4q_badge:hover:not(.xQbA4q_activeRoute) .xQbA4q_productTitle { opacity: 1 }",
+   ".xQbA4q_badgeLink:focus-visible { border-top-color: ; border-right-color: ; border-bottom-color: ; border-left-color: ; outline-color: initial; outline-style: none; outline-width: initial }",
+   ".vF3MAa_pre .vF3MAa_lineNumber:focus-visible { outline-color: ; outline-style: ; outline-width:  }",
+   ".vF3MAa_pre .vF3MAa_lineNumber:hover { color: var(--ds-gray-1000) }",
+   ".TiobSq_contentIndex ol a:hover { text-decoration-line: underline; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial }",
+   ".-RqBSG_cell:focus-visible { box-shadow: var(--ds-focus-ring); outline-color: initial; outline-style: none; outline-width: initial }",
+   ".-RqBSG_cell:hover .-RqBSG_exploreCardVisual { background-color: var(--ds-gray-200) }",
+   ".-RqBSG_cell:hover .-RqBSG_label span, .-RqBSG_cell:hover svg, .-RqBSG_cell:hove { color: var(--ds-gray-1000) }",
+   ".f5VlMG_item:has(.f5VlMG_question:focus-visible) { box-shadow: var(--ds-focus-ring); z-index: 1 }",
+   ".R5o1kG_deploy:focus-visible { box-shadow: var(--ds-focus-ring); outline-color: initial; outline-style: initial; outline-width: 0px }",
+   ":is(.R5o1kG_deploy, .R5o1kG_trial):hover { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }",
+   "._2ZhahW_phone._2ZhahW_error:hover { box-shadow: 0 0 0 1px var(--ds-red-900), 0 0 0 4px var(--ds-red-500) }",
+   "._2ZhahW_phone._2ZhahW_error:focus-within { box-shadow: 0 0 0 1px var(--ds-red-900), 0 0 0 4px var(--ds-red-300) }",
+   "._2ZhahW_phone:hover:not(._2ZhahW_error) { box-shadow: 0 0 0 1px var(--ds-gray-alpha-500) }",
+   "._2ZhahW_phone:hover:not(._2ZhahW_error) .PhoneInputCountry { box-shadow: 1px 0 0 0 var(--ds-gray-alpha-500) }",
+   "._2ZhahW_phone:has(input:disabled):hover:not(._2ZhahW_error) { box-shadow: 0 0 0 1px var(--ds-gray-alpha-400) }",
+   "._2ZhahW_phone:has(input:disabled):hover:not(._2ZhahW_error) .PhoneInputCountry { box-shadow: 1px 0 0 0 var(--ds-gray-alpha-400) }",
+   "._2ZhahW_phone:has(input:focus):not(._2ZhahW_error) { box-shadow: var(--ds-focus-border) }",
+   "._2ZhahW_phone:has(input:focus):not(._2ZhahW_error) .PhoneInputCountry { box-shadow: 1px 0 0 0 var(--ds-gray-alpha-600) }",
+   "._2ZhahW_phone .PhoneInputCountry:hover { box-shadow: 1px 0 0 0 var(--ds-gray-alpha-500) }",
+   "._2ZhahW_phone .PhoneInputCountry:has(select:disabled):hover { box-shadow: 1px 0 0 0 var(--ds-gray-alpha-400) }",
+   "._2ZhahW_phone:not(._2ZhahW_error) .PhoneInputCountry:has(select:focus-visible) { box-shadow: var(--ds-focus-border) }",
+   ".R0LLkW_themedForm .R0LLkW_submitButton:hover { filter: brightness(0.8) }",
+   ".R0LLkW_themedForm .R0LLkW_submitButton:disabled:hover { color: var(--ds-gray-500); background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment:  }",
+   ".zm99lG_dateLocationCardContent .zm99lG_locationName .zm99lG_mapLink svg:hover { stroke: var(--ds-gray-1000) }",
+   "._4ciayq_note ._4ciayq_content a:hover { text-decoration-line: underline; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial }",
+   ".DUR8Pq_root:hover [data-fake-arrow-button] { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }",
+   ".-W_jTq_customerCell.-W_jTq_featured:hover .-W_jTq_button { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }",
+   ".-W_jTq_customerCell.-W_jTq_featured:hover .-W_jTq_button svg { color: var(--ds-background-100) }"
+  ],
+  "live": [
+   {
+    "el": "header#marketing-header.peer.sticky",
+    "text": "Products Resources Enterprise Pric",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "g",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "g",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "g",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "g",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(-1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.outline-none.m-0",
+    "text": "Get a Demo",
+    "animation": null,
+    "transition": {
+     "property": "all",
+     "duration": "0.15s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.outline-none.m-0",
+    "text": "Log In",
+    "animation": null,
+    "transition": {
+     "property": "all",
+     "duration": "0.15s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.outline-none.m-0",
+    "text": "Sign Up",
+    "animation": null,
+    "transition": {
+     "property": "all",
+     "duration": "0.15s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.outline-none.m-0",
+    "text": "Read the report",
+    "animation": null,
+    "transition": {
+     "property": "all",
+     "duration": "0.15s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.col-start-1.row-start-1",
+    "text": "Drop to deploy",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "canvas.absolute.inset-0",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "1.2s",
+     "easing": "linear",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "header.relative.z-10",
+    "text": "Agentic Infrastructure Deploy now ",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.outline-none.m-0",
+    "text": "Deploy now",
+    "animation": null,
+    "transition": {
+     "property": "all",
+     "duration": "0.15s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.outline-none.m-0",
+    "text": "Talk to sales",
+    "animation": null,
+    "transition": {
+     "property": "all",
+     "duration": "0.15s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.hidden.relative",
+    "text": "For coding agents to deploy in the",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.relative.group",
+    "text": "For coding agents to deploy in the",
+    "animation": null,
+    "transition": {
+     "property": "height",
+     "duration": "0.2s",
+     "easing": "cubic-bezier(0, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.inline.text-heading-16",
+    "text": "For coding agents",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.relative.group",
+    "text": "To ship apps and agents in Sandbox",
+    "animation": null,
+    "transition": {
+     "property": "height",
+     "duration": "0.2s",
+     "easing": "cubic-bezier(0, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.inline.text-heading-16",
+    "text": "To ship apps and agents",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.relative.group",
+    "text": "Automated by agents who autonomous",
+    "animation": null,
+    "transition": {
+     "property": "height",
+     "duration": "0.2s",
+     "easing": "cubic-bezier(0, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.inline.text-heading-16",
+    "text": "Automated by agents",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.transition-opacity.duration-300",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.absolute.top-96",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0, -1, -1, 0, -112, -112)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.absolute.inset-0",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.3s",
+     "easing": "cubic-bezier(0, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.8",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.relative.size-full",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.outline-none.m-0",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "all",
+     "duration": "0.15s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "button.outline-none.m-0",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "all",
+     "duration": "0.15s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.relative.inline-flex",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "filter",
+     "duration": "0.2s",
+     "easing": "cubic-bezier(0, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "grayscale(1)",
+    "backdrop": ""
+   },
+   {
+    "el": "img.geist-hide-on-dark.opacity-60",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "opacity",
+     "duration": "0.2s",
+     "easing": "cubic-bezier(0, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "0.6",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.col-start-1.row-start-1",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "opacity, filter",
+     "duration": "0.2s",
+     "easing": "cubic-bezier(0, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.absolute.inset-0",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "opacity, scale",
+     "duration": "0.2s",
+     "easing": "cubic-bezier(0, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.cursor-pointer.focus-visible:outline-2",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.1s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.cursor-pointer.focus-visible:outline-2",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.1s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.cursor-pointer.focus-visible:outline-2",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.1s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.cursor-pointer.focus-visible:outline-2",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.1s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.cursor-pointer.focus-visible:outline-2",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.1s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.cursor-pointer.focus-visible:outline-2",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.1s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.cursor-pointer.focus-visible:outline-2",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.1s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.cursor-pointer.focus-visible:outline-2",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.1s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.cursor-pointer.focus-visible:outline-2",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.1s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.cursor-pointer.focus-visible:outline-2",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.1s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.cursor-pointer.focus-visible:outline-2",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.1s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.cursor-pointer.focus-visible:outline-2",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.1s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.cursor-pointer.focus-visible:outline-2",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.1s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.cursor-pointer.focus-visible:outline-2",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.1s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.cursor-pointer.focus-visible:outline-2",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to",
+     "duration": "0.1s",
+     "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   }
+  ],
+  "wapi": [],
+  "hover": [],
+  "scroll": [
+   {
+    "el": "canvas.absolute.inset-0",
+    "attr": "style",
+    "from": "",
+    "to": "width: 685px; height: 280px;",
+    "y": 3023
+   },
+   {
+    "el": "span.status-dot.shrink-0",
+    "attr": "class",
+    "from": "status-dot shrink-0 inline-block size-2.5 rounded-full bg-[var(--geist",
+    "to": "status-dot shrink-0 inline-block size-2.5 rounded-full bg-[var(--geist",
+    "y": 5018
+   },
+   {
+    "el": "p.status-text.text-copy-14",
+    "attr": "class",
+    "from": "status-text text-copy-14 geist-ellipsis text-[var(--geist-secondary)] ",
+    "to": "status-text text-copy-14 geist-ellipsis text-[var(--geist-success)] fo",
+    "y": 5018
+   }
+  ],
+  "headerAfterScroll": {
+   "bg": "rgb(250, 250, 250)",
+   "height": 64,
+   "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0",
+   "blur": "none",
+   "transform": "none",
+   "position": "sticky",
+   "class": "peer sticky top-0 z-(--header-zindex) h-(--header-height) w-full bg-transparent data-[scro"
+  }
+ },
+ "responsive": {
+  "mediaQueries": [
+   "screen and (min-width: 601px)",
+   "screen and (max-width: 600px)",
+   "screen and (min-width: 961px)",
+   "screen and (max-width: 960px)",
+   "(color-gamut: p3)",
+   "(min-width: 601px)",
+   "(hover: hover)",
+   "(prefers-reduced-motion: reduce)",
+   "(min-width: 2300px)",
+   "(prefers-reduced-motion: no-preference)",
+   "(max-width: 960px)",
+   "(max-width: 600px)",
+   "screen and (max-width: 800px)",
+   "screen and (max-width: 440px)",
+   "screen and (max-width: 380px)",
+   "screen and (min-width:961px)",
+   "screen and (min-width:601px) and (not (min-width:961px))",
+   "screen and not (min-width:601px)",
+   "(min-width:401px)",
+   "(min-width:601px)",
+   "(min-width:961px)",
+   "(min-width:1200px)",
+   "(min-width:1400px)",
+   "(forced-colors:active)",
+   "not all and (pointer:coarse)",
+   "(hover:hover)",
+   "(prefers-reduced-motion:no-preference)",
+   "(prefers-reduced-motion:reduce)",
+   "not all and (min-width:1600px)",
+   "not all and (min-width:1200px)",
+   "not all and (min-width:1024px)",
+   "not all and (min-width:992px)",
+   "not all and (min-width:961px)",
+   "not all and (min-width:960px)",
+   "not all and (min-width:880px)",
+   "not all and (min-width:601px)",
+   "not all and (min-width:600px)",
+   "not all and (min-width:540px)",
+   "not all and (min-width:401px)",
+   "not all and (min-width:375px)"
+  ],
+  "atWidth": {
+   "1440": {
+    "grids": [
+     "97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px",
+     "97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px",
+     "97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px",
+     "97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px 97.6562px"
+    ],
+    "bodyWidth": 1440,
+    "navVisible": true,
+    "burger": true,
+    "fontBase": "16px"
+   },
+   "1024": {
+    "grids": [
+     "63px 63px 63px 63px 63px 63px 63px 63px 63px 63px 63px 63px",
+     "81.3281px 81.3281px 81.3281px 81.3281px 81.3281px 81.3281px 81.3281px 81.3281px 81.3438px 81.3281px 81.3281px 81.3281px",
+     "63px 63px 63px 63px 63px 63px 63px 63px 63px 63px 63px 63px",
+     "81.3281px 81.3281px 81.3281px 81.3281px 81.3281px 81.3281px 81.3281px 81.3281px 81.3281px 81.3281px 81.3281px 81.3281px"
+    ],
+    "bodyWidth": 1024,
+    "navVisible": true,
+    "burger": true,
+    "fontBase": "16px"
+   },
+   "834": {
+    "grids": [
+     "65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px",
+     "65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px",
+     "65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px 65.5px",
+     "47px 47px 47px 47px 47px 47px 47px 47px 47px 47px 47px 47px"
+    ],
+    "bodyWidth": 834,
+    "navVisible": false,
+    "burger": true,
+    "fontBase": "16px"
+   },
+   "390": {
+    "grids": [
+     "28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px",
+     "28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px",
+     "28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px 28.5px",
+     "340px"
+    ],
+    "bodyWidth": 390,
+    "navVisible": false,
+    "burger": true,
+    "fontBase": "16px"
+   }
+  }
+ },
+ "fontFaces": [
+  "\"Geist Mono\" · 100 900 · url(\"../media/b0c6b664fd57c2c6.27spqqad3wyeo.woff2\") format(\"woff2\")",
+  "\"Geist Mono\" · 100 900 · url(\"../media/6e342921ee4dcd9d.3f4zuumv8svu0.woff2\") format(\"woff2\")",
+  "\"Geist Mono\" · 100 900 · url(\"../media/2bb852295097cd96.34r5yzckw0h2s.woff2\") format(\"woff2\")",
+  "\"Geist Mono\" · 100 900 · url(\"../media/9eb5a876700c0028.2jyz_zw3a8jit.woff2\") format(\"woff2\")",
+  "\"Geist Mono\" · 100 900 · url(\"../media/2a04751c893bf294.30bdpjkrtcces.woff2\") format(\"woff2\")",
+  "\"Geist Mono\" · 100 900 · url(\"../media/07a39a8a4660cc7c.p.1v5bejj26fx9h.woff2\") format(\"woff2\")",
+  "GeistSans · 100 900 · url(\"../media/Geist_Variable-s.p.2wz-lhd5-5z0-.woff2\") format(\"woff2\")",
+  "\"GeistSans Fallback\" ·  · local(\"Arial\")",
+  "GeistPixelSquare · 500 · url(\"../media/GeistPixel_Square.p.3i-voztpvqxl2.woff2\") format(\"woff2\")",
+  "GeistPixelGrid · 500 · url(\"../media/GeistPixel_Grid.p.2u9udzfirdsy9.woff2\") format(\"woff2\")",
+  "GeistPixelCircle · 500 · url(\"../media/GeistPixel_Circle.p.33ptqjycga8_k.woff2\") format(\"woff2\")",
+  "GeistPixelTriangle · 500 · url(\"../media/GeistPixel_Triangle.p.2yt1keahkoo6c.woff2\") format(\"woff2\")",
+  "GeistPixelLine · 500 · url(\"../media/GeistPixel_Line.p.2mkbez_3692ug.woff2\") format(\"woff2\")"
+ ],
+ "tech": {
+  "detected": [
+   "Tailwind"
+  ],
+  "generator": "",
+  "scripts": [
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/1ji29vrpo5l03.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/0hro8qpjb52m-.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/3zskhig21h04m.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/1j-t2qx34yr3u.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/12h3f5svdeg_n.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/1z838mlvkccj6.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/turbopack-11fi71dknh2vs.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/3i0jkfn1_4iea.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/2byossprcm7l-.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/01njzy7ystizk.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/2tn-n6t7ube8f.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/17e75-nv_xft6.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/309xpbn0sixk1.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/340gozfa_639o.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/1qw9o0vrb73il.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/33nr-q-sb76y6.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/1efsunbmmwgw5.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/2bw339psmuuji.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/1jyz454cxlvyp.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/214duvewif5xe.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/3v1du1sk_3kys.js",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/3wc9call9el1o.js"
+  ],
+  "stylesheets": [
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/1x5v7lupu97nu.css",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/29vn9uggkwta8.css",
+   "https://vercel.com/vc-ap-vercel-marketing/_next/static/immutable/chunks/3u82rwmj_1n8p.css"
+  ],
+  "dataAttrs": []
+ },
+ "content": {
+  "h1": [
+   "Agentic Infrastructure"
+  ],
+  "nav": [
+   "Enterprise",
+   "Pricing",
+   "Get a Demo",
+   "Log In",
+   "Sign Up",
+   "Dashboard",
+   "Deploy now",
+   "Talk to sales"
+  ],
+  "ctas": [
+   "Copy Wordmark",
+   "Copy Logo",
+   "Download Brand Assets",
+   "Brand Guidelines",
+   "Products",
+   "Resources",
+   "Ask AI"
+  ],
+  "sections": [
+   "Build agents on infrastructure that thinks like them",
+   "Ship apps that scale from zero to millions instantly"
+  ],
+  "footer": "",
+  "wordCount": 135
+ },
+ "requests": {
+  "document": 2,
+  "font": 7,
+  "image": 13,
+  "stylesheet": 6,
+  "script": 93,
+  "fetch": 15,
+  "other": 13,
+  "ping": 2
+ },
+ "consoleErrors": [
+  "error: Failed to load resource: the server responded with a status of 403 ()"
+ ],
+ "screens": {
+  "desktop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_fold.png",
+  "desktop_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_full.png",
+  "laptop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/laptop_fold.png",
+  "tablet_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/tablet_fold.png",
+  "mobile_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_fold.png",
+  "mobile_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_full.png"
+ },
+ "htmlBytes": 653824,
+ "cssBytes": 823659
+}

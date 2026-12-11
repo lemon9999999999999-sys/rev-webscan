@@ -1,0 +1,1 @@
+{"ok": false, "shots": ["a0.jpg", "a1.jpg", "a2.jpg"], "error": "Page.screenshot: Timeout 30000ms exceeded.\nCall log:\ntaking page screenshot\n  - waiting for fonts to load...\n  - fonts loaded\n", "status": 200, "log": "shots=3 ok=False\n"}

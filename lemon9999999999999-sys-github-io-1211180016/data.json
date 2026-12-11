@@ -1,0 +1,2879 @@
+{
+ "url": "https://lemon9999999999999-sys.github.io/aurelis-headphones/",
+ "scannedAt": "2026-12-11 18:00",
+ "loadSeconds": 5.2,
+ "meta": {
+  "url": "https://lemon9999999999999-sys.github.io/aurelis-headphones/",
+  "title": "AURELIS — سمّاعات رأس للإصغاء الحقيقي",
+  "desc": "AURELIS علامة سمّاعات رأس متخيّلة: عزل ضوضاء تكيّفي، محرّكات صوت مضبوطة يدوياً، وهيكل من الألمنيوم والجلد المدبوغ.",
+  "lang": "ar",
+  "dir": "rtl",
+  "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+  "og": [],
+  "charset": "UTF-8",
+  "nodes": 1055,
+  "visible": 821
+ },
+ "structure": [
+  {
+   "tag": "canvas",
+   "id": "gl",
+   "cls": "gl-bg",
+   "role": "",
+   "h": 900,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "100%",
+   "grid": "",
+   "flex": "",
+   "text": "",
+   "depth": 0,
+   "children": 0
+  },
+  {
+   "tag": "div",
+   "id": "curtain",
+   "cls": "curtain",
+   "role": "",
+   "h": 900,
+   "w": 1440,
+   "top": 0,
+   "display": "grid",
+   "position": "fixed",
+   "bg": "#0a0908",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "1440px",
+   "flex": "",
+   "text": "AURELIS",
+   "depth": 0,
+   "children": 1
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "curtain-in",
+   "role": "",
+   "h": 118,
+   "w": 140,
+   "top": 391,
+   "display": "grid",
+   "position": "static",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "140px",
+   "flex": "",
+   "text": "AURELIS",
+   "depth": 1,
+   "children": 3
+  },
+  {
+   "tag": "header",
+   "id": "top",
+   "cls": "top",
+   "role": "",
+   "h": 78,
+   "w": 1440,
+   "top": 0,
+   "display": "flex",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "",
+   "pad": "18px 72px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "row / space-between / center / gap 32px",
+   "text": "AURELIS الفلسفة التشريح الطُّرُز الورشة خصّصها الصوت الأسئلة احجز نسختك",
+   "depth": 0,
+   "children": 4
+  },
+  {
+   "tag": "a",
+   "id": "",
+   "cls": "btn btn-sm",
+   "role": "",
+   "h": 42,
+   "w": 142,
+   "top": 18,
+   "display": "flex",
+   "position": "relative",
+   "bg": "#efe8dc",
+   "bgImage": "",
+   "pad": "8.432px 16.32px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "row / normal / center / gap 10.88px",
+   "text": "احجز نسختك",
+   "depth": 1,
+   "children": 2
+  },
+  {
+   "tag": "main",
+   "id": "",
+   "cls": "content",
+   "role": "",
+   "h": 20599,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "سمّاعات رأس · دفعة أولى محدودة · 2027 أصغِ كما لم تُصغِ من قبل صنعنا في AURELIS سمّاعة تُخفض ضجيج العالم حتى ت",
+   "depth": 0,
+   "children": 16
+  },
+  {
+   "tag": "section",
+   "id": "hero",
+   "cls": "hero",
+   "role": "",
+   "h": 900,
+   "w": 1440,
+   "top": 0,
+   "display": "flex",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "120px 0px 80px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "row / normal / center / gap normal",
+   "text": "سمّاعات رأس · دفعة أولى محدودة · 2027 أصغِ كما لم تُصغِ من قبل صنعنا في AURELIS سمّاعة تُخفض ضجيج العالم حتى ت",
+   "depth": 1,
+   "children": 2
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "band",
+   "role": "",
+   "h": 78,
+   "w": 1440,
+   "top": 900,
+   "display": "flex",
+   "position": "relative",
+   "bg": "#0a0908 @0.72",
+   "bgImage": "",
+   "pad": "22.4px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "row / normal / normal / gap normal",
+   "text": "عزل ضوضاء تكيّفي صوت مكاني بتتبّع الرأس 48 ساعة بشحنة واحدة ألمنيوم مُشغَّل بالحاسوب ثماني ميكروفونات للمكالما",
+   "depth": 1,
+   "children": 2
+  },
+  {
+   "tag": "section",
+   "id": "manifesto",
+   "cls": "manifesto veil-l",
+   "role": "",
+   "h": 1020,
+   "w": 1440,
+   "top": 978,
+   "display": "grid",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "126px 0px",
+   "maxW": "none",
+   "grid": "1440px",
+   "flex": "",
+   "text": "فلسفتنا نؤمن أن أجمل سمّاعة هي التي تنساها وأنت تسمع. لذلك صمّمنا كل غرام فيها لِيختفي: وزن موزَّع بلا ضغط، وع",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "anatomy",
+   "cls": "anatomy",
+   "role": "",
+   "h": 4680,
+   "w": 1440,
+   "top": 1998,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "التشريح من الداخل إلى الأذن 01 الغلاف 02 المحرّك 03 الوسادة 04 الإطار 01 غلاف يُصقَل ثلاث مرّات يُخرط الغلاف م",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "numbers",
+   "cls": "numbers veil-l",
+   "role": "",
+   "h": 920,
+   "w": 1440,
+   "top": 6678,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "126px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "بالأرقام أرقام تُسمَع قبل أن تُقرأ 0 ساعة تشغيل متواصل مع العزل مفعّلاً، وخمس ساعات إضافية من شحن عشر دقائق. 0",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "lineup",
+   "cls": "lineup",
+   "role": "",
+   "h": 1107,
+   "w": 1440,
+   "top": 7598,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "linear-gradient(rgba(0, 0, 0, 0), rgba(10, 9, 8, 0.78) 14%, rgba(10, 9, 8, 0.78) 86%, rgba(0, 0, 0, 0))",
+   "pad": "126px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "الطُّرُز ثلاث سمّاعات، ثلاث طرق للإصغاء لكل نموذج مزاج وحكاية. اختر ما يناسب غرفتك وطريقك وساعات تركيزك. الأكث",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "band band-big",
+   "role": "",
+   "h": 198,
+   "w": 1440,
+   "top": 8705,
+   "display": "flex",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "35.2px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "row / normal / normal / gap normal",
+   "text": "AURELIS LISTEN CLOSER AURELIS LISTEN CLOSER AURELIS LISTEN CLOSER AURELIS LISTEN CLOSER",
+   "depth": 1,
+   "children": 2
+  },
+  {
+   "tag": "section",
+   "id": "craft",
+   "cls": "craft",
+   "role": "",
+   "h": 3780,
+   "w": 1440,
+   "top": 8904,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "linear-gradient(rgba(0, 0, 0, 0), rgba(10, 9, 8, 0.82) 8%, rgba(10, 9, 8, 0.82) 92%, rgba(0, 0, 0, 0))",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "الورشة ستّ خامات، ولا واحدة منها عَجَلة نختار كل مادة لما تفعله بالصوت وباليد، لا لما تفعله في الكتالوج. ألمني",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "config",
+   "cls": "config veil-r",
+   "role": "",
+   "h": 900,
+   "w": 1440,
+   "top": 12684,
+   "display": "grid",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "126px 0px",
+   "maxW": "none",
+   "grid": "1440px",
+   "flex": "",
+   "text": "خصّصها اصنع نسختك غيّر لون الغلاف والمعدن، وشاهد السمّاعة على يسارك تتبدّل مباشرة. لون الغلاف حبر ليلي لمسة ال",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "sound",
+   "cls": "sound veil-l",
+   "role": "",
+   "h": 1233,
+   "w": 1440,
+   "top": 13584,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "126px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "بصمة الصوت منحنى واحد، ثلاثة أمزجة بدّل المزاج من التطبيق أو من الزر الجانبي. شاهد أثره على المنحنى وعلى أرضية",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "sessions",
+   "cls": "sessions",
+   "role": "",
+   "h": 1532,
+   "w": 1440,
+   "top": 14817,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "linear-gradient(rgba(0, 0, 0, 0), rgba(10, 9, 8, 0.8) 12%, rgba(10, 9, 8, 0.8) 90%, rgba(0, 0, 0, 0))",
+   "pad": "126px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "جلسات الإصغاء ستّ مقطوعات لتجرّب بها سمّاعتك اخترناها لأنها تكشف الفروق: عمق الجهير، ووضوح الوسط، ونعومة الأعا",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "compare",
+   "cls": "compare veil-r",
+   "role": "",
+   "h": 986,
+   "w": 1440,
+   "top": 16348,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "126px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "مقارنة أيّها لك؟ الجدول يجيب Nox Lumen Vesper التصميم مغلقة، فوق الأذن مفتوحة الخلف على الأذن، قابلة للطيّ عزل",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "voices",
+   "cls": "voices",
+   "role": "",
+   "h": 779,
+   "w": 1440,
+   "top": 17334,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "linear-gradient(rgba(0, 0, 0, 0), rgba(10, 9, 8, 0.78) 14%, rgba(10, 9, 8, 0.78) 86%, rgba(0, 0, 0, 0))",
+   "pad": "126px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "ما قاله المجرّبون الأوائل ثلاثة آذان، ثلاث حكايات آراء تجريبية لأغراض العرض، كُتبت لهذا الموقع المتخيَّل. في أ",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "faq",
+   "cls": "faq veil-l",
+   "role": "",
+   "h": 900,
+   "w": 1440,
+   "top": 18112,
+   "display": "grid",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "126px 0px",
+   "maxW": "none",
+   "grid": "1440px",
+   "flex": "",
+   "text": "أسئلة شائعة قبل أن تسأل هل يعمل العزل بدون بلوتوث؟ كم تدوم الوسادات وكيف أستبدلها؟ هل تناسب النظّارات والرؤوس ",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "section",
+   "id": "reserve",
+   "cls": "reserve",
+   "role": "",
+   "h": 964,
+   "w": 1440,
+   "top": 19012,
+   "display": "grid",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "linear-gradient(rgba(0, 0, 0, 0) 0%, rgba(10, 9, 8, 0.55) 40%, rgba(10, 9, 8, 0.9))",
+   "pad": "414px 0px 108px",
+   "maxW": "none",
+   "grid": "1440px",
+   "flex": "",
+   "text": "الدفعة الأولى ابدأ الإصغاء الحقيقي اترك بريدك لتكون بين أول من يستلم. لا رسائل غير لازمة، رسالة واحدة يوم يفتح",
+   "depth": 1,
+   "children": 1
+  },
+  {
+   "tag": "footer",
+   "id": "",
+   "cls": "foot",
+   "role": "",
+   "h": 622,
+   "w": 1440,
+   "top": 19977,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "linear-gradient(rgba(10, 9, 8, 0.9), rgb(7, 6, 5) 18%)",
+   "pad": "80px 0px 0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "AURELIS علامة سمّاعات رأس متخيّلة، بُني موقعها بالكامل بالكود: المشهد ثلاثي الأبعاد، والرسوم، والأغلفة. المنتج",
+   "depth": 1,
+   "children": 3
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "m-cur",
+   "role": "",
+   "h": 7,
+   "w": 7,
+   "top": 0,
+   "display": "block",
+   "position": "fixed",
+   "bg": "#ffffff",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "",
+   "depth": 0,
+   "children": 0
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "m-cur2",
+   "role": "",
+   "h": 40,
+   "w": 40,
+   "top": 430,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "",
+   "depth": 0,
+   "children": 0
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "m-grain",
+   "role": "",
+   "h": 1980,
+   "w": 3168,
+   "top": -540,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequenc",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "",
+   "depth": 0,
+   "children": 0
+  }
+ ],
+ "landmarks": [
+  "header: 4",
+  "nav: 4",
+  "main: 1",
+  "section: 13",
+  "article: 16",
+  "aside: 1",
+  "footer: 4",
+  "form: 1"
+ ],
+ "design": {
+  "background": [
+   {
+    "v": "#c9a15b",
+    "n": 24
+   },
+   {
+    "v": "#161310 @0.86",
+    "n": 6
+   },
+   {
+    "v": "#efe8dc",
+    "n": 5
+   },
+   {
+    "v": "#100e0c @0.58",
+    "n": 4
+   },
+   {
+    "v": "#0a0908",
+    "n": 3
+   },
+   {
+    "v": "#0a0908 @0.5",
+    "n": 3
+   },
+   {
+    "v": "#efe8dc @0.14",
+    "n": 2
+   },
+   {
+    "v": "#ffffff @0.06",
+    "n": 2
+   },
+   {
+    "v": "#0a0908 @0.72",
+    "n": 1
+   },
+   {
+    "v": "#1d1b1a",
+    "n": 1
+   },
+   {
+    "v": "#e8dfcf",
+    "n": 1
+   },
+   {
+    "v": "#b3452b",
+    "n": 1
+   },
+   {
+    "v": "#33493a",
+    "n": 1
+   },
+   {
+    "v": "#1c2a52",
+    "n": 1
+   }
+  ],
+  "text": [
+   {
+    "v": "#efe8dc",
+    "n": 354
+   },
+   {
+    "v": "#a79f90",
+    "n": 85
+   },
+   {
+    "v": "#d8d0c2",
+    "n": 53
+   },
+   {
+    "v": "#c9a15b",
+    "n": 34
+   },
+   {
+    "v": "#0a0908",
+    "n": 9
+   },
+   {
+    "v": "#ffffff",
+    "n": 6
+   },
+   {
+    "v": "#cfc7b8",
+    "n": 4
+   },
+   {
+    "v": "#efe8dc @0.2",
+    "n": 4
+   },
+   {
+    "v": "#000000",
+    "n": 1
+   },
+   {
+    "v": "#efe8dc @0.08",
+    "n": 1
+   }
+  ],
+  "border": [
+   {
+    "v": "#efe8dc @0.14 1px solid",
+    "n": 28
+   },
+   {
+    "v": "#ffffff @0.8 1px solid",
+    "n": 1
+   }
+  ],
+  "fontFamilies": [
+   {
+    "v": "Readex Pro",
+    "n": 478
+   },
+   {
+    "v": "Unbounded",
+    "n": 76
+   },
+   {
+    "v": "Times New Roman",
+    "n": 1
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "18px",
+    "n": 114
+   },
+   {
+    "v": "14.4px",
+    "n": 78
+   },
+   {
+    "v": "63.36px",
+    "n": 71
+   },
+   {
+    "v": "43.2px",
+    "n": 33
+   },
+   {
+    "v": "51.84px",
+    "n": 22
+   },
+   {
+    "v": "12px",
+    "n": 20
+   },
+   {
+    "v": "15.2px",
+    "n": 19
+   },
+   {
+    "v": "12.16px",
+    "n": 16
+   },
+   {
+    "v": "16.32px",
+    "n": 15
+   },
+   {
+    "v": "16.8px",
+    "n": 14
+   },
+   {
+    "v": "12.8px",
+    "n": 13
+   },
+   {
+    "v": "92.16px",
+    "n": 13
+   },
+   {
+    "v": "16px",
+    "n": 11
+   },
+   {
+    "v": "24px",
+    "n": 10
+   },
+   {
+    "v": "11.84px",
+    "n": 10
+   },
+   {
+    "v": "128px",
+    "n": 10
+   }
+  ],
+  "fontWeights": [
+   {
+    "v": "400",
+    "n": 287
+   },
+   {
+    "v": "500",
+    "n": 120
+   },
+   {
+    "v": "600",
+    "n": 108
+   },
+   {
+    "v": "700",
+    "n": 27
+   },
+   {
+    "v": "300",
+    "n": 13
+   }
+  ],
+  "lineHeights": [
+   {
+    "v": "33.3px",
+    "n": 111
+   },
+   {
+    "v": "26.64px",
+    "n": 68
+   },
+   {
+    "v": "76.032px",
+    "n": 67
+   },
+   {
+    "v": "69.12px",
+    "n": 33
+   },
+   {
+    "v": "62.208px",
+    "n": 22
+   },
+   {
+    "v": "28.12px",
+    "n": 18
+   },
+   {
+    "v": "22.2px",
+    "n": 17
+   },
+   {
+    "v": "22.496px",
+    "n": 16
+   }
+  ],
+  "letterSpacing": [
+   {
+    "v": "-0.6336px",
+    "n": 67
+   },
+   {
+    "v": "-0.5184px",
+    "n": 22
+   },
+   {
+    "v": "-1.8432px",
+    "n": 13
+   },
+   {
+    "v": "-2.56px",
+    "n": 10
+   },
+   {
+    "v": "-1.4976px",
+    "n": 7
+   },
+   {
+    "v": "-0.24px",
+    "n": 6
+   }
+  ],
+  "radius": [
+   {
+    "v": "50%",
+    "n": 36
+   },
+   {
+    "v": "999px",
+    "n": 24
+   },
+   {
+    "v": "26px",
+    "n": 6
+   },
+   {
+    "v": "18px",
+    "n": 6
+   },
+   {
+    "v": "14px",
+    "n": 6
+   },
+   {
+    "v": "22px",
+    "n": 6
+   },
+   {
+    "v": "28px",
+    "n": 4
+   },
+   {
+    "v": "12px",
+    "n": 1
+   }
+  ],
+  "shadows": [
+   {
+    "v": "rgba(239, 232, 220, 0.14) 0px 0px 0px 1px inset",
+    "n": 16
+   },
+   {
+    "v": "rgba(201, 161, 91, 0.04) 0px 0px 0px 11.1441px",
+    "n": 13
+   },
+   {
+    "v": "rgba(255, 255, 255, 0.22) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.28) 0px -8px 14px 0px ins",
+    "n": 10
+   },
+   {
+    "v": "rgba(0, 0, 0, 0.8) 0px 20px 50px -20px",
+    "n": 6
+   }
+  ],
+  "gaps": [
+   {
+    "v": "16px",
+    "n": 14
+   },
+   {
+    "v": "9.6px",
+    "n": 10
+   },
+   {
+    "v": "1.6px",
+    "n": 9
+   },
+   {
+    "v": "8px",
+    "n": 5
+   },
+   {
+    "v": "35.2px",
+    "n": 5
+   },
+   {
+    "v": "6.4px",
+    "n": 5
+   },
+   {
+    "v": "8.96px",
+    "n": 4
+   },
+   {
+    "v": "12.16px",
+    "n": 4
+   },
+   {
+    "v": "2px",
+    "n": 4
+   },
+   {
+    "v": "38.4px",
+    "n": 3
+   }
+  ],
+  "paddings": [
+   {
+    "v": "16px 17.6px",
+    "n": 36
+   },
+   {
+    "v": "0px 0px 7.6032px",
+    "n": 30
+   },
+   {
+    "v": "0px 72px",
+    "n": 14
+   },
+   {
+    "v": "0px 0px 6.2208px",
+    "n": 10
+   },
+   {
+    "v": "1px 6px",
+    "n": 10
+   },
+   {
+    "v": "126px 0px",
+    "n": 9
+   },
+   {
+    "v": "4.8px 12px",
+    "n": 9
+   },
+   {
+    "v": "4.32px 0px",
+    "n": 7
+   },
+   {
+    "v": "0px 0px 11.0592px",
+    "n": 6
+   },
+   {
+    "v": "16px 16px 22.4px",
+    "n": 6
+   },
+   {
+    "v": "14.4px 4.8px 0px",
+    "n": 6
+   },
+   {
+    "v": "20px 3.2px",
+    "n": 6
+   }
+  ],
+  "bodyBg": "#0a0908",
+  "bodyColor": "#efe8dc",
+  "bodyFont": "\"Readex Pro\", \"Segoe UI\", Tahoma, system-ui, sans-serif",
+  "scrollBehavior": "auto",
+  "pageHeight": 20599
+ },
+ "cssVars": {
+  "--p": "0",
+  "--ease": "cubic-bezier(.16, 1, .3, 1)",
+  "--bg": "#0a0908",
+  "--bg2": "#12100e",
+  "--ink": "#efe8dc",
+  "--mute": "#a79f90",
+  "--gold": "#c9a15b",
+  "--ember": "#e0724a",
+  "--teal": "#3fd0c0",
+  "--line": "rgba(239, 232, 220, .14)",
+  "--glass": "rgba(16, 14, 12, .58)",
+  "--pad": "clamp(20px, 5vw, 72px)",
+  "--radius": "24px",
+  "--f-body": "'Readex Pro', 'Segoe UI', Tahoma, system-ui, sans-serif",
+  "--f-disp": "'Unbounded', 'Readex Pro', 'Segoe UI', system-ui, sans-serif",
+  "--spring": "cubic-bezier(.16, 1, .3, 1)"
+ },
+ "containers": [
+  {
+   "v": "1440px",
+   "n": 27
+  },
+  {
+   "v": "306px",
+   "n": 25
+  },
+  {
+   "v": "680px",
+   "n": 21
+  },
+  {
+   "v": "1360px",
+   "n": 14
+  },
+  {
+   "v": "386px",
+   "n": 12
+  },
+  {
+   "v": "329px",
+   "n": 10
+  },
+  {
+   "v": "399px",
+   "n": 8
+  },
+  {
+   "v": "760px",
+   "n": 6
+  }
+ ],
+ "components": {
+  "buttons": [
+   {
+    "text": "احجز نسختك",
+    "bg": "#efe8dc",
+    "color": "#0a0908",
+    "border": "بلا",
+    "radius": "999px",
+    "pad": "8.432px 16.32px",
+    "font": "13.6px/600",
+    "shadow": "بلا",
+    "size": "142×42",
+    "transition": "transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), color 0.35s, background 0.35s",
+    "cursor": "none",
+    "display": "flex"
+   },
+   {
+    "text": "تعرّف على الطُّرُز",
+    "bg": "#efe8dc",
+    "color": "#0a0908",
+    "border": "بلا",
+    "radius": "999px",
+    "pad": "14.44px 25.84px",
+    "font": "15.2px/600",
+    "shadow": "بلا",
+    "size": "193×57",
+    "transition": "transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), color 0.35s, background 0.35s",
+    "cursor": "none",
+    "display": "flex"
+   },
+   {
+    "text": "شاهد التشريح",
+    "bg": "",
+    "color": "#efe8dc",
+    "border": "بلا",
+    "radius": "999px",
+    "pad": "14.44px 25.84px",
+    "font": "15.2px/600",
+    "shadow": "rgba(239, 232, 220, 0.14) 0px 0px 0px 1px inset",
+    "size": "148×57",
+    "transition": "transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), color 0.35s, background 0.35s",
+    "cursor": "none",
+    "display": "flex"
+   },
+   {
+    "text": "",
+    "bg": "#1d1b1a",
+    "color": "#efe8dc",
+    "border": "بلا",
+    "radius": "50%",
+    "pad": "1px 6px",
+    "font": "18px/400",
+    "shadow": "rgba(255, 255, 255, 0.22) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.28) 0",
+    "size": "46×46",
+    "transition": "transform 0.4s cubic-bezier(0.16, 1, 0.3, 1)",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "",
+    "bg": "#e8dfcf",
+    "color": "#efe8dc",
+    "border": "بلا",
+    "radius": "50%",
+    "pad": "1px 6px",
+    "font": "18px/400",
+    "shadow": "rgba(255, 255, 255, 0.22) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.28) 0",
+    "size": "46×46",
+    "transition": "transform 0.4s cubic-bezier(0.16, 1, 0.3, 1)",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "",
+    "bg": "#b3452b",
+    "color": "#efe8dc",
+    "border": "بلا",
+    "radius": "50%",
+    "pad": "1px 6px",
+    "font": "18px/400",
+    "shadow": "rgba(255, 255, 255, 0.22) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.28) 0",
+    "size": "46×46",
+    "transition": "transform 0.4s cubic-bezier(0.16, 1, 0.3, 1)",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "",
+    "bg": "#33493a",
+    "color": "#efe8dc",
+    "border": "بلا",
+    "radius": "50%",
+    "pad": "1px 6px",
+    "font": "18px/400",
+    "shadow": "rgba(255, 255, 255, 0.22) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.28) 0",
+    "size": "46×46",
+    "transition": "transform 0.4s cubic-bezier(0.16, 1, 0.3, 1)",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "",
+    "bg": "#1c2a52",
+    "color": "#efe8dc",
+    "border": "بلا",
+    "radius": "50%",
+    "pad": "1px 6px",
+    "font": "18px/400",
+    "shadow": "rgba(255, 255, 255, 0.22) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.28) 0",
+    "size": "46×46",
+    "transition": "transform 0.4s cubic-bezier(0.16, 1, 0.3, 1)",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "",
+    "bg": "#5a2f5e",
+    "color": "#efe8dc",
+    "border": "بلا",
+    "radius": "50%",
+    "pad": "1px 6px",
+    "font": "18px/400",
+    "shadow": "rgba(255, 255, 255, 0.22) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.28) 0",
+    "size": "46×46",
+    "transition": "transform 0.4s cubic-bezier(0.16, 1, 0.3, 1)",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "",
+    "bg": "#c9a15b",
+    "color": "#efe8dc",
+    "border": "بلا",
+    "radius": "14px",
+    "pad": "1px 6px",
+    "font": "18px/400",
+    "shadow": "rgba(255, 255, 255, 0.22) 0px 0px 0px 1px inset, rgba(0, 0, 0, 0.28) 0",
+    "size": "46×46",
+    "transition": "transform 0.4s cubic-bezier(0.16, 1, 0.3, 1)",
+    "cursor": "none",
+    "display": "block"
+   }
+  ],
+  "links": [
+   {
+    "text": "AURELIS",
+    "bg": "",
+    "color": "#efe8dc",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "15.2px/500",
+    "shadow": "بلا",
+    "size": "135×30",
+    "transition": "all",
+    "cursor": "none",
+    "display": "flex"
+   },
+   {
+    "text": "الفلسفة",
+    "bg": "",
+    "color": "#d8d0c2",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "4.32px 0px",
+    "font": "14.4px/400",
+    "shadow": "بلا",
+    "size": "51×35",
+    "transition": "background-size 0.5s cubic-bezier(0.16, 1, 0.3, 1)",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "احجز نسختك",
+    "bg": "#efe8dc",
+    "color": "#0a0908",
+    "border": "بلا",
+    "radius": "999px",
+    "pad": "8.432px 16.32px",
+    "font": "13.6px/600",
+    "shadow": "بلا",
+    "size": "142×42",
+    "transition": "transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), color 0.35s, background 0.35s",
+    "cursor": "none",
+    "display": "flex"
+   },
+   {
+    "text": "Nox",
+    "bg": "",
+    "color": "#d8d0c2",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "14.4px/400",
+    "shadow": "بلا",
+    "size": "28×27",
+    "transition": "background-size 0.5s cubic-bezier(0.16, 1, 0.3, 1)",
+    "cursor": "none",
+    "display": "block"
+   }
+  ],
+  "inputs": [
+   {
+    "text": "",
+    "bg": "#ffffff @0.06",
+    "color": "#efe8dc",
+    "border": "1px solid #efe8dc @0.14",
+    "radius": "14px",
+    "pad": "13.6px 16px",
+    "font": "15.2px/400",
+    "shadow": "بلا",
+    "size": "380×57",
+    "transition": "border-color 0.3s, background 0.3s",
+    "cursor": "text",
+    "display": "block"
+   },
+   {
+    "text": "Nox — 489 دولاراً Lumen — 549 دولاراً Vesp",
+    "bg": "#ffffff @0.06",
+    "color": "#efe8dc",
+    "border": "1px solid #efe8dc @0.14",
+    "radius": "14px",
+    "pad": "13.6px 16px",
+    "font": "15.2px/400",
+    "shadow": "بلا",
+    "size": "271×50",
+    "transition": "border-color 0.3s, background 0.3s",
+    "cursor": "default",
+    "display": "block"
+   }
+  ],
+  "cards": [
+   {
+    "text": "01 غلاف يُصقَل ثلاث مرّات يُخرط الغلاف من ",
+    "bg": "#100e0c @0.58",
+    "color": "#efe8dc",
+    "border": "1px solid #efe8dc @0.14",
+    "radius": "28px",
+    "pad": "34.56px",
+    "font": "18px/400",
+    "shadow": "بلا",
+    "size": "470×393",
+    "transition": "all",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "الأكثر طلباً Nox نوكس 489 دولاراً مغلقة ال",
+    "bg": "",
+    "color": "#efe8dc",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "18px/400",
+    "shadow": "بلا",
+    "size": "1216×547",
+    "transition": "all",
+    "cursor": "none",
+    "display": "grid"
+   },
+   {
+    "text": "ألمنيوم 6063 يُخرط ويُؤكسَد بلون ساتان. يم",
+    "bg": "#161310 @0.86",
+    "color": "#efe8dc",
+    "border": "1px solid #efe8dc @0.14",
+    "radius": "26px",
+    "pad": "16px 16px 22.4px",
+    "font": "18px/400",
+    "shadow": "بلا",
+    "size": "340×366",
+    "transition": "transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s",
+    "cursor": "none",
+    "display": "block"
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "أصغِ كما لم تُصغِ من قبل",
+    "size": "92.16px",
+    "weight": "500",
+    "color": "#efe8dc",
+    "family": "Unbounded",
+    "lh": "103.219px",
+    "spacing": "-1.8432px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "نؤمن أن أجمل سمّاعة هي التي تنساها وأنت تسمع. لذلك صمّمنا كل غرام فيها",
+    "size": "43.2px",
+    "weight": "500",
+    "color": "#efe8dc",
+    "family": "Readex Pro",
+    "lh": "69.12px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "خفيفة كالهواء",
+    "size": "18.4px",
+    "weight": "700",
+    "color": "#efe8dc",
+    "family": "Readex Pro",
+    "lh": "34.04px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "صوت بلا تلوين",
+    "size": "18.4px",
+    "weight": "700",
+    "color": "#efe8dc",
+    "family": "Readex Pro",
+    "lh": "34.04px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "تدوم سنوات",
+    "size": "18.4px",
+    "weight": "700",
+    "color": "#efe8dc",
+    "family": "Readex Pro",
+    "lh": "34.04px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "من الداخل إلى الأذن",
+    "size": "51.84px",
+    "weight": "600",
+    "color": "#efe8dc",
+    "family": "Readex Pro",
+    "lh": "62.208px",
+    "spacing": "-0.5184px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "غلاف يُصقَل ثلاث مرّات",
+    "size": "27.2px",
+    "weight": "700",
+    "color": "#efe8dc",
+    "family": "Readex Pro",
+    "lh": "50.32px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "محرّك بغشاء قزحي",
+    "size": "27.2px",
+    "weight": "700",
+    "color": "#efe8dc",
+    "family": "Readex Pro",
+    "lh": "50.32px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "وسادة تحفظ شكل أذنك",
+    "size": "27.2px",
+    "weight": "700",
+    "color": "#efe8dc",
+    "family": "Readex Pro",
+    "lh": "50.32px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "قوس يلتفّ ولا ينكسر",
+    "size": "27.2px",
+    "weight": "700",
+    "color": "#efe8dc",
+    "family": "Readex Pro",
+    "lh": "50.32px",
+    "spacing": "normal",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "أرقام تُسمَع قبل أن تُقرأ",
+    "size": "63.36px",
+    "weight": "600",
+    "color": "#efe8dc",
+    "family": "Readex Pro",
+    "lh": "76.032px",
+    "spacing": "-0.6336px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "ثلاث سمّاعات، ثلاث طرق للإصغاء",
+    "size": "63.36px",
+    "weight": "600",
+    "color": "#efe8dc",
+    "family": "Readex Pro",
+    "lh": "76.032px",
+    "spacing": "-0.6336px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Nox نوكس",
+    "size": "24px",
+    "weight": "500",
+    "color": "#efe8dc",
+    "family": "Unbounded",
+    "lh": "44.4px",
+    "spacing": "-0.24px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Lumen لومن",
+    "size": "24px",
+    "weight": "500",
+    "color": "#efe8dc",
+    "family": "Unbounded",
+    "lh": "44.4px",
+    "spacing": "-0.24px",
+    "transform": "none"
+   }
+  ]
+ },
+ "header": {
+  "position": "fixed",
+  "height": 78,
+  "bg": "",
+  "blur": "بلا",
+  "zIndex": "50",
+  "shadow": "بلا",
+  "border": "0px",
+  "transition": "transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.4s",
+  "items": [
+   "AURELIS",
+   "الفلسفة",
+   "التشريح",
+   "الطُّرُز",
+   "الورشة",
+   "خصّصها",
+   "الصوت",
+   "الأسئلة",
+   "احجز نسختك"
+  ]
+ },
+ "media": {
+  "images": [],
+  "svgInline": 76,
+  "videos": [],
+  "canvas": [
+   {
+    "size": "1440×900",
+    "webgl": true
+   },
+   {
+    "size": "900×140",
+    "webgl": false
+   },
+   {
+    "size": "480×480",
+    "webgl": false
+   },
+   {
+    "size": "480×480",
+    "webgl": false
+   },
+   {
+    "size": "480×480",
+    "webgl": false
+   },
+   {
+    "size": "480×480",
+    "webgl": false
+   },
+   {
+    "size": "480×480",
+    "webgl": false
+   },
+   {
+    "size": "480×480",
+    "webgl": false
+   }
+  ],
+  "iframes": [],
+  "bgImages": [
+   "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' ba"
+  ]
+ },
+ "motion": {
+  "keyframes": [
+   {
+    "name": "m-run",
+    "steps": [
+     "100% { transform: translateX(-100%) }"
+    ]
+   },
+   {
+    "name": "m-grain",
+    "steps": [
+     "0% { transform: translate(0px, 0px) }",
+     "50% { transform: translate(-2%, 1.5%) }",
+     "100% { transform: translate(1.5%, -1%) }"
+    ]
+   },
+   {
+    "name": "ping",
+    "steps": [
+     "0% { box-shadow: rgba(201, 161, 91, 0.55) 0px 0px 0px 0px }",
+     "70%, 100% { box-shadow: rgba(201, 161, 91, 0) 0px 0px 0px 12px }"
+    ]
+   },
+   {
+    "name": "spin",
+    "steps": [
+     "100% { transform: rotate(360deg) }"
+    ]
+   },
+   {
+    "name": "load",
+    "steps": [
+     "0% { transform: scaleX(0) }",
+     "100% { transform: scaleX(1) }"
+    ]
+   },
+   {
+    "name": "float",
+    "steps": [
+     "0%, 100% { transform: translateY(0px) }",
+     "50% { transform: translateY(-12px) }"
+    ]
+   },
+   {
+    "name": "drop",
+    "steps": [
+     "0% { transform: translateY(0px); opacity: 1 }",
+     "70% { transform: translateY(18px); opacity: 0 }",
+     "100% { transform: translateY(0px); opacity: 0 }"
+    ]
+   },
+   {
+    "name": "draw",
+    "steps": [
+     "100% { stroke-dashoffset: 0 }"
+    ]
+   },
+   {
+    "name": "open",
+    "steps": [
+     "0% { opacity: 0; transform: translateY(-8px) }",
+     "100% { opacity: 1; transform: none }"
+    ]
+   },
+   {
+    "name": "shimmer",
+    "steps": [
+     "0% { background-position-x: 200%; background-position-y: 0px }",
+     "100% { background-position-x: -200%; background-position-y: 0px }"
+    ]
+   }
+  ],
+  "animationRules": [
+   ".m-mq-row  →  26s linear 0s infinite normal none running m-run",
+   ".m-grain  →  0.6s steps(2) 0s infinite normal none running m-grain",
+   ".eyebrow .dot  →  ping 2.4s var(--spring) infinite",
+   ".curtain-mark  →  5s linear 0s infinite normal none running spin",
+   ".curtain-bar i  →  load 1.2s var(--spring) forwards",
+   ".tag  →  6s ease-in-out 0s infinite normal none running float",
+   ".sh-dot  →  drop 1.8s var(--spring) infinite",
+   ".graph.in .curve  →  draw 2.2s var(--spring) forwards",
+   ".qa[open] .qa-body  →  open .55s var(--spring)",
+   ".tag, .eyebrow .dot, .curtain-mark, .sh-dot  →  auto ease 0s 1 normal none running none",
+   ".m-mq-row  →  display: flex; flex: 0 0 auto; align-items: center; animation: m-run 26s linear infinite;",
+   "/* ── طبقة الحُبيبات ─────────────────────────────────────────── */ .m-grain  →  position: fixed; inset: -60%; pointer-events: none; z-index: 60; opacity: .055; background-image: url(\"data:image/svg+xm",
+   ".eyebrow .dot  →  width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 0 rgba(201, 161, 91, .6); animat",
+   ".curtain-mark  →  animation: spin 5s linear infinite;",
+   ".curtain-bar i  →  position: absolute; inset: 0; background: var(--gold); transform-origin: right; animation: load 1.2s var(--spring) forwa",
+   ".tag  →  position: absolute; display: inline-flex; align-items: center; gap: .6rem; font-size: .76rem; padding: .45rem .9rem; bor",
+   ".sh-dot  →  animation: drop 1.8s var(--spring) infinite;",
+   ".graph.in .curve  →  animation: draw 2.2s var(--spring) forwards;",
+   ".qa[open] .qa-body  →  animation: open .55s var(--spring);",
+   ".tag, .eyebrow .dot, .curtain-mark, .sh-dot  →  animation: none;"
+  ],
+  "interactionRules": [
+   "[data-marquee]:hover .m-mq-row { animation-play-state: paused }",
+   ".ul:hover { background-size: 100% 1px }",
+   ".zoom:hover > img, .zoom:hover > video { transform: scale(1.07) }",
+   ".btn:hover::before { transform: none }",
+   ".btn:hover svg { transform: translateX(-5px) }",
+   ".btn-ghost:hover { color: rgb(10, 9, 8) }",
+   ".pcard:hover { transform: translateY(-8px); border-top-color: rgba(201, 161, 91, 0.5); border-right-color: rgba(201, 161, 91, 0.5); border-bottom-color: rgba(201, 161, 91, 0.5); border- }",
+   ".pcard:hover .pi { transform: rotate(-8deg) scale(1.12) }",
+   ".pcard:hover .pline { transform: scaleX(1) }",
+   ".num:hover { transform: translateY(-6px); border-top-color: rgba(201, 161, 91, 0.45); border-right-color: rgba(201, 161, 91, 0.45); border-bottom-color: rgba(201, 161, 91, 0.45); bord }",
+   ".prod:hover { transform: translateY(-12px); border-top-color: rgba(201, 161, 91, 0.55); border-right-color: rgba(201, 161, 91, 0.55); border-bottom-color: rgba(201, 161, 91, 0.55); bor }",
+   ".prod:hover .prod-art svg { transform: scale(1.08) rotate(-3deg) }",
+   ".prod:hover .prod-glow { opacity: 0.42; transform: scale(1.2) }",
+   ".prod-link:hover svg { transform: translateX(-6px) }",
+   ".prod:hover .prod-line { transform: scaleX(1) }",
+   ".mat:hover { transform: translateY(-10px) rotate(-1deg); border-top-color: rgba(201, 161, 91, 0.5); border-right-color: rgba(201, 161, 91, 0.5); border-bottom-color: rgba(201, 161, 91 }",
+   ".mat:hover .mat-art svg { transform: scale(1.12) }",
+   ".sw:hover { transform: scale(1.12) }",
+   ".cover:hover canvas { transform: perspective(900px) rotateX(5deg) rotateY(-6deg) translateY(-8px) scale(1.02); box-shadow: rgba(201, 161, 91, 0.35) 0px 40px 70px -24px }",
+   ".tbl tbody tr:hover { background-image: initial; background-position-x: initial; background-position-y: initial; background-size: initial; background-repeat: initial; background-attachment: in }",
+   ".quote:hover { transform: translateY(-8px); border-top-color: rgba(201, 161, 91, 0.45); border-right-color: rgba(201, 161, 91, 0.45); border-bottom-color: rgba(201, 161, 91, 0.45); bord }",
+   ".fld input:focus, .fld select:focus { border-top-color: ; border-right-color: ; border-bottom-color: ; border-left-color: ; background-image: initial; background-position-x: initial; background-position-y: in }",
+   ".social a:hover { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }",
+   "[data-marquee]:hover .m-mq-row { animation-play-state: paused; }",
+   ".ul:hover { background-size: 100% 1px; }",
+   ".zoom:hover > img, .zoom:hover > video { transform: scale(1.07); }",
+   ".btn:hover::before { transform: none; }",
+   ".btn:hover svg { transform: translateX(-5px); }",
+   ".btn-ghost:hover { color: #0a0908; }",
+   ".pcard:hover { transform: translateY(-8px); border-color: rgba(201, 161, 91, .5); }",
+   ".pcard:hover .pi { transform: rotate(-8deg) scale(1.12); }",
+   ".pcard:hover .pline { transform: scaleX(1); }",
+   ".num:hover { transform: translateY(-6px); border-color: rgba(201, 161, 91, .45); }",
+   ".prod:hover { transform: translateY(-12px); border-color: rgba(201, 161, 91, .55); box-shadow: 0 40px 80px -30px rgba(201, 161, 91, .25); }",
+   ".prod:hover .prod-art svg { transform: scale(1.08) rotate(-3deg); }",
+   ".prod:hover .prod-glow { opacity: .42; transform: scale(1.2); }"
+  ],
+  "live": [
+   {
+    "el": "div#curtain.curtain",
+    "text": "AURELIS",
+    "animation": null,
+    "transition": {
+     "property": "opacity, visibility",
+     "duration": "0.9s, 0s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), ease",
+     "delay": "0s, 0.9s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": {
+     "name": "spin",
+     "duration": "5s",
+     "easing": "linear",
+     "delay": "0s",
+     "count": "infinite",
+     "direction": "normal",
+     "fill": "none",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "matrix(0.957481, 0.288497, -0.288497, 0.957481, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i",
+    "text": "",
+    "animation": {
+     "name": "load",
+     "duration": "1.2s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s",
+     "count": "1",
+     "direction": "normal",
+     "fill": "forwards",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "header#top.top",
+    "text": "AURELIS الفلسفة التشريح الطُّرُز ا",
+    "animation": null,
+    "transition": {
+     "property": "transform, background-color",
+     "duration": "0.5s, 0.4s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "الفلسفة",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "التشريح",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "الطُّرُز",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "الورشة",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "خصّصها",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "الصوت",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "الأسئلة",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.btn.btn-sm",
+    "text": "احجز نسختك",
+    "animation": null,
+    "transition": {
+     "property": "transform, color, background",
+     "duration": "0.4s, 0.35s, 0.35s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), ease, ease",
+     "delay": "0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.4s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "p.eyebrow.in",
+    "text": "سمّاعات رأس · دفعة أولى محدودة · 2",
+    "animation": null,
+    "transition": {
+     "property": "opacity, transform",
+     "duration": "0.85s, 0.85s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i.dot",
+    "text": "",
+    "animation": {
+     "name": "ping",
+     "duration": "2.4s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s",
+     "count": "infinite",
+     "direction": "normal",
+     "fill": "none",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "أصغِ",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "كما",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.055s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "لم",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.11s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "تُصغِ",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.165s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "من",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.22s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "قبل",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.275s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "p.lead.in",
+    "text": "صنعنا في AURELIS سمّاعة تُخفض ضجيج",
+    "animation": null,
+    "transition": {
+     "property": "opacity, transform",
+     "duration": "0.85s, 0.85s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.16s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.cta-row.in",
+    "text": "تعرّف على الطُّرُز شاهد التشريح",
+    "animation": null,
+    "transition": {
+     "property": "opacity, transform",
+     "duration": "0.85s, 0.85s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.24s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.btn",
+    "text": "تعرّف على الطُّرُز",
+    "animation": null,
+    "transition": {
+     "property": "transform, color, background",
+     "duration": "0.4s, 0.35s, 0.35s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), ease, ease",
+     "delay": "0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "svg",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.4s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.btn.btn-ghost",
+    "text": "شاهد التشريح",
+    "animation": null,
+    "transition": {
+     "property": "transform, color, background",
+     "duration": "0.4s, 0.35s, 0.35s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), ease, ease",
+     "delay": "0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "ul.mini-stats.in",
+    "text": "48 ساعة تشغيل 42 ديسيبل عزل 285 غر",
+    "animation": null,
+    "transition": {
+     "property": "opacity, transform",
+     "duration": "0.85s, 0.85s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.32s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.tag.t1",
+    "text": "محرّك 40 ملم",
+    "animation": {
+     "name": "float",
+     "duration": "6s",
+     "easing": "ease-in-out",
+     "delay": "-1s",
+     "count": "infinite",
+     "direction": "normal",
+     "fill": "none",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -1.62328)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": "blur(8px)"
+   },
+   {
+    "el": "span.tag.t2",
+    "text": "هيكل ألمنيوم مُشغَّل",
+    "animation": {
+     "name": "float",
+     "duration": "6s",
+     "easing": "ease-in-out",
+     "delay": "-3s",
+     "count": "infinite",
+     "direction": "normal",
+     "fill": "none",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -4.19443)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": "blur(8px)"
+   },
+   {
+    "el": "span.tag.t3",
+    "text": "وسادة جلد مدبوغ",
+    "animation": {
+     "name": "float",
+     "duration": "6s",
+     "easing": "ease-in-out",
+     "delay": "-5s",
+     "count": "infinite",
+     "direction": "normal",
+     "fill": "none",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, -11.8587)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": "blur(8px)"
+   },
+   {
+    "el": "div.scroll-hint",
+    "text": "مرّر",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -8.63281, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.band-row.m-mq-row",
+    "text": "عزل ضوضاء تكيّفي صوت مكاني بتتبّع ",
+    "animation": {
+     "name": "m-run",
+     "duration": "38s",
+     "easing": "linear",
+     "delay": "0s",
+     "count": "infinite",
+     "direction": "normal",
+     "fill": "none",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -432.293, 0)",
+    "opacity": "1",
+    "willChange": "transform",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.band-row.m-mq-row",
+    "text": "عزل ضوضاء تكيّفي صوت مكاني بتتبّع ",
+    "animation": {
+     "name": "m-run",
+     "duration": "38s",
+     "easing": "linear",
+     "delay": "0s",
+     "count": "infinite",
+     "direction": "normal",
+     "fill": "none",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -432.293, 0)",
+    "opacity": "1",
+    "willChange": "transform",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i.dot",
+    "text": "",
+    "animation": {
+     "name": "ping",
+     "duration": "2.4s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s",
+     "count": "infinite",
+     "direction": "normal",
+     "fill": "none",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "نؤمن",
+    "animation": null,
+    "transition": {
+     "property": "opacity, color",
+     "duration": "0.35s, 0.35s",
+     "easing": "ease, ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "0.18",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "أن",
+    "animation": null,
+    "transition": {
+     "property": "opacity, color",
+     "duration": "0.35s, 0.35s",
+     "easing": "ease, ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "0.18",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "أجمل",
+    "animation": null,
+    "transition": {
+     "property": "opacity, color",
+     "duration": "0.35s, 0.35s",
+     "easing": "ease, ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "0.18",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "سمّاعة",
+    "animation": null,
+    "transition": {
+     "property": "opacity, color",
+     "duration": "0.35s, 0.35s",
+     "easing": "ease, ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "0.18",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "هي",
+    "animation": null,
+    "transition": {
+     "property": "opacity, color",
+     "duration": "0.35s, 0.35s",
+     "easing": "ease, ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "0.18",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "التي",
+    "animation": null,
+    "transition": {
+     "property": "opacity, color",
+     "duration": "0.35s, 0.35s",
+     "easing": "ease, ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "0.18",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "تنساها",
+    "animation": null,
+    "transition": {
+     "property": "opacity, color",
+     "duration": "0.35s, 0.35s",
+     "easing": "ease, ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "0.18",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "وأنت",
+    "animation": null,
+    "transition": {
+     "property": "opacity, color",
+     "duration": "0.35s, 0.35s",
+     "easing": "ease, ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "0.18",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "تسمع.",
+    "animation": null,
+    "transition": {
+     "property": "opacity, color",
+     "duration": "0.35s, 0.35s",
+     "easing": "ease, ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "0.18",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "لذلك",
+    "animation": null,
+    "transition": {
+     "property": "opacity, color",
+     "duration": "0.35s, 0.35s",
+     "easing": "ease, ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "0.18",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "صمّمنا",
+    "animation": null,
+    "transition": {
+     "property": "opacity, color",
+     "duration": "0.35s, 0.35s",
+     "easing": "ease, ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "0.18",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.w",
+    "text": "كل",
+    "animation": null,
+    "transition": {
+     "property": "opacity, color",
+     "duration": "0.35s, 0.35s",
+     "easing": "ease, ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "0.18",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   }
+  ],
+  "wapi": [
+   {
+    "name": "keyframes",
+    "target": "div.curtain",
+    "duration": 900,
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "div.curtain",
+    "duration": 0,
+    "easing": "ease",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "spin",
+    "target": "svg",
+    "duration": 5000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "load",
+    "target": "i",
+    "duration": 1200,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2400,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "float",
+    "target": "span.tag",
+    "duration": 6000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "float",
+    "target": "span.tag",
+    "duration": 6000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "float",
+    "target": "span.tag",
+    "duration": 6000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "drop",
+    "target": "circle",
+    "duration": 1800,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "m-run",
+    "target": "div.band-row",
+    "duration": 38000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "m-run",
+    "target": "div.band-row",
+    "duration": 38000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2400,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2400,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2400,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2400,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "m-run",
+    "target": "div.band-row",
+    "duration": 52000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "m-run",
+    "target": "div.band-row",
+    "duration": 52000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2400,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2400,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2400,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2400,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2400,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2400,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2400,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   }
+  ],
+  "hover": [],
+  "scroll": [
+   {
+    "el": "header.top.stuck",
+    "attr": "class",
+    "from": "top",
+    "to": "top stuck up",
+    "y": 2059
+   },
+   {
+    "el": "section.anatomy",
+    "attr": "style",
+    "from": "height: 520vh; --sp: 0.0000;",
+    "to": "height: 520vh; --sp: 0.0162;",
+    "y": 2059
+   },
+   {
+    "el": "h2.h2.m-split",
+    "attr": "class",
+    "from": "h2 m-split",
+    "to": "h2 m-split in",
+    "y": 2059
+   },
+   {
+    "el": "div.scene.a-scene",
+    "attr": "class",
+    "from": "scene on a-scene",
+    "to": "scene a-scene",
+    "y": 4119
+   },
+   {
+    "el": "span",
+    "attr": "class",
+    "from": "on",
+    "to": "",
+    "y": 4119
+   },
+   {
+    "el": "span.on",
+    "attr": "class",
+    "from": "",
+    "to": "on",
+    "y": 4119
+   },
+   {
+    "el": "p.eyebrow.in",
+    "attr": "class",
+    "from": "eyebrow",
+    "to": "eyebrow in",
+    "y": 6179
+   },
+   {
+    "el": "div.hrow",
+    "attr": "style",
+    "from": "",
+    "to": "transform: translate3d(0px, 0px, 0px);",
+    "y": 8239
+   },
+   {
+    "el": "i",
+    "attr": "style",
+    "from": "",
+    "to": "transform: scaleX(0);",
+    "y": 8239
+   },
+   {
+    "el": "article.prod.in",
+    "attr": "class",
+    "from": "prod",
+    "to": "prod in",
+    "y": 8239
+   },
+   {
+    "el": "div.cfg-panel.glass",
+    "attr": "class",
+    "from": "cfg-panel glass",
+    "to": "cfg-panel glass in",
+    "y": 12359
+   },
+   {
+    "el": "h2.h2.sm",
+    "attr": "class",
+    "from": "h2 sm m-split",
+    "to": "h2 sm m-split in",
+    "y": 12359
+   },
+   {
+    "el": "div.snd.glass",
+    "attr": "class",
+    "from": "snd glass",
+    "to": "snd glass in",
+    "y": 14419
+   },
+   {
+    "el": "p.sub.in",
+    "attr": "class",
+    "from": "sub",
+    "to": "sub in",
+    "y": 14419
+   },
+   {
+    "el": "div.tbl-wrap.glass",
+    "attr": "class",
+    "from": "tbl-wrap glass",
+    "to": "tbl-wrap glass in",
+    "y": 16479
+   },
+   {
+    "el": "details.qa.in",
+    "attr": "class",
+    "from": "qa",
+    "to": "qa in",
+    "y": 18539
+   },
+   {
+    "el": "form.rsv.glass",
+    "attr": "class",
+    "from": "rsv glass",
+    "to": "rsv glass in",
+    "y": 19699
+   }
+  ],
+  "headerAfterScroll": {
+   "bg": "rgba(10, 9, 8, 0.62)",
+   "height": 79,
+   "shadow": "none",
+   "blur": "blur(14px)",
+   "transform": "none",
+   "position": "fixed",
+   "class": "top stuck"
+  }
+ },
+ "responsive": {
+  "mediaQueries": [
+   "(hover: none)",
+   "(prefers-reduced-motion: reduce)",
+   "(max-width: 1100px)",
+   "(max-width: 820px)",
+   "(max-width: 420px)"
+  ],
+  "atWidth": {
+   "1440": {
+    "grids": [
+     "1440px",
+     "1216px",
+     "1440px",
+     "276px 276px 276px"
+    ],
+    "bodyWidth": 1440,
+    "navVisible": true,
+    "burger": true,
+    "fontBase": "18px"
+   },
+   "1024": {
+    "grids": [
+     "1024px",
+     "921.625px",
+     "1024px",
+     "276px 276px 276px"
+    ],
+    "bodyWidth": 1024,
+    "navVisible": false,
+    "burger": true,
+    "fontBase": "18px"
+   },
+   "834": {
+    "grids": [
+     "834px",
+     "750.625px",
+     "834px",
+     "239.531px 239.547px 239.547px"
+    ],
+    "bodyWidth": 834,
+    "navVisible": false,
+    "burger": true,
+    "fontBase": "16.757px"
+   },
+   "390": {
+    "grids": [
+     "390px",
+     "350px",
+     "390px",
+     "350px"
+    ],
+    "bodyWidth": 390,
+    "navVisible": false,
+    "burger": true,
+    "fontBase": "15px"
+   }
+  }
+ },
+ "fontFaces": [],
+ "tech": {
+  "detected": [
+   "Motion One",
+   "Google Fonts"
+  ],
+  "generator": "",
+  "scripts": [
+   "https://lemon9999999999999-sys.github.io/aurelis-headphones/assets/engine.js",
+   "https://lemon9999999999999-sys.github.io/aurelis-headphones/assets/motion.js",
+   "https://lemon9999999999999-sys.github.io/aurelis-headphones/js/main.js",
+   "https://lemon9999999999999-sys.github.io/aurelis-headphones/js/boot.js"
+  ],
+  "stylesheets": [
+   "https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&family=Unbounded:wght@300;500;700&display=swap",
+   "https://lemon9999999999999-sys.github.io/aurelis-headphones/assets/base.css",
+   "https://lemon9999999999999-sys.github.io/aurelis-headphones/css/site.css"
+  ],
+  "dataAttrs": [
+   "data-scroll",
+   "data-reveal"
+  ]
+ },
+ "content": {
+  "h1": [
+   "أصغِ كما لم تُصغِ من قبل"
+  ],
+  "nav": [
+   "AURELIS",
+   "الفلسفة",
+   "التشريح",
+   "الطُّرُز",
+   "الورشة",
+   "خصّصها",
+   "الصوت",
+   "الأسئلة",
+   "احجز نسختك",
+   "Nox",
+   "Lumen",
+   "Vesper",
+   "المخصِّص",
+   "فلسفتنا",
+   "الورشة",
+   "بصمة الصوت",
+   "الأسئلة",
+   "الضمان"
+  ],
+  "ctas": [
+   "احجز نسختك",
+   "تعرّف على الطُّرُز",
+   "شاهد التشريح",
+   "احجزها",
+   "دافئ",
+   "محايد",
+   "ساطع",
+   "سجّلني في القائمة"
+  ],
+  "sections": [
+   "نؤمن أن أجمل سمّاعة هي التي تنساها وأنت تسمع. لذلك صمّمنا كل غرام فيها لِيختفي: وزن موزَّع بلا ضغط، وعزل لا يشعرك بالانغلاق، وصوت يبدو كأنه يأتي من الغرفة لا من الأذنين.",
+   "من الداخل إلى الأذن",
+   "أرقام تُسمَع قبل أن تُقرأ",
+   "ثلاث سمّاعات، ثلاث طرق للإصغاء",
+   "ستّ خامات، ولا واحدة منها عَجَلة",
+   "اصنع نسختك",
+   "منحنى واحد، ثلاثة أمزجة",
+   "ستّ مقطوعات لتجرّب بها سمّاعتك",
+   "أيّها لك؟ الجدول يجيب",
+   "ثلاثة آذان، ثلاث حكايات",
+   "قبل أن تسأل",
+   "ابدأ الإصغاء الحقيقي"
+  ],
+  "footer": "ل ليلى منصور مهندسة صوت",
+  "wordCount": 1100
+ },
+ "requests": {
+  "document": 1,
+  "stylesheet": 3,
+  "script": 16,
+  "font": 3
+ },
+ "consoleErrors": [
+  "error: THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Canvas has an existing context of a different type"
+ ],
+ "screens": {
+  "desktop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_fold.png",
+  "desktop_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_full.png",
+  "laptop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/laptop_fold.png",
+  "tablet_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/tablet_fold.png",
+  "mobile_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_fold.png",
+  "mobile_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_full.png"
+ },
+ "htmlBytes": 56968,
+ "cssBytes": 54762
+}

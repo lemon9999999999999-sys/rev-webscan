@@ -1,7 +1,7 @@
 # تشريح الموقع: Plotline — landscape design software, all in one plot
 
 الرابط: https://lemon9999999999999-sys.github.io/plotline/  
-الفحص: 2026-12-11 19:13 · زمن التحميل 3.1s · ارتفاع الصفحة 11559px · 3349 عقدة DOM (3040 ظاهرة)
+الفحص: 2026-12-11 19:38 · زمن التحميل 3.8s · ارتفاع الصفحة 11699px · 3349 عقدة DOM (3040 ظاهرة)
 
 > Plotline is the collaborative workspace for landscape architects and garden designers. Survey, plant, visualize and present in one living file.
 
@@ -17,25 +17,25 @@
 
 | القسم | المقاس | من أعلى | الخلفية | التخطيط | النص |
 | --- | --- | --- | --- | --- | --- |
-| header#nav .nav | 1440×57 | 16 | — | row / center / normal / gap normal | Plotline Product Resources Company Pricing Downl |
-| ↳ div .nav-in | 980×57 | 16 | #eeeee9 @0.72 | row / normal / center / gap 4px | Plotline Product Resources Company Pricing Downl |
-| main#main | 1440×10691 | 0 | — | block | NEW · AI PLANTING ASSISTANT IS LIVE Design the l |
-| ↳ section#top .hero | 1440×1238 | 0 | #f7f7f3 | block | NEW · AI PLANTING ASSISTANT IS LIVE Design the l |
-| ↳ section .trust | 1440×240 | 1238 | #ffffff | block | Trusted by studios shaping real ground. Fieldwor |
-| ↳ section .projects | 1440×935 | 1478 | #ffffff | block | Made by landscape architects, drawn in Plotline. |
-| ↳ section#product .toolbox | 1440×1936 | 2413 | #f7f7f3 | block | A complete toolbox for outdoor design Survey, pl |
-| ↳ section#features .features | 1440×1856 | 4349 | #ffffff | block | More to build with Drawing, planting, light, wat |
-| ↳ section .stats | 1440×326 | 6205 | #ffffff | block | 0 projects drawn since the first public release  |
-| ↳ section#school .school | 1440×820 | 6532 | #ffffff | block | LESSON 04 · DRAWING A PLANTING PLAN · 06:42 New  |
-| ↳ section#voices .voices | 1440×1050 | 7352 | #ffffff | block | We used to redraw the planting plan four times a |
-| ↳ section#community .community | 1440×1150 | 8402 | #d8ff3d | block | Grow with the Plotline community Plans to borrow |
-| ↳ section#download .desktop | 1440×1139 | 9552 | #ffffff | block | Acer rubrum Red maple · ×3 Sun Water Fit Terrace |
-| footer .foot | 1440×868 | 10691 | #2a44ff | block | Landscape design, all in one plot. Start plantin |
-| ↳ div .foot-panel | 1376×472 | 10747 | #000000 | 520px 728px | Landscape design, all in one plot. Start plantin |
-| ↳ div .foot-mark | 1440×340 | 11219 | — | 1440px | — |
-| div#cookie .cookie | 572×64 | 812 | #ffffff | row / normal / center / gap 10px | We use cookies to see which pages help. Nothing  |
-| ↳ button .btn-c | 82×40 | 824 | #eeeee9 | block | Decline |
-| ↳ button .btn-c | 79×40 | 824 | #0a0c1c | block | Accept |
+| header#nav .nav | 1440×57 | 16 | — | row / center / normal / gap normal | PLOTLINE Product Resources Company Pricing Downl |
+| ↳ div .nav-in | 980×57 | 16 | #eeeee9 @0.72 | row / normal / center / gap 4px | PLOTLINE Product Resources Company Pricing Downl |
+| main#main | 1440×10838 | 0 | — | block | NEW · AI PLANTING ASSISTANT IS LIVE DESIGN THE L |
+| ↳ section#top .hero | 1440×1261 | 0 | #f7f7f3 | block | NEW · AI PLANTING ASSISTANT IS LIVE DESIGN THE L |
+| ↳ section .trust | 1440×259 | 1261 | #ffffff | block | TRUSTED BY STUDIOS SHAPING REAL GROUND. Fieldwor |
+| ↳ section .projects | 1440×960 | 1520 | #ffffff | block | MADE BY LANDSCAPE ARCHITECTS, DRAWN IN PLOTLINE. |
+| ↳ section#product .toolbox | 1440×1975 | 2479 | #f7f7f3 | block | A COMPLETE TOOLBOX FOR OUTDOOR DESIGN Survey, pl |
+| ↳ section#features .features | 1440×1865 | 4455 | #ffffff | block | MORE TO BUILD WITH Drawing, planting, light, wat |
+| ↳ section .stats | 1440×333 | 6320 | #ffffff | block | 0 projects drawn since the first public release  |
+| ↳ section#school .school | 1440×820 | 6653 | #ffffff | block | LESSON 04 · DRAWING A PLANTING PLAN · 06:42 New  |
+| ↳ section#voices .voices | 1440×1050 | 7473 | #ffffff | block | We used to redraw the planting plan four times a |
+| ↳ section#community .community | 1440×1168 | 8523 | #d8ff3d | block | GROW WITH THE PLOTLINE COMMUNITY Plans to borrow |
+| ↳ section#download .desktop | 1440×1147 | 9691 | #ffffff | block | Acer rubrum Red maple · ×3 Sun Water Fit Terrace |
+| footer .foot | 1440×861 | 10838 | #ff5a1f | block | LANDSCAPE DESIGN, ALL IN ONE PLOT. START PLANTIN |
+| ↳ div .foot-panel | 1376×465 | 10894 | #000000 | 520px 728px | LANDSCAPE DESIGN, ALL IN ONE PLOT. START PLANTIN |
+| ↳ div .foot-mark | 1440×340 | 11359 | — | 1440px | — |
+| div#cookie .cookie | 545×64 | 812 | #ffffff | row / normal / center / gap 10px | We use cookies to see which pages help. Nothing  |
+| ↳ button .btn-c | 77×40 | 824 | #eeeee9 | block | Decline |
+| ↳ button .btn-c | 76×40 | 824 | #0a0c1c | block | Accept |
 
 ## ٣. نظام التصميم
 
@@ -49,12 +49,12 @@
 | #ffffff | 34 |
 | #0a0c1c | 30 |
 | #d8ff3d | 19 |
-| #2a44ff | 14 |
 | #f7f7f3 | 7 |
+| #ff5a1f | 7 |
+| #d93f00 | 7 |
 | #e2e2da | 5 |
 | #ffffff @0.09 | 4 |
 | #eeeee9 @0.72 | 1 |
-| #0a0c1c @0.72 | 1 |
 
 | لون نص | مرّات |
 | --- | --- |
@@ -78,8 +78,8 @@
 | --p | 0 |
 | --ease | cubic-bezier(.21, .88, .38, 1) |
 | --ink | #0a0c1c |
-| --cob | #2a44ff |
-| --cob-d | #1c2fd1 |
+| --cob | #ff5a1f |
+| --cob-d | #d93f00 |
 | --lime | #d8ff3d |
 | --paper | #f7f7f3 |
 | --stone | #eeeee9 |
@@ -87,37 +87,38 @@
 | --mute | #6e717a |
 | --line | rgba(10, 12, 28, .1) |
 | --ease2 | cubic-bezier(.16, 1, .3, 1) |
-| --sans | "Instrument Sans", "Helvetica Neue", Arial, system-ui, sans- |
+| --sans | "Barlow", "Helvetica Neue", Arial, system-ui, sans-serif |
+| --display | "Barlow Condensed", "Arial Narrow", Impact, sans-serif |
 | --mono | "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, monospa |
 | --r-card | 32px |
 | --sh | 0 4px 24px rgba(10, 12, 28, .08) |
 
 ### الطباعة
 
-العائلة الأساسية: `"Instrument Sans", "Helvetica Neue", Arial, system-ui, sans-serif`
+العائلة الأساسية: `Barlow, "Helvetica Neue", Arial, system-ui, sans-serif`
 
-العائلات المستعملة: `Instrument Sans` (469)، `Geist Mono` (34)، `Times New Roman` (1)
+العائلات المستعملة: `Barlow` (372)، `Barlow Condensed` (97)، `Geist Mono` (34)، `Times New Roman` (1)
 
-سلّم المقاسات: 16px (171)، 13px (72)، 48px (64)، 14px (26)، 22px (26)، 17px (20)، 13.5px (16)، 15px (14)، 11px (13)، 12.5px (13)، 12px (10)، 24px (9)
+سلّم المقاسات: 17px (136)، 13px (72)، 60.48px (64)، 16px (50)، 14px (26)، 22px (26)، 13.5px (16)، 15px (14)، 20px (13)، 11px (13)، 12.5px (13)، 12px (10)
 
-الأوزان: 400 (284)، 700 (100)، 500 (74)، 600 (46) · ارتفاع السطر: 23.2px، 18.85px، 48px، 20.3px، 31.9px
+الأوزان: 400 (284)، 800 (90)، 500 (67)، 600 (46)، 700 (17) · ارتفاع السطر: 23.8px، 18.2px، 56.8512px، 22.4px، 19.6px
 
-تباعد الأحرف: -0.96px (64)، -2.6352px (7)، -0.17px (7)، -0.24px (6)، -0.085px (5)
+تباعد الأحرف: -0.5328px (7)، -0.17px (7)، 0.6px (5)، 0.8px (5)، -0.4752px (5)
 
 | الوسم | النص | المقاس | الوزن | السطر | اللون | الخط |
 | --- | --- | --- | --- | --- | --- | --- |
-| h1 | Design the land. Deliver the garden. | 87.84px | 700 | 85.2048px | #0a0c1c | Instrument Sans |
-| h2 | Trusted by studios shaping real ground. | 36px | 700 | 36px | #0a0c1c | Instrument Sans |
-| h2 | Made by landscape architects, drawn in P | 48px | 700 | 48px | #0a0c1c | Instrument Sans |
-| h2 | A complete toolbox for outdoor design | 48px | 700 | 48px | #0a0c1c | Instrument Sans |
-| h3 | From survey to site model. | 36px | 700 | 36.72px | #0a0c1c | Instrument Sans |
-| h3 | Describe a change. Watch it happen. | 36px | 700 | 36.72px | #ffffff | Instrument Sans |
-| h2 | More to build with | 48px | 700 | 48px | #0a0c1c | Instrument Sans |
-| h3 | Planting palettes | 24px | 700 | 26.4px | #0a0c1c | Instrument Sans |
-| h3 | Terraces & sections | 24px | 700 | 26.4px | #0a0c1c | Instrument Sans |
-| h3 | Irrigation layout | 24px | 700 | 26.4px | #0a0c1c | Instrument Sans |
-| h3 | Plant library | 24px | 700 | 26.4px | #0a0c1c | Instrument Sans |
-| h3 | Sun & shade studies | 24px | 700 | 26.4px | #0a0c1c | Instrument Sans |
+| h1 | DESIGN THE LAND. DELIVER THE GARDEN. | 106.56px | 800 | 95.904px | #0a0c1c | Barlow Condensed |
+| h2 | TRUSTED BY STUDIOS SHAPING REAL GROUND. | 44px | 800 | 42.24px | #0a0c1c | Barlow Condensed |
+| h2 | MADE BY LANDSCAPE ARCHITECTS, DRAWN IN P | 60.48px | 800 | 56.8512px | #0a0c1c | Barlow Condensed |
+| h2 | A COMPLETE TOOLBOX FOR OUTDOOR DESIGN | 60.48px | 800 | 56.8512px | #0a0c1c | Barlow Condensed |
+| h3 | FROM SURVEY TO SITE MODEL. | 46px | 800 | 44.16px | #0a0c1c | Barlow Condensed |
+| h3 | DESCRIBE A CHANGE. WATCH IT HAPPEN. | 46px | 800 | 44.16px | #ffffff | Barlow Condensed |
+| h2 | MORE TO BUILD WITH | 60.48px | 800 | 56.8512px | #0a0c1c | Barlow Condensed |
+| h3 | PLANTING PALETTES | 30px | 800 | 30px | #0a0c1c | Barlow Condensed |
+| h3 | TERRACES & SECTIONS | 30px | 800 | 30px | #0a0c1c | Barlow Condensed |
+| h3 | IRRIGATION LAYOUT | 30px | 800 | 30px | #0a0c1c | Barlow Condensed |
+| h3 | PLANT LIBRARY | 30px | 800 | 30px | #0a0c1c | Barlow Condensed |
+| h3 | SUN & SHADE STUDIES | 30px | 800 | 30px | #0a0c1c | Barlow Condensed |
 
 ### المسافات والحواف
 
@@ -131,8 +132,8 @@
 
 - `rgba(10, 12, 28, 0.08) 0px 4px 24px 0px, rgba(10, 12, 28, 0.1) 0px 0px 0px 1px` × 7
 - `rgba(10, 12, 28, 0.08) 0px 4px 24px 0px` × 2
-- `rgba(42, 68, 255, 0.15) 0px 0px 0px 4.68892px` × 1
-- `rgba(42, 68, 255, 0.55) 0px 50px 100px -40px` × 1
+- `rgba(255, 90, 31, 0.13) 0px 0px 0px 5.10178px` × 1
+- `rgba(255, 90, 31, 0.55) 0px 50px 100px -40px` × 1
 - `rgba(10, 12, 28, 0.6) 0px 20px 40px -14px` × 1
 - `rgba(10, 12, 28, 0.5) 0px 20px 40px -14px` × 1
 
@@ -144,42 +145,42 @@
 
 | النص | المقاس | الخلفية | النص | الحواف | الحشوة | الخط | الإطار | الظل |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Product | 97×41 | شفاف | #0a0c1c | 10px | 0px 12px | 15px/500 | بلا | بلا |
-| Start planting free | 186×48 | #2a44ff | #ffffff | 12px | 0px 22px | 17px/500 | بلا | بلا |
-| Book a walkthrough | 199×48 | #eeeee9 | #0a0c1c | 12px | 0px 22px | 17px/500 | بلا | بلا |
-| Survey | 99×38 | شفاف | #0a0c1c | 12px | 0px 16px | 14px/500 | بلا | بلا |
-| Plant | 88×38 | شفاف | #ffffff @0.82 | 12px | 0px 16px | 14px/500 | بلا | بلا |
-| Start learning | 142×45 | #0a0c1c | #d8ff3d | 12px | 0px 22px | 17px/500 | بلا | بلا |
-| Download for Windows | 253×48 | #0a0c1c | #ffffff | 12px | 0px 22px | 17px/500 | بلا | بلا |
-| Start planting free | 158×40 | #ffffff | #0a0c1c | 12px | 0px 16px | 15px/500 | بلا | بلا |
+| Product | 92×41 | شفاف | #0a0c1c | 10px | 0px 12px | 15px/500 | بلا | بلا |
+| START PLANTING FREE | 211×48 | #d93f00 | #ffffff | 12px | 0px 22px | 20px/700 | بلا | بلا |
+| BOOK A WALKTHROUGH | 212×48 | #eeeee9 | #0a0c1c | 12px | 0px 22px | 20px/700 | بلا | بلا |
+| Survey | 96×38 | شفاف | #0a0c1c | 12px | 0px 16px | 14px/500 | بلا | بلا |
+| Plant | 86×38 | شفاف | #ffffff @0.82 | 12px | 0px 16px | 14px/500 | بلا | بلا |
+| START LEARNING | 159×45 | #0a0c1c | #d8ff3d | 12px | 0px 22px | 20px/700 | بلا | بلا |
+| DOWNLOAD FOR WINDOWS | 263×48 | #0a0c1c | #ffffff | 12px | 0px 22px | 20px/700 | بلا | بلا |
+| START PLANTING FREE | 157×40 | #ffffff | #0a0c1c | 12px | 0px 16px | 15px/700 | بلا | بلا |
 
 ### البطاقات
 
 | النص | المقاس | الخلفية | النص | الحواف | الحشوة | الخط | الإطار | الظل |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Marren Court Courtyard · L | 340×297 | شفاف | #0a0c1c | 0px | 0px | 16px/400 | بلا | بلا |
-| From survey to site model. | 551×604 | #d8ff3d | #0a0c1c | 28px | 44px 40px 36px | 16px/400 | بلا | بلا |
-| Canvases + Plan Model Terr | 771×604 | #eeeee9 | #0a0c1c | 28px | 0px | 16px/400 | بلا | بلا |
-| Edit with AI Annotation ↑ | 771×604 | #0a0c1c | #0a0c1c | 28px | 0px | 16px/400 | بلا | بلا |
-| Describe a change. Watch i | 551×604 | #0a0c1c | #ffffff | 28px | 44px 40px 36px | 16px/400 | بلا | بلا |
-| Field School 01 Reading a  | 515×560 | #d8ff3d | #0a0c1c | 0px | 32px | 16px/400 | بلا | بلا |
-| We used to redraw the plan | 289×202 | #ffffff | #0a0c1c | 22px | 22px 22px 20px | 16px/400 | بلا | rgba(10, 12, 28, 0.08) 0px |
-| The shade study sold the c | 256×174 | #ffffff | #0a0c1c | 22px | 22px 22px 20px | 16px/400 | بلا | rgba(10, 12, 28, 0.08) 0px |
+| Marren Court Courtyard · L | 340×295 | شفاف | #0a0c1c | 0px | 0px | 17px/400 | بلا | بلا |
+| FROM SURVEY TO SITE MODEL. | 551×626 | #d8ff3d | #0a0c1c | 28px | 44px 40px 36px | 17px/400 | بلا | بلا |
+| Canvases + Plan Model Terr | 771×626 | #eeeee9 | #0a0c1c | 28px | 0px | 17px/400 | بلا | بلا |
+| Edit with AI Annotation ↑ | 771×604 | #0a0c1c | #0a0c1c | 28px | 0px | 17px/400 | بلا | بلا |
+| DESCRIBE A CHANGE. WATCH I | 551×604 | #0a0c1c | #ffffff | 28px | 44px 40px 36px | 17px/400 | بلا | بلا |
+| FIELD SCHOOL 01 Reading a  | 515×560 | #d8ff3d | #0a0c1c | 0px | 32px | 17px/400 | بلا | بلا |
+| We used to redraw the plan | 289×201 | #ffffff | #0a0c1c | 22px | 22px 22px 20px | 17px/400 | بلا | rgba(10, 12, 28, 0.08) 0px |
+| The shade study sold the c | 256×172 | #ffffff | #0a0c1c | 22px | 22px 22px 20px | 17px/400 | بلا | rgba(10, 12, 28, 0.08) 0px |
 
 ### روابط التنقل
 
 | النص | المقاس | الخلفية | النص | الحواف | الحشوة | الخط | الإطار | الظل |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Plotline | 105×30 | شفاف | #0a0c1c | 0px | 0px | 16px/400 | بلا | بلا |
-| Pricing | 73×41 | شفاف | #0a0c1c | 10px | 0px 12px | 15px/500 | بلا | بلا |
-| Open in browser | 170×41 | #ffffff | #2a2d3c | 12px | 0px 16px | 15px/500 | بلا | بلا |
-| Start free | 98×41 | #0a0c1c | #ffffff | 12px | 0px 16px | 15px/500 | بلا | بلا |
+| PLOTLINE | 127×35 | شفاف | #0a0c1c | 0px | 0px | 17px/400 | بلا | بلا |
+| Pricing | 70×41 | شفاف | #0a0c1c | 10px | 0px 12px | 15px/500 | بلا | بلا |
+| Open in browser | 161×41 | #ffffff | #2a2d3c | 12px | 0px 16px | 15px/500 | بلا | بلا |
+| Start free | 95×41 | #0a0c1c | #ffffff | 12px | 0px 16px | 15px/500 | بلا | بلا |
 
 ### الشريط العلوي
 
 `position: fixed` بارتفاع 57px، خلفية `شفافة`، ضبابية `بلا`، ظل `بلا`، z-index 50.
 
-عناصره: Plotline
+عناصره: PLOTLINE
 
 بعد التمرير: خلفية `rgba(0, 0, 0, 0)`، ارتفاع 57px، ظل `none`، تحويل `none` — الصفّ: `nav scrolled`.
 
@@ -206,7 +207,7 @@
 **@keyframes pulse**
 
 ```css
-50% { box-shadow: rgba(42, 68, 255, 0) 0px 0px 0px 8px }
+50% { box-shadow: rgba(255, 90, 31, 0) 0px 0px 0px 8px }
 ```
 
 **@keyframes rtr-move**
@@ -322,7 +323,7 @@
 
 | العنصر | النص | animation | transition | transform |
 | --- | --- | --- | --- | --- |
-| div.nav-in | Plotline Product Resou | — | background-color, box-shad · 0.4s, 0.4s · ease, ease | — |
+| div.nav-in | PLOTLINE Product Resou | — | background-color, box-shad · 0.4s, 0.4s · ease, ease | — |
 | button.lk | Product | — | background-color · 0.25s · ease | — |
 | svg | — | — | transform · 0.3s · cubic-bezier(0.21, 0.8 | — |
 | button.lk | Resources | — | background-color · 0.25s · ease | — |
@@ -336,16 +337,16 @@
 | a.pill.pill-k | Start free | — | background-color, color, t · 0.3s, 0.3s, 0.45s · ease, ease, cubic-bezi | — |
 | p.eyebrow.rtr-after | NEW · AI PLANTING ASSI | rtr-after · 0.9s · cubic-bezier(0.21, 0.8 · تأخير 0.3s · 1 | — | matrix(1, 0, 0, 1, 0, 0) |
 | span.dot | — | pulse · 2.2s · ease-in-out · تأخير 0s · infinite | — | — |
-| span.rtr-w | Design | rtr-move, rtr-fade, rtr-tint · 0.9s, 0.6s, 0.6s · cubic-bezier(0.21, 0.8 · تأخير 0s, 0s, 0.2s · 1, 1, 1 | — | matrix(1, 0, 0, 1, 0, 0) |
-| span.rtr-w | the | rtr-move, rtr-fade, rtr-tint · 0.9s, 0.6s, 0.6s · cubic-bezier(0.21, 0.8 · تأخير 0s, 0s, 0.2s · 1, 1, 1 | — | matrix(1, 0, 0, 1, 0, 0) |
-| span.rtr-w | land. | rtr-move, rtr-fade, rtr-tint · 0.9s, 0.6s, 0.6s · cubic-bezier(0.21, 0.8 · تأخير 0s, 0s, 0.2s · 1, 1, 1 | — | matrix(1, 0, 0, 1, 0, 0) |
-| span.rtr-w | Deliver | rtr-move, rtr-fade, rtr-tint · 0.9s, 0.6s, 0.6s · cubic-bezier(0.21, 0.8 · تأخير 0.12s, 0.12s, 0.32s · 1, 1, 1 | — | matrix(1, 0, 0, 1, 0, 0) |
-| span.rtr-w | the | rtr-move, rtr-fade, rtr-tint · 0.9s, 0.6s, 0.6s · cubic-bezier(0.21, 0.8 · تأخير 0.12s, 0.12s, 0.32s · 1, 1, 1 | — | matrix(1, 0, 0, 1, 0, 0) |
-| span.rtr-w | garden. | rtr-move, rtr-fade, rtr-tint · 0.9s, 0.6s, 0.6s · cubic-bezier(0.21, 0.8 · تأخير 0.12s, 0.12s, 0.32s · 1, 1, 1 | — | matrix(1, 0, 0, 1, 0, 0) |
+| span.rtr-w | DESIGN | rtr-move, rtr-fade, rtr-tint · 0.9s, 0.6s, 0.6s · cubic-bezier(0.21, 0.8 · تأخير 0s, 0s, 0.2s · 1, 1, 1 | — | matrix(1, 0, 0, 1, 0, 0) |
+| span.rtr-w | THE | rtr-move, rtr-fade, rtr-tint · 0.9s, 0.6s, 0.6s · cubic-bezier(0.21, 0.8 · تأخير 0s, 0s, 0.2s · 1, 1, 1 | — | matrix(1, 0, 0, 1, 0, 0) |
+| span.rtr-w | LAND. | rtr-move, rtr-fade, rtr-tint · 0.9s, 0.6s, 0.6s · cubic-bezier(0.21, 0.8 · تأخير 0s, 0s, 0.2s · 1, 1, 1 | — | matrix(1, 0, 0, 1, 0, 0) |
+| span.rtr-w | DELIVER | rtr-move, rtr-fade, rtr-tint · 0.9s, 0.6s, 0.6s · cubic-bezier(0.21, 0.8 · تأخير 0.12s, 0.12s, 0.32s · 1, 1, 1 | — | matrix(1, 0, 0, 1, 0, 0) |
+| span.rtr-w | THE | rtr-move, rtr-fade, rtr-tint · 0.9s, 0.6s, 0.6s · cubic-bezier(0.21, 0.8 · تأخير 0.12s, 0.12s, 0.32s · 1, 1, 1 | — | matrix(1, 0, 0, 1, 0, 0) |
+| span.rtr-w | GARDEN. | rtr-move, rtr-fade, rtr-tint · 0.9s, 0.6s, 0.6s · cubic-bezier(0.21, 0.8 · تأخير 0.12s, 0.12s, 0.32s · 1, 1, 1 | — | matrix(1, 0, 0, 1, 0, 0) |
 | p.sub.rtr-after | From first site survey | rtr-after · 0.9s · cubic-bezier(0.21, 0.8 · تأخير 0.5s · 1 | — | matrix(1, 0, 0, 1, 0, 0) |
-| div.cta.rtr-after | Start planting free Bo | rtr-after · 0.9s · cubic-bezier(0.21, 0.8 · تأخير 0.6s · 1 | — | matrix(1, 0, 0, 1, 0, 0) |
-| a.btn.btn-cob | Start planting free | — | background-color, color, t · 0.3s, 0.3s, 0.45s · cubic-bezier(0.21, 0.8 | — |
-| a.btn.btn-soft | Book a walkthrough | — | background-color, color, t · 0.3s, 0.3s, 0.45s · cubic-bezier(0.21, 0.8 | — |
+| div.cta.rtr-after | START PLANTING FREE BO | rtr-after · 0.9s · cubic-bezier(0.21, 0.8 · تأخير 0.6s · 1 | — | matrix(1, 0, 0, 1, 0, 0) |
+| a.btn.btn-cob | START PLANTING FREE | — | background-color, color, t · 0.3s, 0.3s, 0.45s · cubic-bezier(0.21, 0.8 | — |
+| a.btn.btn-soft | BOOK A WALKTHROUGH | — | background-color, color, t · 0.3s, 0.3s, 0.45s · cubic-bezier(0.21, 0.8 | — |
 | div.wrap-w.rtr-after | 38.4 m 27.9 m 26.5 m 3 | rtr-after · 0.9s · cubic-bezier(0.21, 0.8 · تأخير 0.8s · 1 | — | matrix(1, 0, 0, 1, 0, 0) |
 | div#panel.panel | 38.4 m 27.9 m 26.5 m 3 | — | — | matrix(1, 0, 0, 1, 0, 0) |
 
@@ -376,12 +377,12 @@
 
 **`.btn`**
 
-- bg: `rgb(42, 68, 255)` ← `rgb(28, 47, 209)`
+- bg: `rgb(217, 63, 0)` ← `rgb(184, 51, 0)`
 - transform: `none` ← `matrix(1, 0, 0, 1, 0, 0)`
 
 **`a[class*=btn]`**
 
-- bg: `rgb(42, 68, 255)` ← `rgb(28, 47, 209)`
+- bg: `rgb(217, 63, 0)` ← `rgb(184, 51, 0)`
 - transform: `none` ← `matrix(1, 0, 0, 1, 0, 0)`
 
 ### قواعد :hover و :focus من الأنماط
@@ -391,7 +392,7 @@
 .ul:hover { background-size: 100% 1px }
 .zoom:hover > img, .zoom:hover > video { transform: scale(1.07) }
 :focus-visible { outline-color: ; outline-style: ; outline-width: ; outline-offset: 3px }
-.btn-cob:hover { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }
+.btn-cob:hover { background-image: initial; background-position-x: initial; background-position-y: initial; background-size: initial; background-repeat: initial; background-attachment: in }
 .btn-soft:hover { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }
 .btn-ink:hover { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }
 .btn-dark:hover { background-image: initial; background-position-x: initial; background-position-y: initial; background-size: initial; background-repeat: initial; background-attachment: in }
@@ -413,23 +414,23 @@
 
 | العنصر | السمة | قبل | بعد | عند y |
 | --- | --- | --- | --- | --- |
-| div.trust-box.in | class | trust-box | trust-box in | 565 |
-| h2.h-l.m-split | class | h-l m-split | h-l m-split in | 814 |
-| p.sub.sub-s | class | sub sub-s | sub sub-s in | 977 |
-| a.btn.btn-ink | class | btn btn-ink | btn btn-ink in | 1066 |
-| button.tab | class | tab on | tab | 1081 |
-| button.tab.on | class | tab | tab on | 1081 |
-| svg | class | hs on | — | 1081 |
-| span.tab-ind | style | width: 88px; transform: transl | width: 112px; transform: translate | 1095 |
-| div.iso | style | transform: translate3d(0px, -1 | transform: translate3d(0px, -36.7p | 1885 |
-| article.slab.slab-cob | class | slab slab-cob | slab slab-cob in | 2957 |
-| article.fcard.in | class | fcard | fcard in | 4003 |
-| div.st.in | class | st | st in | 5420 |
-| b.num.in | class | num | num in | 5475 |
-| div.school-panel.in | class | school-panel | school-panel in | 5830 |
-| h2.h-xxl.m-split | class | h-xxl m-split | h-xxl m-split in | 5871 |
-| figure.vq | style | --x:62%;--y:2%;--w:250px;--rot | --x: 62%; --y: 2%; --w: 250px; --r | 6425 |
-| div.vq-in.in | class | vq-in | vq-in in | 6676 |
+| div.trust-box.in | class | trust-box | trust-box in | 588 |
+| h2.h-l.m-split | class | h-l m-split | h-l m-split in | 885 |
+| button.tab | class | tab on | tab | 995 |
+| button.tab.on | class | tab | tab on | 995 |
+| svg | class | hs on | — | 995 |
+| span.tab-ind | style | width: 86px; transform: transl | width: 108px; transform: translate | 1021 |
+| p.sub.sub-s | class | sub sub-s | sub sub-s in | 1044 |
+| a.btn.btn-ink | class | btn btn-ink | btn btn-ink in | 1122 |
+| div.iso | style | transform: translate3d(0px, -1 | transform: translate3d(0px, -37.1p | 1971 |
+| article.slab.slab-cob | class | slab slab-cob | slab slab-cob in | 2987 |
+| article.fcard.in | class | fcard | fcard in | 4157 |
+| div.st.in | class | st | st in | 5537 |
+| b.num.in | class | num | num in | 5583 |
+| div.school-panel.in | class | school-panel | school-panel in | 6005 |
+| h2.h-xxl.m-split | class | h-xxl m-split | h-xxl m-split in | 6005 |
+| figure.vq | style | --x:4%;--y:5%;--w:280px;--rot: | --x: 4%; --y: 5%; --w: 280px; --ro | 6583 |
+| div.vq-in.in | class | vq-in | vq-in in | 6826 |
 
 سلوك التمرير: `auto`
 
@@ -444,10 +445,10 @@
 
 | العرض | عرض الجسم | خط الأساس | التنقل ظاهر | زر القائمة | الشبكات |
 | --- | --- | --- | --- | --- | --- |
-| 1440px | 1440 | 16px | نعم | لا | 274px، 246px، 246px، 246px |
-| 1024px | 1024 | 16px | نعم | لا | 274px، 246px، 246px، 246px |
-| 834px | 834 | 16px | نعم | لا | 274px، 246px، 246px، 246px |
-| 390px | 390 | 16px | لا | لا | 262px، 262px، 262px، 262px |
+| 1440px | 1440 | 17px | نعم | لا | 274px، 246px، 246px، 246px |
+| 1024px | 1024 | 17px | نعم | لا | 274px، 246px، 246px، 246px |
+| 834px | 834 | 17px | نعم | لا | 274px، 246px، 246px، 246px |
+| 390px | 390 | 17px | لا | لا | 262px، 262px، 262px، 262px |
 
 ## ٧. الوسائط
 
@@ -455,23 +456,23 @@
 
 ## ٨. المحتوى
 
-**العنوان الرئيسي:** Design the land.
-Deliver the garden.
+**العنوان الرئيسي:** DESIGN THE LAND.
+DELIVER THE GARDEN.
 
-**التنقل:** Plotline · Pricing · Download · Login · Open in browser · Start free
+**التنقل:** PLOTLINE · Pricing · Download · Login · Open in browser · Start free
 
 **الأقسام:**
 
-- Trusted by studios shaping real ground.
-- Made by landscape architects, drawn in Plotline.
-- A complete toolbox for outdoor design
-- More to build with
-- Field School
-- Hear it from our users
-- Grow with the Plotline community
-- Plotline for Desktop
+- TRUSTED BY STUDIOS SHAPING REAL GROUND.
+- MADE BY LANDSCAPE ARCHITECTS, DRAWN IN PLOTLINE.
+- A COMPLETE TOOLBOX FOR OUTDOOR DESIGN
+- MORE TO BUILD WITH
+- FIELD SCHOOL
+- HEAR IT FROM OUR USERS
+- GROW WITH THE PLOTLINE COMMUNITY
+- PLOTLINE FOR DESKTOP
 
-**أزرار الدعوة:** Product · Resources · Company · Start planting free · Book a walkthrough · Survey · Plant · Visualize · Present · Explore all projects · Explore all features · Start learning · Download for Windows · Download for macOS
+**أزرار الدعوة:** Product · Resources · Company · START PLANTING FREE · BOOK A WALKTHROUGH · Survey · Plant · Visualize · Present · EXPLORE ALL PROJECTS · EXPLORE ALL FEATURES · START LEARNING · DOWNLOAD FOR WINDOWS · DOWNLOAD FOR MACOS
 
 عدد الكلمات في الصفحة: 1063
 
@@ -491,4 +492,4 @@ Deliver the garden.
 
 ## ١٠. خلاصة البناء
 
-لإعادة إنتاج هذا الموقع ابدأ من: خلفية `#f7f7f3` ونص `#0a0c1c`، خط `Instrument Sans`، حاوية بعرض 340px، حواف `14px`، فجوة `9px`، ونقاط كسر عند 1099px، 809px. الحركة الغالبة هي m-run.
+لإعادة إنتاج هذا الموقع ابدأ من: خلفية `#f7f7f3` ونص `#0a0c1c`، خط `Barlow`، حاوية بعرض 340px، حواف `14px`، فجوة `9px`، ونقاط كسر عند 1099px، 809px. الحركة الغالبة هي m-run.

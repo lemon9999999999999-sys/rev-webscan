@@ -1,7 +1,7 @@
 {
  "url": "https://lemon9999999999999-sys.github.io/plotline/",
- "scannedAt": "2026-12-11 19:13",
- "loadSeconds": 3.1,
+ "scannedAt": "2026-12-11 19:38",
+ "loadSeconds": 3.8,
  "meta": {
   "url": "https://lemon9999999999999-sys.github.io/plotline/",
   "title": "Plotline — landscape design software, all in one plot",
@@ -34,7 +34,7 @@
    "maxW": "none",
    "grid": "",
    "flex": "row / center / normal / gap normal",
-   "text": "Plotline Product Resources Company Pricing Download Login Open in browser Start free",
+   "text": "PLOTLINE Product Resources Company Pricing Download Login Open in browser Start free",
    "depth": 0,
    "children": 1
   },
@@ -54,7 +54,7 @@
    "maxW": "none",
    "grid": "",
    "flex": "row / normal / center / gap 4px",
-   "text": "Plotline Product Resources Company Pricing Download Login Open in browser Start free",
+   "text": "PLOTLINE Product Resources Company Pricing Download Login Open in browser Start free",
    "depth": 1,
    "children": 3
   },
@@ -63,7 +63,7 @@
    "id": "main",
    "cls": "",
    "role": "",
-   "h": 10691,
+   "h": 10838,
    "w": 1440,
    "top": 0,
    "display": "block",
@@ -74,7 +74,7 @@
    "maxW": "none",
    "grid": "",
    "flex": "",
-   "text": "NEW · AI PLANTING ASSISTANT IS LIVE Design the land. Deliver the garden. From first site survey to the client ",
+   "text": "NEW · AI PLANTING ASSISTANT IS LIVE DESIGN THE LAND. DELIVER THE GARDEN. From first site survey to the client ",
    "depth": 0,
    "children": 10
   },
@@ -83,7 +83,7 @@
    "id": "top",
    "cls": "hero",
    "role": "",
-   "h": 1238,
+   "h": 1261,
    "w": 1440,
    "top": 0,
    "display": "block",
@@ -94,7 +94,7 @@
    "maxW": "none",
    "grid": "",
    "flex": "",
-   "text": "NEW · AI PLANTING ASSISTANT IS LIVE Design the land. Deliver the garden. From first site survey to the client ",
+   "text": "NEW · AI PLANTING ASSISTANT IS LIVE DESIGN THE LAND. DELIVER THE GARDEN. From first site survey to the client ",
    "depth": 1,
    "children": 3
   },
@@ -103,9 +103,9 @@
    "id": "",
    "cls": "trust",
    "role": "",
-   "h": 240,
+   "h": 259,
    "w": 1440,
-   "top": 1238,
+   "top": 1261,
    "display": "block",
    "position": "relative",
    "bg": "#ffffff",
@@ -114,7 +114,7 @@
    "maxW": "none",
    "grid": "",
    "flex": "",
-   "text": "Trusted by studios shaping real ground. Fieldwork & Co HOLM Verge Studio arbor/lane NORTHGATE Sedum BRAMBLE+WY",
+   "text": "TRUSTED BY STUDIOS SHAPING REAL GROUND. Fieldwork & Co HOLM Verge Studio arbor/lane NORTHGATE Sedum BRAMBLE+WY",
    "depth": 1,
    "children": 1
   },
@@ -123,9 +123,9 @@
    "id": "",
    "cls": "projects",
    "role": "",
-   "h": 935,
+   "h": 960,
    "w": 1440,
-   "top": 1478,
+   "top": 1520,
    "display": "block",
    "position": "relative",
    "bg": "#ffffff",
@@ -134,7 +134,7 @@
    "maxW": "none",
    "grid": "",
    "flex": "",
-   "text": "Made by landscape architects, drawn in Plotline. Real plans, sections and presentation sheets from people who ",
+   "text": "MADE BY LANDSCAPE ARCHITECTS, DRAWN IN PLOTLINE. Real plans, sections and presentation sheets from people who ",
    "depth": 1,
    "children": 2
   },
@@ -143,9 +143,9 @@
    "id": "product",
    "cls": "toolbox",
    "role": "",
-   "h": 1936,
+   "h": 1975,
    "w": 1440,
-   "top": 2413,
+   "top": 2479,
    "display": "block",
    "position": "relative",
    "bg": "#f7f7f3",
@@ -154,7 +154,7 @@
    "maxW": "none",
    "grid": "",
    "flex": "",
-   "text": "A complete toolbox for outdoor design Survey, planting, 3D, documentation and teamwork in one workflow. From s",
+   "text": "A COMPLETE TOOLBOX FOR OUTDOOR DESIGN Survey, planting, 3D, documentation and teamwork in one workflow. FROM S",
    "depth": 1,
    "children": 3
   },
@@ -163,9 +163,9 @@
    "id": "features",
    "cls": "features",
    "role": "",
-   "h": 1856,
+   "h": 1865,
    "w": 1440,
-   "top": 4349,
+   "top": 4455,
    "display": "block",
    "position": "relative",
    "bg": "#ffffff",
@@ -174,7 +174,7 @@
    "maxW": "none",
    "grid": "",
    "flex": "",
-   "text": "More to build with Drawing, planting, light, water and teamwork in one place. Planting palettes Pick a mood an",
+   "text": "MORE TO BUILD WITH Drawing, planting, light, water and teamwork in one place. PLANTING PALETTES Pick a mood an",
    "depth": 1,
    "children": 3
   },
@@ -183,9 +183,9 @@
    "id": "",
    "cls": "stats",
    "role": "",
-   "h": 326,
+   "h": 333,
    "w": 1440,
-   "top": 6205,
+   "top": 6320,
    "display": "block",
    "position": "relative",
    "bg": "#ffffff",
@@ -205,7 +205,7 @@
    "role": "",
    "h": 820,
    "w": 1440,
-   "top": 6532,
+   "top": 6653,
    "display": "block",
    "position": "relative",
    "bg": "#ffffff",
@@ -214,7 +214,7 @@
    "maxW": "none",
    "grid": "",
    "flex": "",
-   "text": "LESSON 04 · DRAWING A PLANTING PLAN · 06:42 New season · 12 lessons Field School 01 Reading a site 12 min 02 P",
+   "text": "LESSON 04 · DRAWING A PLANTING PLAN · 06:42 New season · 12 lessons FIELD SCHOOL 01 Reading a site 12 min 02 P",
    "depth": 1,
    "children": 1
   },
@@ -225,7 +225,7 @@
    "role": "",
    "h": 1050,
    "w": 1440,
-   "top": 7352,
+   "top": 7473,
    "display": "block",
    "position": "relative",
    "bg": "#ffffff",
@@ -243,9 +243,9 @@
    "id": "community",
    "cls": "community",
    "role": "",
-   "h": 1150,
+   "h": 1168,
    "w": 1440,
-   "top": 8402,
+   "top": 8523,
    "display": "block",
    "position": "relative",
    "bg": "#d8ff3d",
@@ -254,7 +254,7 @@
    "maxW": "none",
    "grid": "",
    "flex": "",
-   "text": "Grow with the Plotline community Plans to borrow, questions to ask, and people who have been there. Students F",
+   "text": "GROW WITH THE PLOTLINE COMMUNITY Plans to borrow, questions to ask, and people who have been there. STUDENTS F",
    "depth": 1,
    "children": 2
   },
@@ -263,9 +263,9 @@
    "id": "download",
    "cls": "desktop",
    "role": "",
-   "h": 1139,
+   "h": 1147,
    "w": 1440,
-   "top": 9552,
+   "top": 9691,
    "display": "block",
    "position": "relative",
    "bg": "#ffffff",
@@ -283,18 +283,18 @@
    "id": "",
    "cls": "foot",
    "role": "",
-   "h": 868,
+   "h": 861,
    "w": 1440,
-   "top": 10691,
+   "top": 10838,
    "display": "block",
    "position": "relative",
-   "bg": "#2a44ff",
+   "bg": "#ff5a1f",
    "bgImage": "",
    "pad": "56px 0px 0px",
    "maxW": "none",
    "grid": "",
    "flex": "",
-   "text": "Landscape design, all in one plot. Start planting free Book a walkthrough Plotline Features Pricing Roles Cust",
+   "text": "LANDSCAPE DESIGN, ALL IN ONE PLOT. START PLANTING FREE BOOK A WALKTHROUGH Plotline Features Pricing Roles Cust",
    "depth": 0,
    "children": 4
   },
@@ -303,9 +303,9 @@
    "id": "",
    "cls": "foot-panel",
    "role": "",
-   "h": 472,
+   "h": 465,
    "w": 1376,
-   "top": 10747,
+   "top": 10894,
    "display": "grid",
    "position": "relative",
    "bg": "#000000",
@@ -314,7 +314,7 @@
    "maxW": "none",
    "grid": "520px 728px",
    "flex": "",
-   "text": "Landscape design, all in one plot. Start planting free Book a walkthrough Plotline Features Pricing Roles Cust",
+   "text": "LANDSCAPE DESIGN, ALL IN ONE PLOT. START PLANTING FREE BOOK A WALKTHROUGH Plotline Features Pricing Roles Cust",
    "depth": 1,
    "children": 3
   },
@@ -325,7 +325,7 @@
    "role": "",
    "h": 340,
    "w": 1440,
-   "top": 11219,
+   "top": 11359,
    "display": "grid",
    "position": "relative",
    "bg": "",
@@ -344,7 +344,7 @@
    "cls": "cookie",
    "role": "dialog",
    "h": 64,
-   "w": 572,
+   "w": 545,
    "top": 812,
    "display": "flex",
    "position": "fixed",
@@ -364,7 +364,7 @@
    "cls": "btn-c",
    "role": "",
    "h": 40,
-   "w": 82,
+   "w": 77,
    "top": 824,
    "display": "block",
    "position": "static",
@@ -384,7 +384,7 @@
    "cls": "btn-c k",
    "role": "",
    "h": 40,
-   "w": 79,
+   "w": 76,
    "top": 824,
    "display": "block",
    "position": "static",
@@ -426,11 +426,15 @@
     "n": 19
    },
    {
-    "v": "#2a44ff",
-    "n": 14
+    "v": "#f7f7f3",
+    "n": 7
    },
    {
-    "v": "#f7f7f3",
+    "v": "#ff5a1f",
+    "n": 7
+   },
+   {
+    "v": "#d93f00",
     "n": 7
    },
    {
@@ -540,8 +544,12 @@
   ],
   "fontFamilies": [
    {
-    "v": "Instrument Sans",
-    "n": 469
+    "v": "Barlow",
+    "n": 372
+   },
+   {
+    "v": "Barlow Condensed",
+    "n": 97
    },
    {
     "v": "Geist Mono",
@@ -554,16 +562,20 @@
   ],
   "fontSizes": [
    {
-    "v": "16px",
-    "n": 171
+    "v": "17px",
+    "n": 136
    },
    {
     "v": "13px",
     "n": 72
    },
    {
-    "v": "48px",
+    "v": "60.48px",
     "n": 64
+   },
+   {
+    "v": "16px",
+    "n": 50
    },
    {
     "v": "14px",
@@ -574,16 +586,16 @@
     "n": 26
    },
    {
-    "v": "17px",
-    "n": 20
-   },
-   {
     "v": "13.5px",
     "n": 16
    },
    {
     "v": "15px",
     "n": 14
+   },
+   {
+    "v": "20px",
+    "n": 13
    },
    {
     "v": "11px",
@@ -598,24 +610,20 @@
     "n": 10
    },
    {
-    "v": "24px",
-    "n": 9
-   },
-   {
-    "v": "20px",
-    "n": 8
-   },
-   {
-    "v": "87.84px",
-    "n": 7
-   },
-   {
-    "v": "26px",
+    "v": "106.56px",
     "n": 7
    },
    {
     "v": "14.5px",
     "n": 7
+   },
+   {
+    "v": "30px",
+    "n": 6
+   },
+   {
+    "v": "10px",
+    "n": 5
    }
   ],
   "fontWeights": [
@@ -624,59 +632,59 @@
     "n": 284
    },
    {
-    "v": "700",
-    "n": 100
+    "v": "800",
+    "n": 90
    },
    {
     "v": "500",
-    "n": 74
+    "n": 67
    },
    {
     "v": "600",
     "n": 46
+   },
+   {
+    "v": "700",
+    "n": 17
    }
   ],
   "lineHeights": [
    {
-    "v": "23.2px",
-    "n": 168
+    "v": "23.8px",
+    "n": 129
    },
    {
-    "v": "18.85px",
+    "v": "18.2px",
     "n": 72
    },
    {
-    "v": "48px",
+    "v": "56.8512px",
     "n": 64
    },
    {
-    "v": "20.3px",
-    "n": 29
+    "v": "22.4px",
+    "n": 41
    },
    {
-    "v": "31.9px",
+    "v": "19.6px",
     "n": 26
    },
    {
-    "v": "19.575px",
+    "v": "30.8px",
+    "n": 26
+   },
+   {
+    "v": "18.9px",
     "n": 16
    },
    {
-    "v": "21.75px",
+    "v": "21px",
     "n": 14
-   },
-   {
-    "v": "24.65px",
-    "n": 13
    }
   ],
   "letterSpacing": [
    {
-    "v": "-0.96px",
-    "n": 64
-   },
-   {
-    "v": "-2.6352px",
+    "v": "-0.5328px",
     "n": 7
    },
    {
@@ -684,16 +692,20 @@
     "n": 7
    },
    {
-    "v": "-0.24px",
-    "n": 6
-   },
-   {
-    "v": "-0.085px",
+    "v": "0.6px",
     "n": 5
    },
    {
-    "v": "-0.72px",
+    "v": "0.8px",
     "n": 5
+   },
+   {
+    "v": "-0.4752px",
+    "n": 5
+   },
+   {
+    "v": "-0.44px",
+    "n": 4
    }
   ],
   "radius": [
@@ -748,11 +760,11 @@
     "n": 2
    },
    {
-    "v": "rgba(42, 68, 255, 0.15) 0px 0px 0px 4.68892px",
+    "v": "rgba(255, 90, 31, 0.13) 0px 0px 0px 5.10178px",
     "n": 1
    },
    {
-    "v": "rgba(42, 68, 255, 0.55) 0px 50px 100px -40px",
+    "v": "rgba(255, 90, 31, 0.55) 0px 50px 100px -40px",
     "n": 1
    },
    {
@@ -866,16 +878,16 @@
   ],
   "bodyBg": "#f7f7f3",
   "bodyColor": "#0a0c1c",
-  "bodyFont": "\"Instrument Sans\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
+  "bodyFont": "Barlow, \"Helvetica Neue\", Arial, system-ui, sans-serif",
   "scrollBehavior": "auto",
-  "pageHeight": 11559
+  "pageHeight": 11699
  },
  "cssVars": {
   "--p": "0",
   "--ease": "cubic-bezier(.21, .88, .38, 1)",
   "--ink": "#0a0c1c",
-  "--cob": "#2a44ff",
-  "--cob-d": "#1c2fd1",
+  "--cob": "#ff5a1f",
+  "--cob-d": "#d93f00",
   "--lime": "#d8ff3d",
   "--paper": "#f7f7f3",
   "--stone": "#eeeee9",
@@ -883,7 +895,8 @@
   "--mute": "#6e717a",
   "--line": "rgba(10, 12, 28, .1)",
   "--ease2": "cubic-bezier(.16, 1, .3, 1)",
-  "--sans": "\"Instrument Sans\", \"Helvetica Neue\", Arial, system-ui, sans-",
+  "--sans": "\"Barlow\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
+  "--display": "\"Barlow Condensed\", \"Arial Narrow\", Impact, sans-serif",
   "--mono": "\"Geist Mono\", ui-monospace, \"SFMono-Regular\", Menlo, monospa",
   "--r-card": "32px",
   "--sh": "0 4px 24px rgba(10, 12, 28, .08)"
@@ -933,35 +946,35 @@
     "pad": "0px 12px",
     "font": "15px/500",
     "shadow": "بلا",
-    "size": "97×41",
+    "size": "92×41",
     "transition": "background-color 0.25s",
     "cursor": "default",
     "display": "inline-flex"
    },
    {
-    "text": "Start planting free",
-    "bg": "#2a44ff",
+    "text": "START PLANTING FREE",
+    "bg": "#d93f00",
     "color": "#ffffff",
     "border": "بلا",
     "radius": "12px",
     "pad": "0px 22px",
-    "font": "17px/500",
+    "font": "20px/700",
     "shadow": "بلا",
-    "size": "186×48",
+    "size": "211×48",
     "transition": "background-color 0.3s cubic-bezier(0.21, 0.88, 0.38, 1), color 0.3s, transform 0.45s cubic",
     "cursor": "pointer",
     "display": "flex"
    },
    {
-    "text": "Book a walkthrough",
+    "text": "BOOK A WALKTHROUGH",
     "bg": "#eeeee9",
     "color": "#0a0c1c",
     "border": "بلا",
     "radius": "12px",
     "pad": "0px 22px",
-    "font": "17px/500",
+    "font": "20px/700",
     "shadow": "بلا",
-    "size": "199×48",
+    "size": "212×48",
     "transition": "background-color 0.3s cubic-bezier(0.21, 0.88, 0.38, 1), color 0.3s, transform 0.45s cubic",
     "cursor": "pointer",
     "display": "flex"
@@ -975,7 +988,7 @@
     "pad": "0px 16px",
     "font": "14px/500",
     "shadow": "بلا",
-    "size": "99×38",
+    "size": "96×38",
     "transition": "color 0.42s cubic-bezier(0.21, 0.88, 0.38, 1)",
     "cursor": "pointer",
     "display": "flex"
@@ -989,63 +1002,63 @@
     "pad": "0px 16px",
     "font": "14px/500",
     "shadow": "بلا",
-    "size": "88×38",
+    "size": "86×38",
     "transition": "color 0.42s cubic-bezier(0.21, 0.88, 0.38, 1)",
     "cursor": "pointer",
     "display": "flex"
    },
    {
-    "text": "Start learning",
+    "text": "START LEARNING",
     "bg": "#0a0c1c",
     "color": "#d8ff3d",
     "border": "بلا",
     "radius": "12px",
     "pad": "0px 22px",
-    "font": "17px/500",
+    "font": "20px/700",
     "shadow": "بلا",
-    "size": "142×45",
+    "size": "159×45",
     "transition": "background-color 0.3s cubic-bezier(0.21, 0.88, 0.38, 1), color 0.3s, transform 0.45s cubic",
     "cursor": "pointer",
     "display": "flex"
    },
    {
-    "text": "Download for Windows",
+    "text": "DOWNLOAD FOR WINDOWS",
     "bg": "#0a0c1c",
     "color": "#ffffff",
     "border": "بلا",
     "radius": "12px",
     "pad": "0px 22px",
-    "font": "17px/500",
+    "font": "20px/700",
     "shadow": "بلا",
-    "size": "253×48",
+    "size": "263×48",
     "transition": "background-color 0.3s cubic-bezier(0.21, 0.88, 0.38, 1), color 0.3s, transform 0.45s cubic",
     "cursor": "pointer",
     "display": "flex"
    },
    {
-    "text": "Start planting free",
+    "text": "START PLANTING FREE",
     "bg": "#ffffff",
     "color": "#0a0c1c",
     "border": "بلا",
     "radius": "12px",
     "pad": "0px 16px",
-    "font": "15px/500",
+    "font": "15px/700",
     "shadow": "بلا",
-    "size": "158×40",
+    "size": "157×40",
     "transition": "background-color 0.3s cubic-bezier(0.21, 0.88, 0.38, 1), color 0.3s, transform 0.45s cubic",
     "cursor": "pointer",
     "display": "flex"
    },
    {
-    "text": "Book a walkthrough",
+    "text": "BOOK A WALKTHROUGH",
     "bg": "#2a2c38",
     "color": "#ffffff",
     "border": "بلا",
     "radius": "12px",
     "pad": "0px 16px",
-    "font": "15px/500",
+    "font": "15px/700",
     "shadow": "بلا",
-    "size": "169×40",
+    "size": "158×40",
     "transition": "background-color 0.3s cubic-bezier(0.21, 0.88, 0.38, 1), color 0.3s, transform 0.45s cubic",
     "cursor": "pointer",
     "display": "flex"
@@ -1059,7 +1072,7 @@
     "pad": "0px 16px",
     "font": "14px/500",
     "shadow": "بلا",
-    "size": "82×40",
+    "size": "77×40",
     "transition": "background-color 0.25s",
     "cursor": "pointer",
     "display": "block"
@@ -1067,15 +1080,15 @@
   ],
   "links": [
    {
-    "text": "Plotline",
+    "text": "PLOTLINE",
     "bg": "",
     "color": "#0a0c1c",
     "border": "بلا",
     "radius": "0px",
     "pad": "0px",
-    "font": "16px/400",
+    "font": "17px/400",
     "shadow": "بلا",
-    "size": "105×30",
+    "size": "127×35",
     "transition": "all",
     "cursor": "pointer",
     "display": "flex"
@@ -1089,7 +1102,7 @@
     "pad": "0px 12px",
     "font": "15px/500",
     "shadow": "بلا",
-    "size": "73×41",
+    "size": "70×41",
     "transition": "background-color 0.25s",
     "cursor": "pointer",
     "display": "flex"
@@ -1103,7 +1116,7 @@
     "pad": "0px 16px",
     "font": "15px/500",
     "shadow": "بلا",
-    "size": "170×41",
+    "size": "161×41",
     "transition": "background-color 0.3s, color 0.3s, transform 0.45s cubic-bezier(0.21, 0.88, 0.38, 1)",
     "cursor": "pointer",
     "display": "flex"
@@ -1117,7 +1130,7 @@
     "pad": "0px 16px",
     "font": "15px/500",
     "shadow": "بلا",
-    "size": "98×41",
+    "size": "95×41",
     "transition": "background-color 0.3s, color 0.3s, transform 0.45s cubic-bezier(0.21, 0.88, 0.38, 1)",
     "cursor": "pointer",
     "display": "flex"
@@ -1132,23 +1145,23 @@
     "border": "بلا",
     "radius": "0px",
     "pad": "0px",
-    "font": "16px/400",
+    "font": "17px/400",
     "shadow": "بلا",
-    "size": "340×297",
+    "size": "340×295",
     "transition": "all",
     "cursor": "auto",
     "display": "block"
    },
    {
-    "text": "From survey to site model. Turn contours i",
+    "text": "FROM SURVEY TO SITE MODEL. Turn contours i",
     "bg": "#d8ff3d",
     "color": "#0a0c1c",
     "border": "بلا",
     "radius": "28px",
     "pad": "44px 40px 36px",
-    "font": "16px/400",
+    "font": "17px/400",
     "shadow": "بلا",
-    "size": "551×604",
+    "size": "551×626",
     "transition": "all",
     "cursor": "auto",
     "display": "flex"
@@ -1160,9 +1173,9 @@
     "border": "بلا",
     "radius": "28px",
     "pad": "0px",
-    "font": "16px/400",
+    "font": "17px/400",
     "shadow": "بلا",
-    "size": "771×604",
+    "size": "771×626",
     "transition": "all",
     "cursor": "auto",
     "display": "block"
@@ -1174,7 +1187,7 @@
     "border": "بلا",
     "radius": "28px",
     "pad": "0px",
-    "font": "16px/400",
+    "font": "17px/400",
     "shadow": "بلا",
     "size": "771×604",
     "transition": "all",
@@ -1182,13 +1195,13 @@
     "display": "block"
    },
    {
-    "text": "Describe a change. Watch it happen. Sketch",
+    "text": "DESCRIBE A CHANGE. WATCH IT HAPPEN. Sketch",
     "bg": "#0a0c1c",
     "color": "#ffffff",
     "border": "بلا",
     "radius": "28px",
     "pad": "44px 40px 36px",
-    "font": "16px/400",
+    "font": "17px/400",
     "shadow": "بلا",
     "size": "551×604",
     "transition": "all",
@@ -1196,13 +1209,13 @@
     "display": "flex"
    },
    {
-    "text": "Field School 01 Reading a site 12 min 02 P",
+    "text": "FIELD SCHOOL 01 Reading a site 12 min 02 P",
     "bg": "#d8ff3d",
     "color": "#0a0c1c",
     "border": "بلا",
     "radius": "0px",
     "pad": "32px",
-    "font": "16px/400",
+    "font": "17px/400",
     "shadow": "بلا",
     "size": "515×560",
     "transition": "all",
@@ -1216,9 +1229,9 @@
     "border": "بلا",
     "radius": "22px",
     "pad": "22px 22px 20px",
-    "font": "16px/400",
+    "font": "17px/400",
     "shadow": "rgba(10, 12, 28, 0.08) 0px 4px 24px 0px, rgba(10, 12, 28, 0.1) 0px 0px",
-    "size": "289×202",
+    "size": "289×201",
     "transition": "transform 0.6s cubic-bezier(0.21, 0.88, 0.38, 1), box-shadow 0.6s",
     "cursor": "auto",
     "display": "block"
@@ -1230,9 +1243,9 @@
     "border": "بلا",
     "radius": "22px",
     "pad": "22px 22px 20px",
-    "font": "16px/400",
+    "font": "17px/400",
     "shadow": "rgba(10, 12, 28, 0.08) 0px 4px 24px 0px, rgba(10, 12, 28, 0.1) 0px 0px",
-    "size": "256×174",
+    "size": "256×172",
     "transition": "transform 0.6s cubic-bezier(0.21, 0.88, 0.38, 1), box-shadow 0.6s",
     "cursor": "auto",
     "display": "block"
@@ -1241,157 +1254,157 @@
   "headings": [
    {
     "tag": "h1",
-    "text": "Design the land. Deliver the garden.",
-    "size": "87.84px",
-    "weight": "700",
+    "text": "DESIGN THE LAND. DELIVER THE GARDEN.",
+    "size": "106.56px",
+    "weight": "800",
     "color": "#0a0c1c",
-    "family": "Instrument Sans",
-    "lh": "85.2048px",
-    "spacing": "-2.6352px",
-    "transform": "none"
+    "family": "Barlow Condensed",
+    "lh": "95.904px",
+    "spacing": "-0.5328px",
+    "transform": "uppercase"
    },
    {
     "tag": "h2",
-    "text": "Trusted by studios shaping real ground.",
-    "size": "36px",
-    "weight": "700",
+    "text": "TRUSTED BY STUDIOS SHAPING REAL GROUND.",
+    "size": "44px",
+    "weight": "800",
     "color": "#0a0c1c",
-    "family": "Instrument Sans",
-    "lh": "36px",
-    "spacing": "-0.72px",
-    "transform": "none"
+    "family": "Barlow Condensed",
+    "lh": "42.24px",
+    "spacing": "normal",
+    "transform": "uppercase"
    },
    {
     "tag": "h2",
-    "text": "Made by landscape architects, drawn in Plotline.",
-    "size": "48px",
-    "weight": "700",
+    "text": "MADE BY LANDSCAPE ARCHITECTS, DRAWN IN PLOTLINE.",
+    "size": "60.48px",
+    "weight": "800",
     "color": "#0a0c1c",
-    "family": "Instrument Sans",
-    "lh": "48px",
-    "spacing": "-0.96px",
-    "transform": "none"
+    "family": "Barlow Condensed",
+    "lh": "56.8512px",
+    "spacing": "normal",
+    "transform": "uppercase"
    },
    {
     "tag": "h2",
-    "text": "A complete toolbox for outdoor design",
-    "size": "48px",
-    "weight": "700",
+    "text": "A COMPLETE TOOLBOX FOR OUTDOOR DESIGN",
+    "size": "60.48px",
+    "weight": "800",
     "color": "#0a0c1c",
-    "family": "Instrument Sans",
-    "lh": "48px",
-    "spacing": "-0.96px",
-    "transform": "none"
+    "family": "Barlow Condensed",
+    "lh": "56.8512px",
+    "spacing": "normal",
+    "transform": "uppercase"
    },
    {
     "tag": "h3",
-    "text": "From survey to site model.",
-    "size": "36px",
-    "weight": "700",
+    "text": "FROM SURVEY TO SITE MODEL.",
+    "size": "46px",
+    "weight": "800",
     "color": "#0a0c1c",
-    "family": "Instrument Sans",
-    "lh": "36.72px",
-    "spacing": "-0.72px",
-    "transform": "none"
+    "family": "Barlow Condensed",
+    "lh": "44.16px",
+    "spacing": "normal",
+    "transform": "uppercase"
    },
    {
     "tag": "h3",
-    "text": "Describe a change. Watch it happen.",
-    "size": "36px",
-    "weight": "700",
+    "text": "DESCRIBE A CHANGE. WATCH IT HAPPEN.",
+    "size": "46px",
+    "weight": "800",
     "color": "#ffffff",
-    "family": "Instrument Sans",
-    "lh": "36.72px",
-    "spacing": "-0.72px",
-    "transform": "none"
+    "family": "Barlow Condensed",
+    "lh": "44.16px",
+    "spacing": "normal",
+    "transform": "uppercase"
    },
    {
     "tag": "h2",
-    "text": "More to build with",
-    "size": "48px",
-    "weight": "700",
+    "text": "MORE TO BUILD WITH",
+    "size": "60.48px",
+    "weight": "800",
     "color": "#0a0c1c",
-    "family": "Instrument Sans",
-    "lh": "48px",
-    "spacing": "-0.96px",
-    "transform": "none"
+    "family": "Barlow Condensed",
+    "lh": "56.8512px",
+    "spacing": "normal",
+    "transform": "uppercase"
    },
    {
     "tag": "h3",
-    "text": "Planting palettes",
-    "size": "24px",
-    "weight": "700",
+    "text": "PLANTING PALETTES",
+    "size": "30px",
+    "weight": "800",
     "color": "#0a0c1c",
-    "family": "Instrument Sans",
-    "lh": "26.4px",
-    "spacing": "-0.24px",
-    "transform": "none"
+    "family": "Barlow Condensed",
+    "lh": "30px",
+    "spacing": "normal",
+    "transform": "uppercase"
    },
    {
     "tag": "h3",
-    "text": "Terraces & sections",
-    "size": "24px",
-    "weight": "700",
+    "text": "TERRACES & SECTIONS",
+    "size": "30px",
+    "weight": "800",
     "color": "#0a0c1c",
-    "family": "Instrument Sans",
-    "lh": "26.4px",
-    "spacing": "-0.24px",
-    "transform": "none"
+    "family": "Barlow Condensed",
+    "lh": "30px",
+    "spacing": "normal",
+    "transform": "uppercase"
    },
    {
     "tag": "h3",
-    "text": "Irrigation layout",
-    "size": "24px",
-    "weight": "700",
+    "text": "IRRIGATION LAYOUT",
+    "size": "30px",
+    "weight": "800",
     "color": "#0a0c1c",
-    "family": "Instrument Sans",
-    "lh": "26.4px",
-    "spacing": "-0.24px",
-    "transform": "none"
+    "family": "Barlow Condensed",
+    "lh": "30px",
+    "spacing": "normal",
+    "transform": "uppercase"
    },
    {
     "tag": "h3",
-    "text": "Plant library",
-    "size": "24px",
-    "weight": "700",
+    "text": "PLANT LIBRARY",
+    "size": "30px",
+    "weight": "800",
     "color": "#0a0c1c",
-    "family": "Instrument Sans",
-    "lh": "26.4px",
-    "spacing": "-0.24px",
-    "transform": "none"
+    "family": "Barlow Condensed",
+    "lh": "30px",
+    "spacing": "normal",
+    "transform": "uppercase"
    },
    {
     "tag": "h3",
-    "text": "Sun & shade studies",
-    "size": "24px",
-    "weight": "700",
+    "text": "SUN & SHADE STUDIES",
+    "size": "30px",
+    "weight": "800",
     "color": "#0a0c1c",
-    "family": "Instrument Sans",
-    "lh": "26.4px",
-    "spacing": "-0.24px",
-    "transform": "none"
+    "family": "Barlow Condensed",
+    "lh": "30px",
+    "spacing": "normal",
+    "transform": "uppercase"
    },
    {
     "tag": "h3",
-    "text": "Live co-editing",
-    "size": "24px",
-    "weight": "700",
+    "text": "LIVE CO-EDITING",
+    "size": "30px",
+    "weight": "800",
     "color": "#0a0c1c",
-    "family": "Instrument Sans",
-    "lh": "26.4px",
-    "spacing": "-0.24px",
-    "transform": "none"
+    "family": "Barlow Condensed",
+    "lh": "30px",
+    "spacing": "normal",
+    "transform": "uppercase"
    },
    {
     "tag": "h2",
-    "text": "Field School",
-    "size": "77.76px",
-    "weight": "700",
+    "text": "FIELD SCHOOL",
+    "size": "95.04px",
+    "weight": "800",
     "color": "#0a0c1c",
-    "family": "Instrument Sans",
-    "lh": "77.76px",
-    "spacing": "-3.1104px",
-    "transform": "none"
+    "family": "Barlow Condensed",
+    "lh": "87.4368px",
+    "spacing": "-0.4752px",
+    "transform": "uppercase"
    }
   ]
  },
@@ -1405,7 +1418,7 @@
   "border": "0px",
   "transition": "none",
   "items": [
-   "Plotline"
+   "PLOTLINE"
   ]
  },
  "media": {
@@ -1435,7 +1448,7 @@
    {
     "name": "pulse",
     "steps": [
-     "50% { box-shadow: rgba(42, 68, 255, 0) 0px 0px 0px 8px }"
+     "50% { box-shadow: rgba(255, 90, 31, 0) 0px 0px 0px 8px }"
     ]
    },
    {
@@ -1557,7 +1570,7 @@
    ".mq-row, .m-mq-row  →  auto ease 0s 1 normal none running none",
    ".m-mq-row  →  display: flex; flex: 0 0 auto; align-items: center; animation: m-run 26s linear infinite;",
    "/* ── طبقة الحُبيبات ─────────────────────────────────────────── */ .m-grain  →  position: fixed; inset: -60%; pointer-events: none; z-index: 60; opacity: .055; background-image: url(\"data:image/svg+xm",
-   ".eyebrow .dot  →  width: 8px; height: 8px; border-radius: 50%; background: var(--cob); box-shadow: 0 0 0 4px rgba(42, 68, 255, .18); anima",
+   ".eyebrow .dot  →  width: 8px; height: 8px; border-radius: 50%; background: var(--cob); box-shadow: 0 0 0 4px rgba(255, 90, 31, .18); anima",
    ".rtr-go .rtr-w  →  animation: rtr-move .9s var(--ease) var(--rtr-d, 0s) both, rtr-fade .6s var(--ease) var(--rtr-d, 0s) both, rtr-tint .6s ",
    ".rtr-go .rtr-after  →  animation: rtr-after .9s cubic-bezier(.21, .88, .22, .98) var(--ad, 0s) both;",
    ".hs.on .tr, .in .tr  →  animation: pop .8s var(--ease2) both;",
@@ -1578,7 +1591,7 @@
    ".ul:hover { background-size: 100% 1px }",
    ".zoom:hover > img, .zoom:hover > video { transform: scale(1.07) }",
    ":focus-visible { outline-color: ; outline-style: ; outline-width: ; outline-offset: 3px }",
-   ".btn-cob:hover { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }",
+   ".btn-cob:hover { background-image: initial; background-position-x: initial; background-position-y: initial; background-size: initial; background-repeat: initial; background-attachment: in }",
    ".btn-soft:hover { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }",
    ".btn-ink:hover { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }",
    ".btn-dark:hover { background-image: initial; background-position-x: initial; background-position-y: initial; background-size: initial; background-repeat: initial; background-attachment: in }",
@@ -1614,7 +1627,7 @@
   "live": [
    {
     "el": "div.nav-in",
-    "text": "Plotline Product Resources Company",
+    "text": "PLOTLINE Product Resources Company",
     "animation": null,
     "transition": {
      "property": "background-color, box-shadow",
@@ -1846,7 +1859,7 @@
    },
    {
     "el": "span.rtr-w",
-    "text": "Design",
+    "text": "DESIGN",
     "animation": {
      "name": "rtr-move, rtr-fade, rtr-tint",
      "duration": "0.9s, 0.6s, 0.6s",
@@ -1866,7 +1879,7 @@
    },
    {
     "el": "span.rtr-w",
-    "text": "the",
+    "text": "THE",
     "animation": {
      "name": "rtr-move, rtr-fade, rtr-tint",
      "duration": "0.9s, 0.6s, 0.6s",
@@ -1886,7 +1899,7 @@
    },
    {
     "el": "span.rtr-w",
-    "text": "land.",
+    "text": "LAND.",
     "animation": {
      "name": "rtr-move, rtr-fade, rtr-tint",
      "duration": "0.9s, 0.6s, 0.6s",
@@ -1906,7 +1919,7 @@
    },
    {
     "el": "span.rtr-w",
-    "text": "Deliver",
+    "text": "DELIVER",
     "animation": {
      "name": "rtr-move, rtr-fade, rtr-tint",
      "duration": "0.9s, 0.6s, 0.6s",
@@ -1926,7 +1939,7 @@
    },
    {
     "el": "span.rtr-w",
-    "text": "the",
+    "text": "THE",
     "animation": {
      "name": "rtr-move, rtr-fade, rtr-tint",
      "duration": "0.9s, 0.6s, 0.6s",
@@ -1946,7 +1959,7 @@
    },
    {
     "el": "span.rtr-w",
-    "text": "garden.",
+    "text": "GARDEN.",
     "animation": {
      "name": "rtr-move, rtr-fade, rtr-tint",
      "duration": "0.9s, 0.6s, 0.6s",
@@ -1986,7 +1999,7 @@
    },
    {
     "el": "div.cta.rtr-after",
-    "text": "Start planting free Book a walkthr",
+    "text": "START PLANTING FREE BOOK A WALKTHR",
     "animation": {
      "name": "rtr-after",
      "duration": "0.9s",
@@ -2006,7 +2019,7 @@
    },
    {
     "el": "a.btn.btn-cob",
-    "text": "Start planting free",
+    "text": "START PLANTING FREE",
     "animation": null,
     "transition": {
      "property": "background-color, color, transform",
@@ -2022,7 +2035,7 @@
    },
    {
     "el": "a.btn.btn-soft",
-    "text": "Book a walkthrough",
+    "text": "BOOK A WALKTHROUGH",
     "animation": null,
     "transition": {
      "property": "background-color, color, transform",
@@ -2555,8 +2568,8 @@
     "selector": ".btn",
     "changes": {
      "bg": [
-      "rgb(42, 68, 255)",
-      "rgb(28, 47, 209)"
+      "rgb(217, 63, 0)",
+      "rgb(184, 51, 0)"
      ],
      "transform": [
       "none",
@@ -2568,8 +2581,8 @@
     "selector": "a[class*=btn]",
     "changes": {
      "bg": [
-      "rgb(42, 68, 255)",
-      "rgb(28, 47, 209)"
+      "rgb(217, 63, 0)",
+      "rgb(184, 51, 0)"
      ],
      "transform": [
       "none",
@@ -2584,119 +2597,119 @@
     "attr": "class",
     "from": "trust-box",
     "to": "trust-box in",
-    "y": 565
+    "y": 588
    },
    {
     "el": "h2.h-l.m-split",
     "attr": "class",
     "from": "h-l m-split",
     "to": "h-l m-split in",
-    "y": 814
-   },
-   {
-    "el": "p.sub.sub-s",
-    "attr": "class",
-    "from": "sub sub-s",
-    "to": "sub sub-s in",
-    "y": 977
-   },
-   {
-    "el": "a.btn.btn-ink",
-    "attr": "class",
-    "from": "btn btn-ink",
-    "to": "btn btn-ink in",
-    "y": 1066
+    "y": 885
    },
    {
     "el": "button.tab",
     "attr": "class",
     "from": "tab on",
     "to": "tab",
-    "y": 1081
+    "y": 995
    },
    {
     "el": "button.tab.on",
     "attr": "class",
     "from": "tab",
     "to": "tab on",
-    "y": 1081
+    "y": 995
    },
    {
     "el": "svg",
     "attr": "class",
     "from": "hs on",
     "to": "",
-    "y": 1081
+    "y": 995
    },
    {
     "el": "span.tab-ind",
     "attr": "style",
-    "from": "width: 88px; transform: translateX(107px);",
-    "to": "width: 112px; transform: translateX(197px);",
-    "y": 1095
+    "from": "width: 86px; transform: translateX(104px);",
+    "to": "width: 108px; transform: translateX(191px);",
+    "y": 1021
+   },
+   {
+    "el": "p.sub.sub-s",
+    "attr": "class",
+    "from": "sub sub-s",
+    "to": "sub sub-s in",
+    "y": 1044
+   },
+   {
+    "el": "a.btn.btn-ink",
+    "attr": "class",
+    "from": "btn btn-ink",
+    "to": "btn btn-ink in",
+    "y": 1122
    },
    {
     "el": "div.iso",
     "attr": "style",
     "from": "transform: translate3d(0px, -1.9px, 0px);",
-    "to": "transform: translate3d(0px, -36.7px, 0px);",
-    "y": 1885
+    "to": "transform: translate3d(0px, -37.1px, 0px);",
+    "y": 1971
    },
    {
     "el": "article.slab.slab-cob",
     "attr": "class",
     "from": "slab slab-cob",
     "to": "slab slab-cob in",
-    "y": 2957
+    "y": 2987
    },
    {
     "el": "article.fcard.in",
     "attr": "class",
     "from": "fcard",
     "to": "fcard in",
-    "y": 4003
+    "y": 4157
    },
    {
     "el": "div.st.in",
     "attr": "class",
     "from": "st",
     "to": "st in",
-    "y": 5420
+    "y": 5537
    },
    {
     "el": "b.num.in",
     "attr": "class",
     "from": "num",
     "to": "num in",
-    "y": 5475
+    "y": 5583
    },
    {
     "el": "div.school-panel.in",
     "attr": "class",
     "from": "school-panel",
     "to": "school-panel in",
-    "y": 5830
+    "y": 6005
    },
    {
     "el": "h2.h-xxl.m-split",
     "attr": "class",
     "from": "h-xxl m-split",
     "to": "h-xxl m-split in",
-    "y": 5871
+    "y": 6005
    },
    {
     "el": "figure.vq",
     "attr": "style",
-    "from": "--x:62%;--y:2%;--w:250px;--rot:2deg",
-    "to": "--x: 62%; --y: 2%; --w: 250px; --rot: 2deg; transform: translate3d(0px",
-    "y": 6425
+    "from": "--x:4%;--y:5%;--w:280px;--rot:-3deg",
+    "to": "--x: 4%; --y: 5%; --w: 280px; --rot: -3deg; transform: translate3d(0px",
+    "y": 6583
    },
    {
     "el": "div.vq-in.in",
     "attr": "class",
     "from": "vq-in",
     "to": "vq-in in",
-    "y": 6676
+    "y": 6826
    }
   ],
   "headerAfterScroll": {
@@ -2727,7 +2740,7 @@
     "bodyWidth": 1440,
     "navVisible": true,
     "burger": false,
-    "fontBase": "16px"
+    "fontBase": "17px"
    },
    "1024": {
     "grids": [
@@ -2739,7 +2752,7 @@
     "bodyWidth": 1024,
     "navVisible": true,
     "burger": false,
-    "fontBase": "16px"
+    "fontBase": "17px"
    },
    "834": {
     "grids": [
@@ -2751,7 +2764,7 @@
     "bodyWidth": 834,
     "navVisible": true,
     "burger": false,
-    "fontBase": "16px"
+    "fontBase": "17px"
    },
    "390": {
     "grids": [
@@ -2763,7 +2776,7 @@
     "bodyWidth": 390,
     "navVisible": false,
     "burger": false,
-    "fontBase": "16px"
+    "fontBase": "17px"
    }
   }
  },
@@ -2779,7 +2792,7 @@
    "https://lemon9999999999999-sys.github.io/plotline/assets/site.js"
   ],
   "stylesheets": [
-   "https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&display=swap",
+   "https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;1,700;1,800&family=Barlow:wght@400;500;600;700&family=Geist+Mono:wght@400;50",
    "https://lemon9999999999999-sys.github.io/plotline/assets/base.css",
    "https://lemon9999999999999-sys.github.io/plotline/assets/site.css"
   ],
@@ -2789,10 +2802,10 @@
  },
  "content": {
   "h1": [
-   "Design the land.\nDeliver the garden."
+   "DESIGN THE LAND.\nDELIVER THE GARDEN."
   ],
   "nav": [
-   "Plotline",
+   "PLOTLINE",
    "Pricing",
    "Download",
    "Login",
@@ -2803,36 +2816,36 @@
    "Product",
    "Resources",
    "Company",
-   "Start planting free",
-   "Book a walkthrough",
+   "START PLANTING FREE",
+   "BOOK A WALKTHROUGH",
    "Survey",
    "Plant",
    "Visualize",
    "Present",
-   "Explore all projects",
-   "Explore all features",
-   "Start learning",
-   "Download for Windows",
-   "Download for macOS"
+   "EXPLORE ALL PROJECTS",
+   "EXPLORE ALL FEATURES",
+   "START LEARNING",
+   "DOWNLOAD FOR WINDOWS",
+   "DOWNLOAD FOR MACOS"
   ],
   "sections": [
-   "Trusted by studios shaping real ground.",
-   "Made by landscape architects, drawn in Plotline.",
-   "A complete toolbox for outdoor design",
-   "More to build with",
-   "Field School",
-   "Hear it from our users",
-   "Grow with the Plotline community",
-   "Plotline for Desktop"
+   "TRUSTED BY STUDIOS SHAPING REAL GROUND.",
+   "MADE BY LANDSCAPE ARCHITECTS, DRAWN IN PLOTLINE.",
+   "A COMPLETE TOOLBOX FOR OUTDOOR DESIGN",
+   "MORE TO BUILD WITH",
+   "FIELD SCHOOL",
+   "HEAR IT FROM OUR USERS",
+   "GROW WITH THE PLOTLINE COMMUNITY",
+   "PLOTLINE FOR DESKTOP"
   ],
-  "footer": "Landscape design, all in one plot. Start planting free Book a walkthrough Plotline Features Pricing Roles Customers Changelog Resources Documentation Field School Plant library Community forum Blog Knowledge base Student signup Plotline API Company Team Manifesto Careers Press kit Socials Instagram YouTube TikTok Linke",
+  "footer": "LANDSCAPE DESIGN, ALL IN ONE PLOT. START PLANTING FREE BOOK A WALKTHROUGH Plotline Features Pricing Roles Customers Changelog Resources Documentation Field School Plant library Community forum Blog Knowledge base Student signup Plotline API Company Team Manifesto Careers Press kit Socials Instagram YouTube TikTok Linke",
   "wordCount": 1063
  },
  "requests": {
   "document": 1,
   "stylesheet": 3,
   "script": 2,
-  "font": 2
+  "font": 7
  },
  "consoleErrors": [],
  "screens": {
@@ -2843,6 +2856,6 @@
   "mobile_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_fold.png",
   "mobile_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_full.png"
  },
- "htmlBytes": 445913,
- "cssBytes": 50299
+ "htmlBytes": 445704,
+ "cssBytes": 53162
 }

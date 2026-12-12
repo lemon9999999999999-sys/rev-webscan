@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Jasminum",
+ "shots": [
+  "s0.jpg"
+ ],
+ "status": 200,
+ "title": "",
+ "text": "{\"type\":\"standard\",\"title\":\"Jasmine\",\"displaytitle\":\"<span lang=\\\"en\\\" dir=\\\"ltr\\\"><span class=\\\"mw-page-title-main\\\">Jasmine</span></span>\",\"namespace\":{\"id\":0,\"text\":\"\"},\"wikibase_item\":\"Q82014\",\"titles\":{\"canonical\":\"Jasmine\",\"normalized\":\"Jasmine\",\"display\":\"<span lang=\\\"en\\\" dir=\\\"ltr\\\"><span class=\\\"mw-page-title-main\\\">Jasmine</span></span>\"},\"pageid\":98585,\"thumbnail\":{\"source\":\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Common_Jasmine.jpg/330px-Common_Jasmine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail\",\"width\":330,\"height\":284},\"originalimage\":{\"source\":\"https://upload.wikimedia.org/wikipedia/commons/4/42/Common_Jasmine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\",\"width\":2747,\"height\":2365},\"lang\":\"en\",\"dir\":\"ltr\",\"revision\":\"1384972343\",\"tid\":\"8f4e7821-dd81-11f1-bb78-18c47ed1feca\",\"timestamp\":\"2026-11-11T03:39:55Z\",\"description\":\"Genus of flowering plants in the olive family\",\"description_source\":\"local\",\"content_urls\":{\"desktop\":{\"page\":\"https://en.wikipedia.org/wiki/Jasmine\",\"revisions\":\"https://en.wikipedia.org/wiki/Jasmine?action=history\",\"edit\":\"https://en.wikipedia.org/wiki/Jasmine?action=edit\",\"talk\":\"https://en.wikipedia.org/wiki/Talk:Jasmine\"},\"mobile\":{\"page\":\"https://en.wikipedia.org/wiki/Jasmine\",\"revisions\":\"https://en.wikipedia.org/wiki/Special:History/Jasmine\",\"edit\":\"https://en.wikipedia.org/wiki/Jasmine?action=edit\",\"talk\":\"https://en.wikipedia.org/wiki/Talk:Jasmine\"}},\"extract\":\"Jasmine is a genus of shrubs and vines in the olive family of Oleaceae. It contains around 200 species native to tropical and warm temperate regions of Asia, Africa, and Oceania. Jasmines are widely cultivated for the characteristic fragrance of their flowers.\",\"extract_html\":\"<p><b>Jasmine</b> is a genus of shrubs and vines in the olive family of Oleaceae. It contains around 200 species native to tropical and warm temperate regions of Asia, Africa, and Oceania. Jasmines are widely cultivated for the characteristic fragrance of their flowers.</p>\"}",
+ "chars": 2063,
+ "nodes": 7,
+ "height": 900,
+ "width": 1440,
+ "links": [],
+ "imgs": [],
+ "heads": [],
+ "brokenImg": 0,
+ "lang": "",
+ "desc": "",
+ "scrollStops": [
+  0
+ ],
+ "html": 2314,
+ "console": []
+}

@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Acer_palmatum",
+ "shots": [
+  "s0.jpg"
+ ],
+ "status": 200,
+ "title": "",
+ "text": "{\"type\":\"standard\",\"title\":\"Acer palmatum\",\"displaytitle\":\"<i>Acer palmatum</i>\",\"namespace\":{\"id\":0,\"text\":\"\"},\"wikibase_item\":\"Q269224\",\"titles\":{\"canonical\":\"Acer_palmatum\",\"normalized\":\"Acer palmatum\",\"display\":\"<i>Acer palmatum</i>\"},\"pageid\":30864270,\"thumbnail\":{\"source\":\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Acer_palmatum0.jpg/330px-Acer_palmatum0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail\",\"width\":330,\"height\":248},\"originalimage\":{\"source\":\"https://upload.wikimedia.org/wikipedia/commons/d/d6/Acer_palmatum0.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\",\"width\":640,\"height\":480},\"lang\":\"en\",\"dir\":\"ltr\",\"revision\":\"1390171274\",\"tid\":\"693dca14-f292-11f1-88fd-14cbfc3a830c\",\"timestamp\":\"2026-12-07T23:03:27Z\",\"description\":\"Species of maple\",\"description_source\":\"local\",\"content_urls\":{\"desktop\":{\"page\":\"https://en.wikipedia.org/wiki/Acer_palmatum\",\"revisions\":\"https://en.wikipedia.org/wiki/Acer_palmatum?action=history\",\"edit\":\"https://en.wikipedia.org/wiki/Acer_palmatum?action=edit\",\"talk\":\"https://en.wikipedia.org/wiki/Talk:Acer_palmatum\"},\"mobile\":{\"page\":\"https://en.wikipedia.org/wiki/Acer_palmatum\",\"revisions\":\"https://en.wikipedia.org/wiki/Special:History/Acer_palmatum\",\"edit\":\"https://en.wikipedia.org/wiki/Acer_palmatum?action=edit\",\"talk\":\"https://en.wikipedia.org/wiki/Talk:Acer_palmatum\"}},\"extract\":\"Acer palmatum, commonly known as Japanese maple, palmate maple, or smooth Japanese maple, is a species of woody plant native to Korea, Japan, China, eastern Mongolia, and far eastern Russia. Many different cultivars of this maple have been selected and they are grown worldwide for their large variety of attractive forms, leaf shapes, and spectacular colors.\",\"extract_html\":\"<p><i><b>Acer palmatum</b></i>, commonly known as <b>Japanese maple</b>, <b>palmate maple</b>, or <b>smooth Japanese maple</b>, is a species of woody plant native to Korea, Japan, China, eastern Mongolia, and far eastern Russia. Many different cultivars of this maple have been selected and they are grown worldwide for their large variety of attractive forms, leaf shapes, and spectacular colors.</p>\"}",
+ "chars": 2196,
+ "nodes": 7,
+ "height": 900,
+ "width": 1440,
+ "links": [],
+ "imgs": [],
+ "heads": [],
+ "brokenImg": 0,
+ "lang": "",
+ "desc": "",
+ "scrollStops": [
+  0
+ ],
+ "html": 2471,
+ "console": []
+}

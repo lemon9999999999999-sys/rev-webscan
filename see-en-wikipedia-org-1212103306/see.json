@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Hydrangea",
+ "shots": [
+  "s0.jpg"
+ ],
+ "status": 200,
+ "title": "",
+ "text": "{\"type\":\"standard\",\"title\":\"Hydrangea\",\"displaytitle\":\"<i>Hydrangea</i>\",\"namespace\":{\"id\":0,\"text\":\"\"},\"wikibase_item\":\"Q155997\",\"titles\":{\"canonical\":\"Hydrangea\",\"normalized\":\"Hydrangea\",\"display\":\"<i>Hydrangea</i>\"},\"pageid\":76142,\"thumbnail\":{\"source\":\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Hydrangea_arborescens_139866012.jpg/330px-Hydrangea_arborescens_139866012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail\",\"width\":330,\"height\":440},\"originalimage\":{\"source\":\"https://upload.wikimedia.org/wikipedia/commons/f/fc/Hydrangea_arborescens_139866012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\",\"width\":1536,\"height\":2048},\"lang\":\"en\",\"dir\":\"ltr\",\"revision\":\"1386182522\",\"tid\":\"08dfdf03-e23c-11f1-81b6-c7dc01c7723d\",\"timestamp\":\"2026-11-17T04:04:50Z\",\"description\":\"Genus of flowering plants\",\"description_source\":\"local\",\"content_urls\":{\"desktop\":{\"page\":\"https://en.wikipedia.org/wiki/Hydrangea\",\"revisions\":\"https://en.wikipedia.org/wiki/Hydrangea?action=history\",\"edit\":\"https://en.wikipedia.org/wiki/Hydrangea?action=edit\",\"talk\":\"https://en.wikipedia.org/wiki/Talk:Hydrangea\"},\"mobile\":{\"page\":\"https://en.wikipedia.org/wiki/Hydrangea\",\"revisions\":\"https://en.wikipedia.org/wiki/Special:History/Hydrangea\",\"edit\":\"https://en.wikipedia.org/wiki/Hydrangea?action=edit\",\"talk\":\"https://en.wikipedia.org/wiki/Talk:Hydrangea\"}},\"extract\":\"Hydrangea is a genus of more than 70 species of flowering plants native to Asia and the Americas. Hydrangea is also used as the common name for the genus; some are also often called hortensia. The genus was first described from Virginia in North America, but by far the greatest species diversity is in eastern Asia, notably China, Korea, and Japan. Most are shrubs 1–3 m tall, but some are small trees, and others lianas reaching up to 30 m (100 ft) by climbing up trees. They can be either deciduous or evergreen, though the widely cultivated temperate species are all deciduous.\",\"extract_html\":\"<p><i><b>Hydrangea</b></i> is a genus of more than 70 species of flowering plants native to Asia and the Americas. <b>Hydrangea</b> is also used as the common name for the genus; some are also often called <b>hortensia</b>. The genus was first described from Virginia in North America, but by far the greatest species diversity is in eastern Asia, notably China, Korea, and Japan. Most are shrubs 1–3 m tall, but some are small trees, and others lianas reaching up to 30 m (100 ft) by climbing up trees. They can be either deciduous or evergreen, though the widely cultivated temperate species are all deciduous.</p>\"}",
+ "chars": 2640,
+ "nodes": 7,
+ "height": 900,
+ "width": 1440,
+ "links": [],
+ "imgs": [],
+ "heads": [],
+ "brokenImg": 0,
+ "lang": "",
+ "desc": "",
+ "scrollStops": [
+  0
+ ],
+ "html": 2933,
+ "console": []
+}

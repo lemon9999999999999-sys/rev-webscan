@@ -1,0 +1,2083 @@
+{
+ "url": "https://lemon9999999999999-sys.github.io/kalaam-industrial/",
+ "scannedAt": "2026-12-12 00:32",
+ "loadSeconds": 11.8,
+ "meta": {
+  "url": "https://lemon9999999999999-sys.github.io/kalaam-industrial/",
+  "title": "Kalaam Industrial — Industrial design studio for objects that last",
+  "desc": "Kalaam Industrial is an independent industrial design studio. We take products from field research to first-article inspection: dials, lamps, chairs and the tooling behind them.",
+  "lang": "en",
+  "dir": "ltr",
+  "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+  "og": [
+   "og:title = Kalaam Industrial — Objects that outlast their launch",
+   "og:description = Independent industrial design studio: research, form, engineering and release for durable, repairable products.",
+   "og:type = website"
+  ],
+  "charset": "UTF-8",
+  "nodes": 989,
+  "visible": 766
+ },
+ "structure": [
+  {
+   "tag": "canvas",
+   "id": "gl",
+   "cls": "gl-bg",
+   "role": "",
+   "h": 900,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "100%",
+   "grid": "",
+   "flex": "",
+   "text": "",
+   "depth": 0,
+   "children": 0
+  },
+  {
+   "tag": "header",
+   "id": "hdr",
+   "cls": "hdr",
+   "role": "",
+   "h": 81,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "",
+   "pad": "18px 72px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "KALAAM INDUSTRIAL PHILOSOPHY WORK PROCESS TEAM START A PROJECT MENU",
+   "depth": 0,
+   "children": 1
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "hdr-in",
+   "role": "",
+   "h": 45,
+   "w": 1296,
+   "top": 18,
+   "display": "flex",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "row / space-between / center / gap 24px",
+   "text": "KALAAM INDUSTRIAL PHILOSOPHY WORK PROCESS TEAM START A PROJECT MENU",
+   "depth": 1,
+   "children": 3
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "viewport",
+   "role": "",
+   "h": 900,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "INDEPENDENT INDUSTRIAL DESIGN STUDIO · EST. 2014 We design objects that outlast their launch. Kalaam Industria",
+   "depth": 0,
+   "children": 1
+  },
+  {
+   "tag": "main",
+   "id": "",
+   "cls": "content",
+   "role": "",
+   "h": 11415,
+   "w": 1440,
+   "top": 0,
+   "display": "block",
+   "position": "relative",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "INDEPENDENT INDUSTRIAL DESIGN STUDIO · EST. 2014 We design objects that outlast their launch. Kalaam Industria",
+   "depth": 1,
+   "children": 8
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "m-cur",
+   "role": "",
+   "h": 7,
+   "w": 7,
+   "top": 0,
+   "display": "block",
+   "position": "fixed",
+   "bg": "#ffffff",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "",
+   "depth": 0,
+   "children": 0
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "m-cur2",
+   "role": "",
+   "h": 40,
+   "w": 40,
+   "top": 430,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "",
+   "depth": 0,
+   "children": 0
+  },
+  {
+   "tag": "div",
+   "id": "",
+   "cls": "m-grain",
+   "role": "",
+   "h": 1980,
+   "w": 3168,
+   "top": -525,
+   "display": "block",
+   "position": "fixed",
+   "bg": "",
+   "bgImage": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequenc",
+   "pad": "0px",
+   "maxW": "none",
+   "grid": "",
+   "flex": "",
+   "text": "",
+   "depth": 0,
+   "children": 0
+  }
+ ],
+ "landmarks": [
+  "header: 1",
+  "nav: 2",
+  "main: 1",
+  "section: 8",
+  "article: 3",
+  "footer: 1",
+  "form: 1"
+ ],
+ "design": {
+  "background": [
+   {
+    "v": "#2b3dff",
+    "n": 28
+   },
+   {
+    "v": "#8a95ff",
+    "n": 17
+   },
+   {
+    "v": "#070708",
+    "n": 9
+   },
+   {
+    "v": "#fbfbfa",
+    "n": 6
+   },
+   {
+    "v": "oklab(0.919109 -0.000243185 0.000980687)",
+    "n": 6
+   },
+   {
+    "v": "#070708 @0.62",
+    "n": 3
+   },
+   {
+    "v": "#fbfbfa @0.06",
+    "n": 3
+   },
+   {
+    "v": "#ffffff",
+    "n": 1
+   }
+  ],
+  "text": [
+   {
+    "v": "#fbfbfa",
+    "n": 225
+   },
+   {
+    "v": "#070708",
+    "n": 88
+   },
+   {
+    "v": "#2b3dff",
+    "n": 16
+   },
+   {
+    "v": "#8a95ff",
+    "n": 10
+   },
+   {
+    "v": "oklab(0.352383 0.000452639 -0.00152118)",
+    "n": 9
+   },
+   {
+    "v": "#ffffff",
+    "n": 8
+   },
+   {
+    "v": "oklab(0.335209 0.000473725 -0.00159699)",
+    "n": 4
+   },
+   {
+    "v": "oklab(0.850415 -0.000158843 0.000677431)",
+    "n": 3
+   }
+  ],
+  "border": [
+   {
+    "v": "#fbfbfa @0.2 1px solid",
+    "n": 15
+   },
+   {
+    "v": "#070708 @0.16 1px solid",
+    "n": 12
+   },
+   {
+    "v": "#fbfbfa @0.16 1px solid",
+    "n": 4
+   },
+   {
+    "v": "#fbfbfa @0.22 1px solid",
+    "n": 4
+   },
+   {
+    "v": "#fbfbfa 1px solid",
+    "n": 3
+   },
+   {
+    "v": "#fbfbfa @0.3 1px solid",
+    "n": 2
+   },
+   {
+    "v": "#ffffff @0.7 1px solid",
+    "n": 1
+   }
+  ],
+  "fontFamilies": [
+   {
+    "v": "Archivo",
+    "n": 260
+   },
+   {
+    "v": "Plex Mono",
+    "n": 125
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "16px",
+    "n": 101
+   },
+   {
+    "v": "12px",
+    "n": 50
+   },
+   {
+    "v": "77.76px",
+    "n": 37
+   },
+   {
+    "v": "11px",
+    "n": 31
+   },
+   {
+    "v": "135.36px",
+    "n": 24
+   },
+   {
+    "v": "15px",
+    "n": 19
+   },
+   {
+    "v": "115.2px",
+    "n": 15
+   },
+   {
+    "v": "46.08px",
+    "n": 14
+   },
+   {
+    "v": "12.5px",
+    "n": 12
+   },
+   {
+    "v": "13px",
+    "n": 11
+   },
+   {
+    "v": "123.84px",
+    "n": 11
+   },
+   {
+    "v": "10px",
+    "n": 8
+   },
+   {
+    "v": "14px",
+    "n": 6
+   },
+   {
+    "v": "24.8px",
+    "n": 6
+   },
+   {
+    "v": "11.5px",
+    "n": 6
+   },
+   {
+    "v": "15.68px",
+    "n": 6
+   }
+  ],
+  "fontWeights": [
+   {
+    "v": "400",
+    "n": 150
+   },
+   {
+    "v": "500",
+    "n": 109
+   },
+   {
+    "v": "800",
+    "n": 101
+   },
+   {
+    "v": "700",
+    "n": 24
+   },
+   {
+    "v": "900",
+    "n": 1
+   }
+  ],
+  "lineHeights": [
+   {
+    "v": "24px",
+    "n": 101
+   },
+   {
+    "v": "74.6496px",
+    "n": 37
+   },
+   {
+    "v": "12px",
+    "n": 34
+   },
+   {
+    "v": "11px",
+    "n": 28
+   },
+   {
+    "v": "135.36px",
+    "n": 24
+   },
+   {
+    "v": "101.376px",
+    "n": 15
+   },
+   {
+    "v": "69.12px",
+    "n": 14
+   },
+   {
+    "v": "16.8px",
+    "n": 12
+   }
+  ],
+  "letterSpacing": [
+   {
+    "v": "-3.1104px",
+    "n": 37
+   },
+   {
+    "v": "1.2px",
+    "n": 27
+   },
+   {
+    "v": "-6.768px",
+    "n": 24
+   },
+   {
+    "v": "1.32px",
+    "n": 22
+   },
+   {
+    "v": "1.44px",
+    "n": 19
+   },
+   {
+    "v": "-4.032px",
+    "n": 15
+   }
+  ],
+  "radius": [
+   {
+    "v": "50%",
+    "n": 28
+   },
+   {
+    "v": "87.5px",
+    "n": 6
+   },
+   {
+    "v": "20px",
+    "n": 3
+   },
+   {
+    "v": "3px",
+    "n": 3
+   },
+   {
+    "v": "12px",
+    "n": 3
+   },
+   {
+    "v": "40px",
+    "n": 3
+   },
+   {
+    "v": "28px",
+    "n": 1
+   }
+  ],
+  "shadows": [
+   {
+    "v": "rgba(138, 149, 255, 0.04) 0px 0px 0px 9.59219px",
+    "n": 2
+   }
+  ],
+  "gaps": [
+   {
+    "v": "8px",
+    "n": 11
+   },
+   {
+    "v": "28.8px",
+    "n": 9
+   },
+   {
+    "v": "10px",
+    "n": 8
+   },
+   {
+    "v": "24px",
+    "n": 4
+   },
+   {
+    "v": "12px",
+    "n": 4
+   },
+   {
+    "v": "8px 22px",
+    "n": 3
+   },
+   {
+    "v": "0px 28px",
+    "n": 3
+   },
+   {
+    "v": "14px",
+    "n": 3
+   },
+   {
+    "v": "57.6px",
+    "n": 2
+   },
+   {
+    "v": "30px",
+    "n": 1
+   }
+  ],
+  "paddings": [
+   {
+    "v": "0px 0px 5.8752px",
+    "n": 33
+   },
+   {
+    "v": "0px 0px 6px 4px",
+    "n": 30
+   },
+   {
+    "v": "0px 37.44px",
+    "n": 24
+   },
+   {
+    "v": "0px 0px 4.6656px",
+    "n": 17
+   },
+   {
+    "v": "0px 25.6px",
+    "n": 14
+   },
+   {
+    "v": "11px 0px 9px",
+    "n": 12
+   },
+   {
+    "v": "9px 0px",
+    "n": 12
+   },
+   {
+    "v": "0px 0px 6.912px",
+    "n": 7
+   },
+   {
+    "v": "22px 26px 28px",
+    "n": 6
+   },
+   {
+    "v": "0px 0px 33.5232px",
+    "n": 6
+   },
+   {
+    "v": "0px 72px",
+    "n": 5
+   },
+   {
+    "v": "0px 0px 7.4304px",
+    "n": 5
+   }
+  ],
+  "bodyBg": "#070708",
+  "bodyColor": "#fbfbfa",
+  "bodyFont": "Archivo, \"Helvetica Neue\", Arial, sans-serif",
+  "scrollBehavior": "auto",
+  "pageHeight": 900
+ },
+ "cssVars": {
+  "--p": "0",
+  "--ease": "cubic-bezier(.16, 1, .3, 1)",
+  "--ink": "#070708",
+  "--ink-soft": "#141417",
+  "--ink-muted": "#2a2a30",
+  "--paper": "#fbfbfa",
+  "--paper-soft": "#f2f1ee",
+  "--paper-dim": "#e4e2dd",
+  "--accent": "#2b3dff",
+  "--accent-hi": "#8a95ff",
+  "--accent-lo": "#10156b",
+  "--fg": "var(--ink)",
+  "--bg": "var(--paper)",
+  "--sans": "\"Archivo\", \"Helvetica Neue\", Arial, sans-serif",
+  "--mono": "\"Plex Mono\", ui-monospace, \"SFMono-Regular\", Menlo, monospac",
+  "--pad": "max(5vw, 40px)",
+  "--gap": "2vw",
+  "--r": "20px",
+  "--eb": "var(--accent)"
+ },
+ "containers": [
+  {
+   "v": "1440px",
+   "n": 22
+  },
+  {
+   "v": "411px",
+   "n": 18
+  },
+  {
+   "v": "302px",
+   "n": 12
+  },
+  {
+   "v": "1296px",
+   "n": 10
+  },
+  {
+   "v": "688px",
+   "n": 4
+  },
+  {
+   "v": "426px",
+   "n": 4
+  },
+  {
+   "v": "347px",
+   "n": 3
+  },
+  {
+   "v": "533px",
+   "n": 3
+  }
+ ],
+ "components": {
+  "buttons": [
+   {
+    "text": "START A PROJECT",
+    "bg": "#2b3dff",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "87.5px",
+    "pad": "0px 22px",
+    "font": "13px/500",
+    "shadow": "بلا",
+    "size": "173×45",
+    "transition": "background-color 0.35s cubic-bezier(0.16, 1, 0.3, 1), color 0.35s cubic-bezier(0.16, 1, 0.",
+    "cursor": "none",
+    "display": "flex"
+   },
+   {
+    "text": "MENU",
+    "bg": "",
+    "color": "#fbfbfa",
+    "border": "1px solid #fbfbfa",
+    "radius": "87.5px",
+    "pad": "0px 22px",
+    "font": "13px/500",
+    "shadow": "بلا",
+    "size": "80×45",
+    "transition": "background-color 0.35s cubic-bezier(0.16, 1, 0.3, 1), color 0.35s cubic-bezier(0.16, 1, 0.",
+    "cursor": "none",
+    "display": "flex"
+   },
+   {
+    "text": "START A PROJECT",
+    "bg": "#2b3dff",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "87.5px",
+    "pad": "0px 30px",
+    "font": "14px/500",
+    "shadow": "بلا",
+    "size": "223×58",
+    "transition": "background-color 0.35s cubic-bezier(0.16, 1, 0.3, 1), color 0.35s cubic-bezier(0.16, 1, 0.",
+    "cursor": "none",
+    "display": "flex"
+   },
+   {
+    "text": "SEE SELECTED WORK",
+    "bg": "",
+    "color": "#fbfbfa",
+    "border": "1px solid #fbfbfa",
+    "radius": "87.5px",
+    "pad": "0px 30px",
+    "font": "14px/500",
+    "shadow": "بلا",
+    "size": "219×58",
+    "transition": "background-color 0.35s cubic-bezier(0.16, 1, 0.3, 1), color 0.35s cubic-bezier(0.16, 1, 0.",
+    "cursor": "none",
+    "display": "flex"
+   },
+   {
+    "text": "SEND BRIEF",
+    "bg": "#2b3dff",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "87.5px",
+    "pad": "0px 30px",
+    "font": "14px/500",
+    "shadow": "بلا",
+    "size": "166×55",
+    "transition": "background-color 0.35s cubic-bezier(0.16, 1, 0.3, 1), color 0.35s cubic-bezier(0.16, 1, 0.",
+    "cursor": "none",
+    "display": "flex"
+   }
+  ],
+  "links": [
+   {
+    "text": "KALAAM INDUSTRIAL",
+    "bg": "",
+    "color": "#fbfbfa",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "121×30",
+    "transition": "all",
+    "cursor": "none",
+    "display": "flex"
+   },
+   {
+    "text": "PHILOSOPHY",
+    "bg": "",
+    "color": "#fbfbfa",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "6px 0px",
+    "font": "13px/500",
+    "shadow": "بلا",
+    "size": "86×25",
+    "transition": "background-size 0.5s cubic-bezier(0.16, 1, 0.3, 1)",
+    "cursor": "none",
+    "display": "block"
+   },
+   {
+    "text": "START A PROJECT",
+    "bg": "#2b3dff",
+    "color": "#ffffff",
+    "border": "بلا",
+    "radius": "87.5px",
+    "pad": "0px 22px",
+    "font": "13px/500",
+    "shadow": "بلا",
+    "size": "173×45",
+    "transition": "background-color 0.35s cubic-bezier(0.16, 1, 0.3, 1), color 0.35s cubic-bezier(0.16, 1, 0.",
+    "cursor": "none",
+    "display": "flex"
+   },
+   {
+    "text": "PHILOSOPHY",
+    "bg": "",
+    "color": "#fbfbfa",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "0px",
+    "font": "12px/400",
+    "shadow": "بلا",
+    "size": "84×17",
+    "transition": "background-size 0.5s cubic-bezier(0.16, 1, 0.3, 1)",
+    "cursor": "none",
+    "display": "block"
+   }
+  ],
+  "inputs": [
+   {
+    "text": "",
+    "bg": "#fbfbfa @0.06",
+    "color": "#fbfbfa",
+    "border": "1px solid #fbfbfa @0.2",
+    "radius": "12px",
+    "pad": "14px 16px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "426×49",
+    "transition": "border-color 0.3s, background-color 0.3s",
+    "cursor": "text",
+    "display": "block"
+   },
+   {
+    "text": "",
+    "bg": "#fbfbfa @0.06",
+    "color": "#fbfbfa",
+    "border": "1px solid #fbfbfa @0.2",
+    "radius": "12px",
+    "pad": "14px 16px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "426×112",
+    "transition": "border-color 0.3s, background-color 0.3s",
+    "cursor": "text",
+    "display": "block"
+   }
+  ],
+  "cards": [
+   {
+    "text": "01 ORRIN CONTROLS 2024 HOME HEATING Ferro ",
+    "bg": "",
+    "color": "#fbfbfa",
+    "border": "بلا",
+    "radius": "0px",
+    "pad": "150px 72px 44px",
+    "font": "16px/400",
+    "shadow": "بلا",
+    "size": "1440×900",
+    "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1)",
+    "cursor": "none",
+    "display": "block"
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "We design objects that outlast their launch.",
+    "size": "115.2px",
+    "weight": "800",
+    "color": "#fbfbfa",
+    "family": "Archivo",
+    "lh": "101.376px",
+    "spacing": "-4.032px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "Good design is mostly decisions nobody notices.",
+    "size": "77.76px",
+    "weight": "800",
+    "color": "#070708",
+    "family": "Archivo",
+    "lh": "74.6496px",
+    "spacing": "-3.1104px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Honest material",
+    "size": "28px",
+    "weight": "700",
+    "color": "#070708",
+    "family": "Archivo",
+    "lh": "29.4px",
+    "spacing": "-0.84px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Repair is a feature",
+    "size": "28px",
+    "weight": "700",
+    "color": "#070708",
+    "family": "Archivo",
+    "lh": "29.4px",
+    "spacing": "-0.84px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Fewer, better parts",
+    "size": "28px",
+    "weight": "700",
+    "color": "#070708",
+    "family": "Archivo",
+    "lh": "29.4px",
+    "spacing": "-0.84px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Ferro Dial",
+    "size": "97.92px",
+    "weight": "800",
+    "color": "#fbfbfa",
+    "family": "Archivo",
+    "lh": "90.0864px",
+    "spacing": "-4.4064px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Tessel Lamp",
+    "size": "97.92px",
+    "weight": "800",
+    "color": "#fbfbfa",
+    "family": "Archivo",
+    "lh": "90.0864px",
+    "spacing": "-4.4064px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Marrow Chair",
+    "size": "97.92px",
+    "weight": "800",
+    "color": "#fbfbfa",
+    "family": "Archivo",
+    "lh": "90.0864px",
+    "spacing": "-4.4064px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "Four stages. One accountable team.",
+    "size": "77.76px",
+    "weight": "800",
+    "color": "#070708",
+    "family": "Archivo",
+    "lh": "74.6496px",
+    "spacing": "-3.1104px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Observe",
+    "size": "32px",
+    "weight": "800",
+    "color": "#070708",
+    "family": "Archivo",
+    "lh": "32px",
+    "spacing": "-1.12px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Form",
+    "size": "32px",
+    "weight": "800",
+    "color": "#070708",
+    "family": "Archivo",
+    "lh": "32px",
+    "spacing": "-1.12px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Engineer",
+    "size": "32px",
+    "weight": "800",
+    "color": "#070708",
+    "family": "Archivo",
+    "lh": "32px",
+    "spacing": "-1.12px",
+    "transform": "none"
+   },
+   {
+    "tag": "h3",
+    "text": "Release",
+    "size": "32px",
+    "weight": "800",
+    "color": "#070708",
+    "family": "Archivo",
+    "lh": "32px",
+    "spacing": "-1.12px",
+    "transform": "none"
+   },
+   {
+    "tag": "h2",
+    "text": "Twenty-two people. One workshop floor.",
+    "size": "77.76px",
+    "weight": "800",
+    "color": "#070708",
+    "family": "Archivo",
+    "lh": "74.6496px",
+    "spacing": "-3.1104px",
+    "transform": "none"
+   }
+  ]
+ },
+ "header": {
+  "position": "fixed",
+  "height": 81,
+  "bg": "",
+  "blur": "بلا",
+  "zIndex": "50",
+  "shadow": "بلا",
+  "border": "0px",
+  "transition": "transform 0.5s cubic-bezier(0.16, 1, 0.3, 1), color 0.35s",
+  "items": [
+   "KALAAM\nINDUSTRIAL",
+   "PHILOSOPHY",
+   "WORK",
+   "PROCESS",
+   "TEAM",
+   "START A PROJECT"
+  ]
+ },
+ "media": {
+  "images": [],
+  "svgInline": 16,
+  "videos": [],
+  "canvas": [
+   {
+    "size": "1440×900",
+    "webgl": true
+   }
+  ],
+  "iframes": [],
+  "bgImages": [
+   "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' ba"
+  ]
+ },
+ "motion": {
+  "keyframes": [
+   {
+    "name": "m-run",
+    "steps": [
+     "100% { transform: translateX(-100%) }"
+    ]
+   },
+   {
+    "name": "m-grain",
+    "steps": [
+     "0% { transform: translate(0px, 0px) }",
+     "50% { transform: translate(-2%, 1.5%) }",
+     "100% { transform: translate(1.5%, -1%) }"
+    ]
+   },
+   {
+    "name": "ping",
+    "steps": [
+     "70% { box-shadow: transparent 0px 0px 0px 10px }",
+     "100% { box-shadow: transparent 0px 0px 0px 0px }"
+    ]
+   },
+   {
+    "name": "pre-out",
+    "steps": [
+     "100% { opacity: 0; visibility: hidden }"
+    ]
+   },
+   {
+    "name": "sl",
+    "steps": [
+     "0% { transform: translateX(-100%) }",
+     "60%, 100% { transform: translateX(100%) }"
+    ]
+   }
+  ],
+  "animationRules": [
+   ".m-mq-row  →  26s linear 0s infinite normal none running m-run",
+   ".m-grain  →  0.6s steps(2) 0s infinite normal none running m-grain",
+   ".eyebrow .dot  →  2.2s ease 0s infinite normal none running ping",
+   ".pre  →  0.6s ease 2.6s 1 normal forwards running pre-out",
+   ".scroll-line::after  →  sl 2.2s var(--ease) infinite",
+   ".m-mq-row  →  display: flex; flex: 0 0 auto; align-items: center; animation: m-run 26s linear infinite;",
+   "/* ── طبقة الحُبيبات ─────────────────────────────────────────── */ .m-grain  →  position: fixed; inset: -60%; pointer-events: none; z-index: 60; opacity: .055; background-image: url(\"data:image/svg+xm",
+   ".eyebrow .dot  →  width: 8px; height: 8px; border-radius: 50%; background: var(--accent-hi); box-shadow: 0 0 0 0 var(--accent-hi); animati",
+   ".pre  →  position: fixed; inset: 0; z-index: 300; background: var(--ink); color: var(--paper); display: flex; flex-direction: col",
+   ".scroll-line::after  →  content: \"\"; position: absolute; inset: 0; background: var(--paper); animation: sl 2.2s var(--ease) infinite;"
+  ],
+  "interactionRules": [
+   "[data-marquee]:hover .m-mq-row { animation-play-state: paused }",
+   ".ul:hover { background-size: 100% 1px }",
+   ".zoom:hover > img, .zoom:hover > video { transform: scale(1.07) }",
+   ":focus-visible { outline-color: ; outline-style: ; outline-width: ; outline-offset: 3px }",
+   ".btn--accent:hover { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }",
+   ".btn--line:hover { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }",
+   ".band-paper .btn--line:hover { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }",
+   ".hdr .btn--line:hover { background-image: ; background-position-x: ; background-position-y: ; background-size: ; background-repeat: ; background-attachment: ; background-origin:  }",
+   ".menu-list a:hover { color: var(--accent-hi); transform: translateX(14px) }",
+   ".person:hover .tile { transform: scale(1.05) }",
+   ".field input:focus, .field textarea:focus { outline-color: initial; outline-style: none; outline-width: initial; border-top-color: ; border-right-color: ; border-bottom-color: ; border-left-color:  }",
+   ".chips input:focus-visible + span { outline-color: ; outline-style: ; outline-width: ; outline-offset: 3px }",
+   "[data-marquee]:hover .m-mq-row { animation-play-state: paused; }",
+   ".ul:hover { background-size: 100% 1px; }",
+   ".zoom:hover > img, .zoom:hover > video { transform: scale(1.07); }",
+   ":focus-visible { outline: 2px solid var(--accent-hi); outline-offset: 3px; }",
+   ".btn--accent:hover { background: var(--paper); color: var(--ink); }",
+   ".btn--line:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }",
+   ".band-paper .btn--line:hover { background: var(--ink); color: var(--paper); }",
+   ".hdr .btn--line:hover { background: var(--paper); color: var(--ink); }",
+   ".menu-list a:hover { color: var(--accent-hi); transform: translateX(14px); }",
+   ".person:hover .tile { transform: scale(1.05); }",
+   ".field input:focus, .field textarea:focus { outline: none; border-color: var(--accent-hi); background: rgba(251,251,250,.1); }",
+   ".chips input:focus-visible + span { outline: 2px solid var(--accent-hi); outline-offset: 3px; }"
+  ],
+  "live": [
+   {
+    "el": "header#hdr.hdr",
+    "text": "KALAAM INDUSTRIAL PHILOSOPHY WORK ",
+    "animation": null,
+    "transition": {
+     "property": "transform, color",
+     "duration": "0.5s, 0.35s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), ease",
+     "delay": "0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "PHILOSOPHY",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "WORK",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "PROCESS",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.ul",
+    "text": "TEAM",
+    "animation": null,
+    "transition": {
+     "property": "background-size",
+     "duration": "0.5s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.btn.btn--accent",
+    "text": "START A PROJECT",
+    "animation": null,
+    "transition": {
+     "property": "background-color, color, border-color, transform",
+     "duration": "0.35s, 0.35s, 0.35s, 0.35s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), ease, cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s, 0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "transform",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "button#menuBtn.btn.btn--line",
+    "text": "MENU",
+    "animation": null,
+    "transition": {
+     "property": "background-color, color, border-color, transform",
+     "duration": "0.35s, 0.35s, 0.35s, 0.35s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), ease, cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s, 0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "transform",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "main.content",
+    "text": "INDEPENDENT INDUSTRIAL DESIGN STUD",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "transform",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.hero-body",
+    "text": "INDEPENDENT INDUSTRIAL DESIGN STUD",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i.dot",
+    "text": "",
+    "animation": {
+     "name": "ping",
+     "duration": "2.2s",
+     "easing": "ease",
+     "delay": "0s",
+     "count": "infinite",
+     "direction": "normal",
+     "fill": "none",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "We",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 109.485)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "design",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.055s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 109.485)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "objects",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.11s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 109.485)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "that",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.165s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 109.485)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "outlast",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.22s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 109.485)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "their",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.275s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 109.485)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "launch.",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.33s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 109.485)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.btn.btn--accent",
+    "text": "START A PROJECT",
+    "animation": null,
+    "transition": {
+     "property": "background-color, color, border-color, transform",
+     "duration": "0.35s, 0.35s, 0.35s, 0.35s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), ease, cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s, 0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "transform",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "a.btn.btn--line",
+    "text": "SEE SELECTED WORK",
+    "animation": null,
+    "transition": {
+     "property": "background-color, color, border-color, transform",
+     "duration": "0.35s, 0.35s, 0.35s, 0.35s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1), cubic-bezier(0.16, 1, 0.3, 1), ease, cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s, 0s, 0s, 0s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "transform",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.strip-row.m-mq-row",
+    "text": "PRODUCT DESIGN CMF TOOLING STRATEG",
+    "animation": {
+     "name": "m-run",
+     "duration": "42s",
+     "easing": "linear",
+     "delay": "0s",
+     "count": "infinite",
+     "direction": "normal",
+     "fill": "none",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -162.305, 0)",
+    "opacity": "1",
+    "willChange": "transform",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.strip-row.m-mq-row",
+    "text": "PRODUCT DESIGN CMF TOOLING STRATEG",
+    "animation": {
+     "name": "m-run",
+     "duration": "42s",
+     "easing": "linear",
+     "delay": "0s",
+     "count": "infinite",
+     "direction": "normal",
+     "fill": "none",
+     "state": "running"
+    },
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, -162.305, 0)",
+    "opacity": "1",
+    "willChange": "transform",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "i",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0.707107, 0.707107, -0.707107, 0.707107, 0, 0)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "Good",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 80.6119)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "design",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.055s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 80.6119)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "is",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.11s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 80.6119)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "mostly",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.165s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 80.6119)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "decisions",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.22s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 80.6119)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "nobody",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.275s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 80.6119)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "span.m-c",
+    "text": "notices.",
+    "animation": null,
+    "transition": {
+     "property": "transform",
+     "duration": "0.95s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.33s"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 80.6119)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "stroke-dashoffset",
+     "duration": "1.8s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.15s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "path",
+    "text": "",
+    "animation": null,
+    "transition": {
+     "property": "stroke-dashoffset",
+     "duration": "1.8s",
+     "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+     "delay": "0.15s"
+    },
+    "transform": "",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "text",
+    "text": "",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(0, 1, -1, 0, 622, -170)",
+    "opacity": "1",
+    "willChange": "auto",
+    "filter": "",
+    "backdrop": ""
+   },
+   {
+    "el": "div.stage",
+    "text": "02 SELECTED WORK 01 / 03 01 ORRIN ",
+    "animation": null,
+    "transition": null,
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "opacity": "1",
+    "willChange": "transform",
+    "filter": "",
+    "backdrop": ""
+   }
+  ],
+  "wapi": [
+   {
+    "name": "keyframes",
+    "target": "p.eyebrow",
+    "duration": 850,
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "p.eyebrow",
+    "duration": 850,
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "span.m-c",
+    "duration": 950,
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "span.m-c",
+    "duration": 950,
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "span.m-c",
+    "duration": 950,
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "span.m-c",
+    "duration": 950,
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "span.m-c",
+    "duration": 950,
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "span.m-c",
+    "duration": 950,
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "span.m-c",
+    "duration": 950,
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "p.type-lede",
+    "duration": 850,
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "p.type-lede",
+    "duration": 850,
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "div.hero-actions",
+    "duration": 850,
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "div.hero-actions",
+    "duration": 850,
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "dl.hero-meta",
+    "duration": 850,
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "keyframes",
+    "target": "dl.hero-meta",
+    "duration": 850,
+    "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+    "iterations": 1,
+    "state": "running"
+   },
+   {
+    "name": "pre-out",
+    "target": "div.pre",
+    "duration": 600,
+    "easing": "linear",
+    "iterations": 1,
+    "state": "finished"
+   },
+   {
+    "name": "ping",
+    "target": "i.dot",
+    "duration": 2200,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "sl",
+    "target": "span.scroll-line",
+    "duration": 2200,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "m-run",
+    "target": "div.strip-row",
+    "duration": 42000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "m-run",
+    "target": "div.strip-row",
+    "duration": 42000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "m-run",
+    "target": "div.mats-row",
+    "duration": 60000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "m-run",
+    "target": "div.mats-row",
+    "duration": 60000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "m-run",
+    "target": "div.mats-row",
+    "duration": 48000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   },
+   {
+    "name": "m-run",
+    "target": "div.mats-row",
+    "duration": 48000,
+    "easing": "linear",
+    "iterations": Infinity,
+    "state": "running"
+   }
+  ],
+  "hover": [],
+  "scroll": [],
+  "headerAfterScroll": {
+   "bg": "rgba(0, 0, 0, 0)",
+   "height": 81,
+   "shadow": "none",
+   "blur": "none",
+   "transform": "none",
+   "position": "fixed",
+   "class": "hdr"
+  }
+ },
+ "responsive": {
+  "mediaQueries": [
+   "(hover: none)",
+   "(prefers-reduced-motion: reduce)",
+   "(max-width: 1100px)",
+   "(max-width: 899px)",
+   "(max-height: 780px) and (min-width: 900px)"
+  ],
+  "atWidth": {
+   "1440": {
+    "grids": [
+     "802.297px 453.703px",
+     "302.391px 302.406px 302.406px 302.406px",
+     "81.5938px 81.5938px 81.5938px 81.5938px 81.5938px 81.5938px 81.5938px 81.5938px 81.5938px 81.5938px 81.5938px 81.5938px",
+     "412.797px 412.797px 412.812px"
+    ],
+    "bodyWidth": 1440,
+    "navVisible": true,
+    "burger": false,
+    "fontBase": "16px"
+   },
+   "1024": {
+    "grids": [
+     "427.922px 453.703px",
+     "215.047px 215.062px 215.047px 215.062px",
+     "58.0312px 58.0312px 58.0312px 58.0312px 58.0312px 58.0312px 58.0312px 58.0312px 58.0312px 58.0312px 58.0312px 58.0312px",
+     "293.562px 293.562px 293.562px"
+    ],
+    "bodyWidth": 1024,
+    "navVisible": false,
+    "burger": false,
+    "fontBase": "16px"
+   },
+   "834": {
+    "grids": [
+     "790px",
+     "387px 387px",
+     "790px",
+     "790px"
+    ],
+    "bodyWidth": 834,
+    "navVisible": false,
+    "burger": false,
+    "fontBase": "16px"
+   },
+   "390": {
+    "grids": [
+     "346px",
+     "165px 165px",
+     "346px",
+     "346px"
+    ],
+    "bodyWidth": 390,
+    "navVisible": false,
+    "burger": false,
+    "fontBase": "16px"
+   }
+  }
+ },
+ "fontFaces": [
+  "Archivo · 100 900 · url(\"../fonts/archivo.woff2\") format(\"woff2\")",
+  "\"Plex Mono\" · 400 · url(\"../fonts/plex-400.woff2\") format(\"woff2\")",
+  "\"Plex Mono\" · 500 · url(\"../fonts/plex-500.woff2\") format(\"woff2\")"
+ ],
+ "tech": {
+  "detected": [
+   "Motion One"
+  ],
+  "generator": "",
+  "scripts": [
+   "https://lemon9999999999999-sys.github.io/kalaam-industrial/assets/engine.js",
+   "https://lemon9999999999999-sys.github.io/kalaam-industrial/assets/motion.js",
+   "https://lemon9999999999999-sys.github.io/kalaam-industrial/assets/site.js",
+   "https://lemon9999999999999-sys.github.io/kalaam-industrial/assets/boot.js"
+  ],
+  "stylesheets": [
+   "https://lemon9999999999999-sys.github.io/kalaam-industrial/assets/base.css",
+   "https://lemon9999999999999-sys.github.io/kalaam-industrial/assets/tone.css",
+   "https://lemon9999999999999-sys.github.io/kalaam-industrial/assets/site.css"
+  ],
+  "dataAttrs": [
+   "data-scroll",
+   "data-reveal"
+  ]
+ },
+ "content": {
+  "h1": [
+   "We design objects that outlast their launch."
+  ],
+  "nav": [
+   "KALAAM\nINDUSTRIAL",
+   "PHILOSOPHY",
+   "WORK",
+   "PROCESS",
+   "TEAM",
+   "START A PROJECT",
+   "PHILOSOPHY",
+   "WORK",
+   "PROCESS",
+   "TEAM"
+  ],
+  "ctas": [
+   "START A PROJECT",
+   "MENU",
+   "START A PROJECT",
+   "SEE SELECTED WORK",
+   "SEND A PORTFOLIO",
+   "SEND BRIEF"
+  ],
+  "sections": [
+   "Good design is mostly decisions nobody notices.",
+   "Four stages. One accountable team.",
+   "Twenty-two people. One workshop floor.",
+   "Bring us the hard part."
+  ],
+  "footer": "KALAAM © 2026 KALAAM INDUSTRIAL LTD. PHILOSOPHY WORK PROCESS TEAM BACK TO TOP ↑",
+  "wordCount": 1044
+ },
+ "requests": {
+  "document": 1,
+  "font": 3,
+  "stylesheet": 3,
+  "script": 17
+ },
+ "consoleErrors": [
+  "error: THREE.WebGLRenderer: A WebGL context could not be created. Reason:  Canvas has an existing context of a different type"
+ ],
+ "screens": {
+  "desktop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_fold.png",
+  "desktop_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/desktop_full.png",
+  "laptop_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/laptop_fold.png",
+  "tablet_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/tablet_fold.png",
+  "mobile_fold": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_fold.png",
+  "mobile_full": "/home/runner/work/rev-webscan/rev-webscan/out/shots/mobile_full.png"
+ },
+ "htmlBytes": 59309,
+ "cssBytes": 35908
+}

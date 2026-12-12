@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Buxus",
+ "shots": [
+  "s0.jpg"
+ ],
+ "status": 200,
+ "title": "",
+ "text": "{\"type\":\"standard\",\"title\":\"Buxus\",\"displaytitle\":\"<i>Buxus</i>\",\"namespace\":{\"id\":0,\"text\":\"\"},\"wikibase_item\":\"Q158703\",\"titles\":{\"canonical\":\"Buxus\",\"normalized\":\"Buxus\",\"display\":\"<i>Buxus</i>\"},\"pageid\":334850,\"thumbnail\":{\"source\":\"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Buxus_sempervirens.jpg/330px-Buxus_sempervirens.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail\",\"width\":330,\"height\":521},\"originalimage\":{\"source\":\"https://upload.wikimedia.org/wikipedia/commons/f/fd/Buxus_sempervirens.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\",\"width\":1616,\"height\":2551},\"lang\":\"en\",\"dir\":\"ltr\",\"revision\":\"1387135750\",\"tid\":\"241c750e-e6a6-11f1-b1d7-3cfad10ecafb\",\"timestamp\":\"2026-11-22T18:54:27Z\",\"description\":\"Genus of flowering plants\",\"description_source\":\"local\",\"content_urls\":{\"desktop\":{\"page\":\"https://en.wikipedia.org/wiki/Buxus\",\"revisions\":\"https://en.wikipedia.org/wiki/Buxus?action=history\",\"edit\":\"https://en.wikipedia.org/wiki/Buxus?action=edit\",\"talk\":\"https://en.wikipedia.org/wiki/Talk:Buxus\"},\"mobile\":{\"page\":\"https://en.wikipedia.org/wiki/Buxus\",\"revisions\":\"https://en.wikipedia.org/wiki/Special:History/Buxus\",\"edit\":\"https://en.wikipedia.org/wiki/Buxus?action=edit\",\"talk\":\"https://en.wikipedia.org/wiki/Talk:Buxus\"}},\"extract\":\"Buxus is a genus of about seventy species in the family Buxaceae. Common names include box and boxwood.\",\"extract_html\":\"<p><i><b>Buxus</b></i> is a genus of about seventy species in the family Buxaceae. Common names include <b>box</b> and <b>boxwood</b>.</p>\"}",
+ "chars": 1594,
+ "nodes": 7,
+ "height": 900,
+ "width": 1440,
+ "links": [],
+ "imgs": [],
+ "heads": [],
+ "brokenImg": 0,
+ "lang": "",
+ "desc": "",
+ "scrollStops": [
+  0
+ ],
+ "html": 1857,
+ "console": []
+}

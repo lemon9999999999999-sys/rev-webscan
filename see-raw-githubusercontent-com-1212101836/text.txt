@@ -1,0 +1,135 @@
+/* Plotline — site.js */
+(function () {
+  'use strict';
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
+  var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement;
+
+  /* hero entrance — words rise + tint, then supporting copy */
+  var started = false;
+  function go() { if (started) return; started = true; root.classList.add('rtr-go'); }
+  var fontsReady = (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve();
+  Promise.race([fontsReady, new Promise(function (r) { setTimeout(r, 900); })]).then(function () { requestAnimationFrame(go); });
+  setTimeout(go, 2500);
+
+  /* shared motion kit (split, reveal, marquee, parallax, counters) */
+  if (window.Motion) Motion.init({ cursor: false, grain: false, header: '#__none' });
+
+  /* nav state */
+  var nav = $('#nav');
+  function onScroll() {
+    nav.classList.toggle('scrolled', scrollY > 12);
+    if (scrollY > 700 && ck && !ck.classList.contains('gone')) ck.classList.add('gone'); // out of the way once you're reading
+  }
+  var ck = document.getElementById('cookie');
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  $$('.has-dd > .lk').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var p = b.parentElement, o = p.classList.contains('open');
+      $$('.has-dd.open').forEach(function (x) { x.classList.remove('open'); });
+      if (!o) p.classList.add('open');
+    });
+  });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.has-dd')) $$('.has-dd.open').forEach(function (x) { x.classList.remove('open'); }); });
+
+  /* smooth anchor scrolling (JS-driven so tools that scroll programmatically stay deterministic) */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || a.getAttribute('href').length < 2) return;
+    var t = document.getElementById(a.getAttribute('href').slice(1));
+    if (!t) return;
+    e.preventDefault();
+    t.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+  });
+
+  /* magnetic buttons */
+  if (!matchMedia('(hover: none)').matches && !reduced) {
+    $$('[data-magnet]').forEach(function (el) {
+      var k = parseFloat(el.dataset.magnet) || 0.2;
+      el.addEventListener('pointermove', function (e) {
+        var r = el.getBoundingClientRect();
+        el.style.transform = 'translate(' + ((e.clientX - r.left - r.width / 2) * k).toFixed(1) + 'px,' + ((e.clientY - r.top - r.height / 2) * k).toFixed(1) + 'px)';
+      });
+      el.addEventListener('pointerleave', function () { el.style.transform = ''; });
+    });
+  }
+
+  /* hero tabs + scenes */
+  var tabs = $$('.tab'), scenes = $$('.hs'), ind = $('#tabInd'), panel = $('#panel');
+  var cur = 0, timer = null, userHold = 0;
+  function place() {
+    var t = tabs[cur]; if (!t) return;
+    ind.style.width = t.offsetWidth + 'px';
+    ind.style.transform = 'translateX(' + t.offsetLeft + 'px)';
+  }
+  function setTab(i) {
+    cur = i;
+    tabs.forEach(function (t, k) { t.classList.toggle('on', k === i); t.setAttribute('aria-selected', k === i); });
+    scenes.forEach(function (s, k) { s.classList.toggle('on', k === i); });
+    requestAnimationFrame(place);
+    setTimeout(place, 460);
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { userHold = Date.now() + 14000; setTab(i); });
+  });
+  function loop() {
+    clearInterval(timer);
+    if (reduced) return;
+    timer = setInterval(function () {
+      if (document.hidden || Date.now() < userHold) return;
+      var r = panel.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > innerHeight) return;
+      setTab((cur + 1) % tabs.length);
+    }, 5200);
+  }
+  setTab(0); loop();
+  addEventListener('resize', place);
+  if (document.fonts) document.fonts.ready.then(place);
+
+  /* pointer parallax on the visualize scene */
+  var px = $$('.px');
+  if (panel && px.length && !reduced && !matchMedia('(hover: none)').matches) {
+    var tx = 0, ty = 0, cx = 0, cy = 0, raf = 0;
+    panel.addEventListener('pointermove', function (e) {
+      var r = panel.getBoundingClientRect();
+      tx = (e.clientX - r.left) / r.width - .5; ty = (e.clientY - r.top) / r.height - .5;
+      if (!raf) raf = requestAnimationFrame(step);
+    });
+    panel.addEventListener('pointerleave', function () { tx = ty = 0; if (!raf) raf = requestAnimationFrame(step); });
+    function step() {
+      cx += (tx - cx) * .12; cy += (ty - cy) * .12;
+      px.forEach(function (g) {
+        var k = parseFloat(g.getAttribute('data-k')) || 6;
+        g.style.transform = 'translate(' + (-cx * k * 2).toFixed(2) + 'px,' + (-cy * k).toFixed(2) + 'px)';
+      });
+      raf = (Math.abs(tx - cx) > .002 || Math.abs(ty - cy) > .002) ? requestAnimationFrame(step) : 0;
+    }
+  }
+
+  /* typed prompt in the AI card */
+  var typed = $('#typed');
+  if (typed) {
+    var phrases = ['Add a reflecting pool beside the pergola', 'Swap the maples for multi-stem birch', 'Make it feel like late October'];
+    var pi = 0, ci = 0, dir = 1, running = false;
+    function tick() {
+      var s = phrases[pi];
+      ci += dir;
+      typed.textContent = s.slice(0, ci);
+      if (dir === 1 && ci >= s.length) { dir = -1; return setTimeout(tick, 2200); }
+      if (dir === -1 && ci <= 0) { dir = 1; pi = (pi + 1) % phrases.length; return setTimeout(tick, 500); }
+      setTimeout(tick, dir === 1 ? 48 : 18);
+    }
+    if (reduced) typed.textContent = phrases[0];
+    else new IntersectionObserver(function (es, io) {
+      if (es[0].isIntersecting && !running) { running = true; tick(); io.disconnect(); }
+    }, { threshold: .3 }).observe(typed);
+  }
+
+  /* cookie notice */
+  var ck = $('#cookie');
+  try { if (localStorage.getItem('plotline-ck')) ck.classList.add('gone'); } catch (e) {}
+  $$('[data-c]', ck).forEach(function (b) {
+    b.addEventListener('click', function () { ck.classList.add('gone'); try { localStorage.setItem('plotline-ck', b.dataset.c); } catch (e) {} });
+  });
+})();

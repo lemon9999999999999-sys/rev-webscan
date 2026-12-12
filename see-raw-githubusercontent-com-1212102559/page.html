@@ -1,0 +1,186 @@
+<html><head><meta name="color-scheme" content="light dark"></head><body><pre style="word-wrap: break-word; white-space: pre-wrap;">/* motion.js — نواة الحركة (أدوات عامّة، لا تصميم)
+ *
+ *   Motion.init();                      // يفعّل كل شيء موجود في الصفحة
+ *
+ * السمات التي يقرؤها من HTML:
+ *   data-split="char|word"   عنوان يُقطَّع ويصعد من خلف قناع
+ *   data-reveal              عنصر يظهر عند دخوله الشاشة
+ *   data-d="1|2|3"           تأخير تتابعي للكشف
+ *   data-magnet              زر ينجذب نحو المؤشر
+ *   data-count="1280"        رقم يعدّ تصاعدياً عند الظهور
+ *   data-parallax="0.25"     عنصر يتحرّك بسرعة مختلفة
+ *   data-marquee             شريط لانهائي (يكرّر محتواه تلقائياً)
+ *
+ * يحتاج base.css. الحركة تحترم prefers-reduced-motion.
+ */
+(function (global) {
+  'use strict';
+
+  var Motion = {};
+  var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var touch = matchMedia('(hover: none)').matches;
+
+  /* ── تقطيع النص ───────────────────────────────────────────── */
+  Motion.split = function (el) {
+    if (el.dataset.splitDone) return;
+    var by = el.dataset.split === 'char' ? 'char' : 'word';
+    var txt = el.textContent.replace(/\s+/g, ' ').trim();
+    var parts = by === 'char' ? Array.from(txt) : txt.split(' ');
+    el.textContent = '';
+    parts.forEach(function (ch, i) {
+      var mask = document.createElement('span');
+      mask.className = 'm-o';
+      var inner = document.createElement('span');
+      inner.className = 'm-c';
+      inner.textContent = ch;
+      inner.style.transitionDelay = (i * (by === 'char' ? 0.026 : 0.055)) + 's';
+      mask.appendChild(inner);
+      el.appendChild(mask);
+      if (by === 'word' &amp;&amp; i &lt; parts.length - 1) {
+        el.appendChild(document.createTextNode(' '));
+      }
+    });
+    el.classList.add('m-split');
+    el.dataset.splitDone = '1';
+  };
+
+  /* ── الكشف عند الدخول ─────────────────────────────────────── */
+  Motion.reveal = function (root) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        e.target.classList.add('in');
+        if (e.target.dataset.count) countUp(e.target);
+        io.unobserve(e.target);
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
+    (root || document).querySelectorAll('[data-reveal],[data-split],[data-count]')
+      .forEach(function (n) { io.observe(n); });
+    return io;
+  };
+
+  function countUp(el) {
+    var to = parseFloat(el.dataset.count) || 0;
+    var dur = parseFloat(el.dataset.countDur) || 1600;
+    var suf = el.dataset.suffix || '';
+    var t0 = performance.now();
+    (function step(t) {
+      var k = Math.min(1, (t - t0) / dur);
+      var e = 1 - Math.pow(1 - k, 4);              // easeOutQuart
+      el.textContent = Math.round(to * e).toLocaleString('en-US') + suf;
+      if (k &lt; 1) requestAnimationFrame(step);
+    })(t0);
+  }
+
+  /* ── المؤشر المخصّص + الجذب ───────────────────────────────── */
+  Motion.cursor = function () {
+    if (touch || reduced) return null;
+    var dot = document.createElement('div'); dot.className = 'm-cur';
+    var ring = document.createElement('div'); ring.className = 'm-cur2';
+    document.body.appendChild(dot); document.body.appendChild(ring);
+    document.documentElement.classList.add('m-hascur');
+    var mx = innerWidth / 2, my = innerHeight / 2, bx = mx, by = my;
+
+    addEventListener('pointermove', function (e) {
+      mx = e.clientX; my = e.clientY;
+      dot.style.transform = 'translate(' + (mx - 3.5) + 'px,' + (my - 3.5) + 'px)';
+    });
+
+    (function loop() {
+      bx += (mx - bx) * 0.15; by += (my - by) * 0.15;
+      ring.style.transform = 'translate(' + (bx - 20) + 'px,' + (by - 20) + 'px)';
+      requestAnimationFrame(loop);
+    })();
+
+    document.querySelectorAll('a,button,[data-magnet],[data-hot]')
+      .forEach(function (el) {
+        el.addEventListener('pointerenter', function () { ring.classList.add('hot'); });
+        el.addEventListener('pointerleave', function () { ring.classList.remove('hot'); });
+      });
+
+    document.querySelectorAll('[data-magnet]').forEach(function (el) {
+      var k = parseFloat(el.dataset.magnet) || 0.28;
+      el.addEventListener('pointermove', function (e) {
+        var r = el.getBoundingClientRect();
+        el.style.transform = 'translate(' +
+          ((e.clientX - r.left - r.width / 2) * k).toFixed(1) + 'px,' +
+          ((e.clientY - r.top - r.height / 2) * k).toFixed(1) + 'px)';
+      });
+      el.addEventListener('pointerleave', function () { el.style.transform = ''; });
+    });
+    return { dot: dot, ring: ring };
+  };
+
+  /* ── الأشرطة اللانهائية ───────────────────────────────────── */
+  Motion.marquee = function (root) {
+    (root || document).querySelectorAll('[data-marquee]').forEach(function (el) {
+      if (el.dataset.mqDone) return;
+      var row = el.firstElementChild;
+      if (!row) return;
+      row.classList.add('m-mq-row');
+      var clone = row.cloneNode(true);
+      clone.setAttribute('aria-hidden', 'true');
+      el.appendChild(clone);
+      var sec = parseFloat(el.dataset.marquee) || 26;
+      row.style.animationDuration = clone.style.animationDuration = sec + 's';
+      if (el.dataset.dir === 'rtl') {
+        row.style.animationDirection = clone.style.animationDirection = 'reverse';
+      }
+      el.dataset.mqDone = '1';
+    });
+  };
+
+  /* ── اختلاف السرعة ────────────────────────────────────────── */
+  Motion.parallax = function () {
+    var items = [].slice.call(document.querySelectorAll('[data-parallax]'));
+    if (!items.length || reduced) return;
+    var E = global.Engine;
+    var run = function () {
+      items.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        if (r.bottom &lt; -200 || r.top &gt; innerHeight + 200) return;
+        var k = parseFloat(el.dataset.parallax) || 0.2;
+        var off = (r.top + r.height / 2 - innerHeight / 2) * -k;
+        el.style.transform = 'translate3d(0,' + off.toFixed(1) + 'px,0)';
+      });
+    };
+    if (E &amp;&amp; E.onFrame) E.onFrame(run);
+    else addEventListener('scroll', run, { passive: true });
+    run();
+  };
+
+  /* ── رأس يختفي عند النزول ─────────────────────────────────── */
+  Motion.header = function (sel) {
+    var h = document.querySelector(sel || 'header');
+    if (!h) return;
+    var last = 0;
+    var run = function () {
+      var y = (global.Engine &amp;&amp; global.Engine.mode !== 'native')
+        ? global.Engine.cur : scrollY;
+      h.classList.toggle('stuck', y &gt; 60);
+      h.classList.toggle('up', y &gt; last &amp;&amp; y &gt; 240);
+      last = y;
+    };
+    if (global.Engine &amp;&amp; global.Engine.onFrame) global.Engine.onFrame(run);
+    else addEventListener('scroll', run, { passive: true });
+  };
+
+  Motion.init = function (opt) {
+    opt = opt || {};
+    document.querySelectorAll('[data-split]').forEach(Motion.split);
+    Motion.reveal();
+    Motion.marquee();
+    Motion.parallax();
+    Motion.header(opt.header);
+    if (opt.cursor !== false) Motion.cursor();
+    if (opt.grain !== false) {
+      var g = document.createElement('div');
+      g.className = 'm-grain';
+      document.body.appendChild(g);
+    }
+    return Motion;
+  };
+
+  global.Motion = Motion;
+})(window);
+</pre></body></html>

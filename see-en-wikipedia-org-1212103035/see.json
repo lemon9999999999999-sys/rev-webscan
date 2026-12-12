@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Lavandula",
+ "shots": [
+  "s0.jpg"
+ ],
+ "status": 200,
+ "title": "",
+ "text": "{\"type\":\"standard\",\"title\":\"Lavandula\",\"displaytitle\":\"<i>Lavandula</i>\",\"namespace\":{\"id\":0,\"text\":\"\"},\"wikibase_item\":\"Q171892\",\"titles\":{\"canonical\":\"Lavandula\",\"normalized\":\"Lavandula\",\"display\":\"<i>Lavandula</i>\"},\"pageid\":17643,\"thumbnail\":{\"source\":\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Single_lavender_flower02.jpg/330px-Single_lavender_flower02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail\",\"width\":330,\"height\":248},\"originalimage\":{\"source\":\"https://upload.wikimedia.org/wikipedia/commons/7/7e/Single_lavender_flower02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\",\"width\":1600,\"height\":1200},\"lang\":\"en\",\"dir\":\"ltr\",\"revision\":\"1385632032\",\"tid\":\"f59dfaa9-e012-11f1-87cc-8f283936ffae\",\"timestamp\":\"2026-11-14T10:05:46Z\",\"description\":\"Genus of plants\",\"description_source\":\"local\",\"content_urls\":{\"desktop\":{\"page\":\"https://en.wikipedia.org/wiki/Lavandula\",\"revisions\":\"https://en.wikipedia.org/wiki/Lavandula?action=history\",\"edit\":\"https://en.wikipedia.org/wiki/Lavandula?action=edit\",\"talk\":\"https://en.wikipedia.org/wiki/Talk:Lavandula\"},\"mobile\":{\"page\":\"https://en.wikipedia.org/wiki/Lavandula\",\"revisions\":\"https://en.wikipedia.org/wiki/Special:History/Lavandula\",\"edit\":\"https://en.wikipedia.org/wiki/Lavandula?action=edit\",\"talk\":\"https://en.wikipedia.org/wiki/Talk:Lavandula\"}},\"extract\":\"Lavandula is a genus of 47 known species of perennial flowering plants in the sage family, Lamiaceae. It is native to regions of the Iberian Peninsula and Mediterranean coastline, the Middle East, extending to the Indian subcontinent.\",\"extract_html\":\"<p><i><b>Lavandula</b></i> is a genus of 47 known species of perennial flowering plants in the sage family, Lamiaceae. It is native to regions of the Iberian Peninsula and Mediterranean coastline, the Middle East, extending to the Indian subcontinent.</p>\"}",
+ "chars": 1901,
+ "nodes": 7,
+ "height": 900,
+ "width": 1440,
+ "links": [],
+ "imgs": [],
+ "heads": [],
+ "brokenImg": 0,
+ "lang": "",
+ "desc": "",
+ "scrollStops": [
+  0
+ ],
+ "html": 2140,
+ "console": []
+}

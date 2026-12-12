@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Rose",
+ "shots": [
+  "s0.jpg"
+ ],
+ "status": 200,
+ "title": "",
+ "text": "{\"type\":\"standard\",\"title\":\"Rose\",\"displaytitle\":\"<span lang=\\\"en\\\" dir=\\\"ltr\\\"><span class=\\\"mw-page-title-main\\\">Rose</span></span>\",\"namespace\":{\"id\":0,\"text\":\"\"},\"wikibase_item\":\"Q34687\",\"titles\":{\"canonical\":\"Rose\",\"normalized\":\"Rose\",\"display\":\"<span lang=\\\"en\\\" dir=\\\"ltr\\\"><span class=\\\"mw-page-title-main\\\">Rose</span></span>\"},\"pageid\":26537,\"thumbnail\":{\"source\":\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Rosa_rubiginosa_1.jpg/330px-Rosa_rubiginosa_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail\",\"width\":330,\"height\":306},\"originalimage\":{\"source\":\"https://upload.wikimedia.org/wikipedia/commons/e/e6/Rosa_rubiginosa_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\",\"width\":1800,\"height\":1671},\"lang\":\"en\",\"dir\":\"ltr\",\"revision\":\"1382352956\",\"tid\":\"4d600878-d29e-11f1-a358-408b83057e68\",\"timestamp\":\"2026-10-28T07:07:57Z\",\"description\":\"Genus of flowering plants\",\"description_source\":\"local\",\"content_urls\":{\"desktop\":{\"page\":\"https://en.wikipedia.org/wiki/Rose\",\"revisions\":\"https://en.wikipedia.org/wiki/Rose?action=history\",\"edit\":\"https://en.wikipedia.org/wiki/Rose?action=edit\",\"talk\":\"https://en.wikipedia.org/wiki/Talk:Rose\"},\"mobile\":{\"page\":\"https://en.wikipedia.org/wiki/Rose\",\"revisions\":\"https://en.wikipedia.org/wiki/Special:History/Rose\",\"edit\":\"https://en.wikipedia.org/wiki/Rose?action=edit\",\"talk\":\"https://en.wikipedia.org/wiki/Talk:Rose\"}},\"extract\":\"A rose is either a woody perennial flowering plant of the genus Rosa, in the family Rosaceae, or the flower it bears. There are over three hundred species and tens of thousands of cultivars. The plants range in size and form, from trailing and erect shrubs to climbers up to 7 metres (23 ft) in height. Sharp prickles appear on the stems of many species. Their flowers vary in size and shape and are usually large and showy, in colours ranging from white through pinks, reds, oranges and yellows.\",\"extract_html\":\"<p>A <b>rose</b> is either a woody perennial flowering plant of the genus <i><b>Rosa</b></i>, in the family Rosaceae, or the flower it bears. There are over three hundred species and tens of thousands of cultivars. The plants range in size and form, from trailing and erect shrubs to climbers up to 7 metres (23 ft) in height. Sharp prickles appear on the stems of many species. Their flowers vary in size and shape and are usually large and showy, in colours ranging from white through pinks, reds, oranges and yellows.</p>\"}",
+ "chars": 2499,
+ "nodes": 7,
+ "height": 900,
+ "width": 1440,
+ "links": [],
+ "imgs": [],
+ "heads": [],
+ "brokenImg": 0,
+ "lang": "",
+ "desc": "",
+ "scrollStops": [
+  0
+ ],
+ "html": 2784,
+ "console": []
+}

@@ -1,0 +1,472 @@
+<!DOCTYPE html><html lang="en" dir="ltr" data-scroll="hijack" class="m-hascur ready" style="--p: 0.0000;"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kalaam Industrial — Industrial design studio for objects that last</title>
+<meta name="description" content="Kalaam Industrial is an independent industrial design studio. We take products from field research to first-article inspection: dials, lamps, chairs and the tooling behind them.">
+<meta name="theme-color" content="#070708">
+<meta property="og:title" content="Kalaam Industrial — Objects that outlast their launch">
+<meta property="og:description" content="Independent industrial design studio: research, form, engineering and release for durable, repairable products.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070708'/%3E%3Cpath d='M9 7v18M9 17l11-10M12.5 14l9.5 11' stroke='%23fbfbfa' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="preload" href="fonts/plex-400.woff2" as="font" type="font/woff2" crossorigin="">
+<link rel="stylesheet" href="assets/base.css">
+<link rel="stylesheet" href="assets/tone.css">
+<link rel="stylesheet" href="assets/site.css">
+<script type="importmap">
+{ "imports": {
+    "three": "./vendor/three.module.min.js",
+    "three/addons/": "./vendor/addons/"
+} }
+</script>
+</head>
+<body>
+
+<div class="pre done" aria-hidden="true">
+  <span class="pre-brand">Kalaam Industrial</span>
+  <span class="pre-count"><b id="preN">100</b>%</span>
+</div>
+
+<canvas id="gl" class="gl-bg" aria-hidden="true" data-engine="three.js r169" width="1440" height="900" style="width: 1440px; height: 900px;"></canvas>
+
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="Kalaam Industrial — back to top">
+      <svg class="brand-mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+        <rect x="1" y="1" width="30" height="30" rx="8" fill="none" stroke="currentColor" stroke-width="1.6"></rect>
+        <path d="M10 7.5v17M10 16.5 21.5 7.5M13.6 14l8.4 10.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"></path>
+      </svg>
+      <span class="brand-name">Kalaam<i>Industrial</i></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a class="ul" href="#philosophy">Philosophy</a>
+      <a class="ul" href="#work">Work</a>
+      <a class="ul" href="#process">Process</a>
+      <a class="ul" href="#team">Team</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="btn btn--accent" href="#contact" data-magnet="0.22"><span>Start a project</span></a>
+      <button class="btn btn--line menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu"><span>Menu</span></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true" inert="">
+  <div class="menu-in">
+    <p class="eyebrow">Index</p>
+    <ul class="menu-list">
+      <li><a href="#top"><span>00</span>Studio</a></li>
+      <li><a href="#philosophy"><span>01</span>Philosophy</a></li>
+      <li><a href="#work"><span>02</span>Selected work</a></li>
+      <li><a href="#process"><span>03</span>Process</a></li>
+      <li><a href="#team"><span>04</span>Team</a></li>
+      <li><a href="#contact"><span>05</span>Contact</a></li>
+    </ul>
+    <div class="menu-foot">
+      <a href="mailto:studio@kalaam-industrial.com">studio@kalaam-industrial.com</a>
+      <span>Foundry Row, Unit 3 — open Mon–Fri, 9:00–18:00</span>
+    </div>
+  </div>
+</div>
+
+<div class="viewport" style="position: fixed; inset: 0px; overflow: hidden;">
+<main class="content" data-track="" style="will-change: transform; transform: translate3d(0px, 0px, 0px);">
+
+  <!-- ───────────── HERO ───────────── -->
+  <section class="hero scrim" id="top" style="--hy: 0.000;">
+    <div class="hero-body">
+      <p class="eyebrow in" data-reveal=""><i class="dot"></i> Independent industrial design studio · Est. 2014</p>
+      <h1 class="hero-title type-hero m-split in" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">We</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">design</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">objects</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">that</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.22s;">outlast</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.275s;">their</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.33s;">launch.</span></span></h1>
+      <div class="hero-row">
+        <p class="type-lede hero-lede in" data-reveal="" data-d="2">
+          Kalaam Industrial is a 22-person studio that takes products from field research to first-article inspection: dials, lamps, chairs, and the tooling that makes them. We stay until the thousandth unit passes.
+        </p>
+        <div class="hero-actions in" data-reveal="" data-d="3">
+          <a class="btn btn--accent btn--lg" href="#contact" data-magnet="0.25"><span>Start a project</span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg></a>
+          <a class="btn btn--line btn--lg" href="#work" data-magnet="0.25"><span>See selected work</span></a>
+        </div>
+      </div>
+      <dl class="hero-meta in" data-reveal="" data-d="4">
+        <div><dt>People</dt><dd>22 designers &amp; engineers</dd></div>
+        <div><dt>In production</dt><dd>140+ products</dd></div>
+        <div><dt>Materials lab</dt><dd>9 processes in-house</dd></div>
+        <div class="hero-scroll"><dt>Scroll</dt><dd><span class="scroll-line"></span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ───────────── DISCIPLINES STRIP ───────────── -->
+  <section class="strip band-ink" aria-label="Disciplines">
+    <div data-marquee="42" data-mq-done="1">
+      <div class="strip-row m-mq-row" style="animation-duration: 42s;">
+        <span>Product design</span><i></i><span>CMF</span><i></i><span>Tooling strategy</span><i></i>
+        <span>Rapid prototyping</span><i></i><span>Design for repair</span><i></i><span>Packaging</span><i></i>
+        <span>Service manuals</span><i></i>
+      </div>
+    <div class="strip-row m-mq-row" aria-hidden="true" style="animation-duration: 42s;">
+        <span>Product design</span><i></i><span>CMF</span><i></i><span>Tooling strategy</span><i></i>
+        <span>Rapid prototyping</span><i></i><span>Design for repair</span><i></i><span>Packaging</span><i></i>
+        <span>Service manuals</span><i></i>
+      </div></div>
+  </section>
+
+  <!-- ───────────── PHILOSOPHY ───────────── -->
+  <section class="phil band-paper" id="philosophy">
+    <div class="wrap">
+      <div class="phil-top">
+        <div class="phil-copy">
+          <p class="eyebrow" data-reveal=""><span>01</span> Philosophy</p>
+          <h2 class="h2 m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">Good</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">design</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">is</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">mostly</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.22s;">decisions</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.275s;">nobody</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.33s;">notices.</span></span></h2>
+          <p class="type-lede" data-reveal="" data-d="2">
+            A dial that clicks at exactly the right resistance. A seam that sits flush after ten years of use. A housing that opens with one hex key. None of this shows up in a render, and all of it decides whether people keep a product or throw it out.
+          </p>
+          <p class="type-lede" data-reveal="" data-d="3">
+            We design the way a good workshop works: hold the part, test the joint, break the sample, then draw the final line.
+          </p>
+        </div>
+        <figure class="fig slab-ink" data-reveal="scale">
+          <figcaption class="fig-cap"><span>Fig. 00</span> Control knob, section A–A</figcaption>
+          <svg id="figKnob" class="fig-svg" viewBox="0 0 480 420" role="img" aria-label="Technical section drawing of a knurled control knob with dimensions">
+            <defs>
+              <clipPath id="knobClip"><path d="M150 340V156Q150 112 194 104H286Q330 112 330 156V340Z"></path></clipPath>
+            </defs>
+            <g id="knobHatch" clip-path="url(#knobClip)" class="hatch"><line x1="90" y1="346" x2="340" y2="96"></line><line x1="99" y1="346" x2="349" y2="96"></line><line x1="108" y1="346" x2="358" y2="96"></line><line x1="117" y1="346" x2="367" y2="96"></line><line x1="126" y1="346" x2="376" y2="96"></line><line x1="135" y1="346" x2="385" y2="96"></line><line x1="144" y1="346" x2="394" y2="96"></line><line x1="153" y1="346" x2="403" y2="96"></line><line x1="162" y1="346" x2="412" y2="96"></line><line x1="171" y1="346" x2="421" y2="96"></line><line x1="180" y1="346" x2="430" y2="96"></line><line x1="189" y1="346" x2="439" y2="96"></line><line x1="198" y1="346" x2="448" y2="96"></line><line x1="207" y1="346" x2="457" y2="96"></line><line x1="216" y1="346" x2="466" y2="96"></line><line x1="225" y1="346" x2="475" y2="96"></line><line x1="234" y1="346" x2="484" y2="96"></line><line x1="243" y1="346" x2="493" y2="96"></line><line x1="252" y1="346" x2="502" y2="96"></line><line x1="261" y1="346" x2="511" y2="96"></line><line x1="270" y1="346" x2="520" y2="96"></line><line x1="279" y1="346" x2="529" y2="96"></line><line x1="288" y1="346" x2="538" y2="96"></line><line x1="297" y1="346" x2="547" y2="96"></line><line x1="306" y1="346" x2="556" y2="96"></line><line x1="315" y1="346" x2="565" y2="96"></line><line x1="324" y1="346" x2="574" y2="96"></line><line x1="333" y1="346" x2="583" y2="96"></line><line x1="342" y1="346" x2="592" y2="96"></line><line x1="351" y1="346" x2="601" y2="96"></line><line x1="360" y1="346" x2="610" y2="96"></line><line x1="369" y1="346" x2="619" y2="96"></line></g>
+            <path class="dr" pathLength="1" d="M150 340V156Q150 112 194 104H286Q330 112 330 156V340Z"></path>
+            <path class="dr fillink" pathLength="1" d="M196 340V212Q196 192 216 192H264Q284 192 284 212V340"></path>
+            <path class="dash" d="M240 52V400"></path>
+            <g id="knobKnurl" class="knurl"><line x1="143" y1="172" x2="150" y2="172"></line><line x1="330" y1="172" x2="337" y2="172"></line><line x1="143" y1="178" x2="150" y2="178"></line><line x1="330" y1="178" x2="337" y2="178"></line><line x1="143" y1="184" x2="150" y2="184"></line><line x1="330" y1="184" x2="337" y2="184"></line><line x1="143" y1="190" x2="150" y2="190"></line><line x1="330" y1="190" x2="337" y2="190"></line><line x1="143" y1="196" x2="150" y2="196"></line><line x1="330" y1="196" x2="337" y2="196"></line><line x1="143" y1="202" x2="150" y2="202"></line><line x1="330" y1="202" x2="337" y2="202"></line><line x1="143" y1="208" x2="150" y2="208"></line><line x1="330" y1="208" x2="337" y2="208"></line><line x1="143" y1="214" x2="150" y2="214"></line><line x1="330" y1="214" x2="337" y2="214"></line><line x1="143" y1="220" x2="150" y2="220"></line><line x1="330" y1="220" x2="337" y2="220"></line><line x1="143" y1="226" x2="150" y2="226"></line><line x1="330" y1="226" x2="337" y2="226"></line><line x1="143" y1="232" x2="150" y2="232"></line><line x1="330" y1="232" x2="337" y2="232"></line><line x1="143" y1="238" x2="150" y2="238"></line><line x1="330" y1="238" x2="337" y2="238"></line><line x1="143" y1="244" x2="150" y2="244"></line><line x1="330" y1="244" x2="337" y2="244"></line><line x1="143" y1="250" x2="150" y2="250"></line><line x1="330" y1="250" x2="337" y2="250"></line><line x1="143" y1="256" x2="150" y2="256"></line><line x1="330" y1="256" x2="337" y2="256"></line><line x1="143" y1="262" x2="150" y2="262"></line><line x1="330" y1="262" x2="337" y2="262"></line><line x1="143" y1="268" x2="150" y2="268"></line><line x1="330" y1="268" x2="337" y2="268"></line><line x1="143" y1="274" x2="150" y2="274"></line><line x1="330" y1="274" x2="337" y2="274"></line><line x1="143" y1="280" x2="150" y2="280"></line><line x1="330" y1="280" x2="337" y2="280"></line><line x1="143" y1="286" x2="150" y2="286"></line><line x1="330" y1="286" x2="337" y2="286"></line><line x1="143" y1="292" x2="150" y2="292"></line><line x1="330" y1="292" x2="337" y2="292"></line><line x1="143" y1="298" x2="150" y2="298"></line><line x1="330" y1="298" x2="337" y2="298"></line><line x1="143" y1="304" x2="150" y2="304"></line><line x1="330" y1="304" x2="337" y2="304"></line><line x1="143" y1="310" x2="150" y2="310"></line><line x1="330" y1="310" x2="337" y2="310"></line><line x1="143" y1="316" x2="150" y2="316"></line><line x1="330" y1="316" x2="337" y2="316"></line><line x1="143" y1="322" x2="150" y2="322"></line><line x1="330" y1="322" x2="337" y2="322"></line><line x1="143" y1="328" x2="150" y2="328"></line><line x1="330" y1="328" x2="337" y2="328"></line></g>
+            <g class="dim">
+              <path d="M150 372H330M150 364v16M330 364v16"></path>
+              <text x="240" y="396" text-anchor="middle">Ø 46 mm</text>
+              <path d="M382 104V340M374 104h16M374 340h16"></path>
+              <text x="396" y="226" transform="rotate(90 396 226)" text-anchor="middle">58 mm</text>
+              <path class="acc" d="M330 150 410 92M410 92h44"></path>
+              <text x="454" y="86" text-anchor="end" class="acc">36× knurl</text>
+            </g>
+          </svg>
+        </figure>
+      </div>
+
+      <ul class="principles">
+        <li class="card-ink principle" data-reveal="" data-d="1">
+          <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true" class="ico"><path d="M3 22l13-6 13 6-13 6z"></path><path d="M3 16l13-6 13 6"></path><path d="M3 10 16 4l13 6-13 6z"></path></svg>
+          <h3>Honest material</h3>
+          <p>Metal reads as metal, resin as resin. We never paint over the truth of a part, because wear is part of an object's story and should look good getting there.</p>
+          <span class="tag">Anodise · Cast · Mould · Turn</span>
+        </li>
+        <li class="card-ink principle" data-reveal="" data-d="2">
+          <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true" class="ico"><circle cx="16" cy="16" r="11"></circle><path d="M9.5 16h13"></path><path d="M26 6a13 13 0 0 1 4 8M6 26a13 13 0 0 1-4-8"></path></svg>
+          <h3>Repair is a feature</h3>
+          <p>Every fastener is reachable, every seal replaceable. We write the service manual before the housing is frozen, so the product can be opened by the person who owns it.</p>
+          <span class="tag">Hex keys · Snap-fits · Spares</span>
+        </li>
+        <li class="card-ink principle" data-reveal="" data-d="3">
+          <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true" class="ico"><rect x="4" y="4" width="15" height="15"></rect><rect x="13" y="13" width="15" height="15"></rect></svg>
+          <h3>Fewer, better parts</h3>
+          <p>Our last three products shipped with 38% fewer components than the client's brief assumed. Less to mould, less to assemble, less to break in a drawer.</p>
+          <span class="tag">−38% part count</span>
+        </li>
+      </ul>
+
+      <div class="stats slab-ink depth" id="stats">
+        <div class="stat"><b data-count="140" data-suffix="+">0</b><span>products in production</span></div>
+        <div class="stat"><b data-count="11">0</b><span>years in the workshop</span></div>
+        <div class="stat"><b data-count="38" data-suffix="%">0</b><span>average part-count reduction</span></div>
+        <div class="stat"><b data-count="96" data-suffix="%">0</b><span>tooling approved at first article</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── WORK (pinned stage) ───────────── -->
+  <section class="work" id="work" data-pin="" style="--screens: 4.3; --sp: 0.0000;">
+    <div class="stage" style="position: relative; will-change: transform; transform: translate3d(0px, 0px, 0px);">
+      <div class="work-head">
+        <p class="eyebrow"><span>02</span> Selected work</p>
+        <p class="work-count"><b id="workIdx">01</b> / 03</p>
+      </div>
+
+      <article class="scene on" data-i="0" aria-label="Project 1: Ferro Dial">
+        <div class="proj">
+          <div class="proj-main">
+            <p class="proj-meta"><span>01</span><span>Orrin Controls</span><span>2024</span><span>Home heating</span></p>
+            <h3 class="proj-name m-split" data-split="char" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">F</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.026s;">e</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.052s;">r</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.078s;">r</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.104s;">o</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.13s;"> </span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.156s;">D</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.182s;">i</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.208s;">a</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.234s;">l</span></span></h3>
+            <p class="proj-lede">Orrin's old thermostat hid six functions behind one button and two menus. We replaced the screen with a single machined dial: turn to set, press to confirm, one tactile detent every half degree.</p>
+            <dl class="specs">
+              <div><dt>Material</dt><dd>6061 aluminium, hard-anodised</dd></div>
+              <div><dt>Process</dt><dd>CNC turned, rolled knurl</dd></div>
+              <div><dt>Weight</dt><dd>148 g</dd></div>
+              <div><dt>Volume</dt><dd>40,000 units / year</dd></div>
+            </dl>
+            <p class="proj-result"><b>−31%</b> support calls in the first year, with no manual change.</p>
+          </div>
+          <figure class="proj-fig">
+            <svg id="figDial" viewBox="0 0 400 300" role="img" aria-label="Technical drawing of the Ferro Dial, front view with scale ticks">
+              <g class="dash"><path d="M200 18V282M60 150H340"></path></g>
+              <circle class="dr" pathLength="1" cx="200" cy="150" r="112"></circle>
+              <circle class="dr" pathLength="1" cx="200" cy="150" r="98"></circle>
+              <circle class="dr" pathLength="1" cx="200" cy="150" r="70"></circle>
+              <circle class="dr acc" pathLength="1" cx="200" cy="150" r="16"></circle>
+              <g id="dialTicks"><line x1="200" y1="70" x2="200" y2="55" stroke-width="1.8"></line><line x1="207.58254961904626" y1="63.33106126601814" x2="208.27979556102753" y2="55.36150368128418" stroke-width="1"></line><line x1="215.10739145702294" y1="64.3217254879379" x2="216.49657687835838" y2="56.44326346384024" stroke-width="1"></line><line x1="222.51725692391932" y1="65.96445311285106" x2="224.58780928473948" y2="58.237046502538504" stroke-width="1"></line><line x1="229.75575246933317" y1="68.24674199162598" x2="232.49191361593853" y2="60.72920102533871" stroke-width="1"></line><line x1="236.76778877144085" y1="71.15122252781146" x2="240.14873486536646" y2="63.90076023151826" stroke-width="1"></line><line x1="240" y1="80.7179676972449" x2="247.5" y2="67.72758664047832" stroke-width="1.8"></line><line x1="249.901149962541" y1="78.73377214685772" x2="254.4897614533494" y2="72.18055579254577" stroke-width="1"></line><line x1="255.92252204272893" y1="83.35413344864891" x2="261.0648229202212" y2="77.2257779036971" stroke-width="1"></line><line x1="261.5182899632296" y1="88.48171003677038" x2="267.175144212722" y2="82.824855787278" stroke-width="1"></line><line x1="266.6458665513511" y1="94.07747795727109" x2="272.7742220963029" y2="88.93517707977877" stroke-width="1"></line><line x1="271.26622785314225" y1="100.09885003745899" x2="277.81944420745424" y2="95.51023854665063" stroke-width="1"></line><line x1="269.28203230275506" y1="110" x2="282.2724133595217" y2="102.5" stroke-width="1.8"></line><line x1="278.84877747218854" y1="113.23221122855915" x2="286.09923976848177" y2="109.85126513463356" stroke-width="1"></line><line x1="281.753258008374" y1="120.24424753066683" x2="289.27079897466126" y2="117.50808638406147" stroke-width="1"></line><line x1="284.03554688714894" y1="127.48274307608071" x2="291.76295349746147" y2="125.41219071526054" stroke-width="1"></line><line x1="285.6782745120621" y1="134.89260854297706" x2="293.55673653615975" y2="133.50342312164162" stroke-width="1"></line><line x1="286.66893873398186" y1="142.41745038095374" x2="294.63849631871585" y2="141.72020443897247" stroke-width="1"></line><line x1="280" y1="150" x2="295" y2="150" stroke-width="1.8"></line><line x1="286.66893873398186" y1="157.58254961904626" x2="294.63849631871585" y2="158.27979556102753" stroke-width="1"></line><line x1="285.6782745120621" y1="165.10739145702294" x2="293.55673653615975" y2="166.49657687835838" stroke-width="1"></line><line x1="284.03554688714894" y1="172.51725692391932" x2="291.76295349746147" y2="174.58780928473948" stroke-width="1"></line><line x1="281.753258008374" y1="179.75575246933317" x2="289.27079897466126" y2="182.49191361593853" stroke-width="1"></line><line x1="278.84877747218854" y1="186.76778877144085" x2="286.09923976848177" y2="190.14873486536644" stroke-width="1"></line><line x1="269.2820323027551" y1="190" x2="282.2724133595217" y2="197.5" stroke-width="1.8"></line><line x1="271.2662278531423" y1="199.90114996254098" x2="277.81944420745424" y2="204.48976145334936" stroke-width="1"></line><line x1="266.6458665513511" y1="205.92252204272893" x2="272.7742220963029" y2="211.06482292022125" stroke-width="1"></line><line x1="261.5182899632296" y1="211.51828996322962" x2="267.175144212722" y2="217.175144212722" stroke-width="1"></line><line x1="255.92252204272893" y1="216.64586655135108" x2="261.0648229202213" y2="222.7742220963029" stroke-width="1"></line><line x1="249.901149962541" y1="221.2662278531423" x2="254.48976145334936" y2="227.81944420745424" stroke-width="1"></line><line x1="240" y1="219.2820323027551" x2="247.5" y2="232.2724133595217" stroke-width="1.8"></line><line x1="236.76778877144085" y1="228.84877747218854" x2="240.14873486536646" y2="236.09923976848174" stroke-width="1"></line><line x1="229.75575246933317" y1="231.75325800837402" x2="232.49191361593853" y2="239.2707989746613" stroke-width="1"></line><line x1="222.51725692391932" y1="234.03554688714894" x2="224.58780928473948" y2="241.76295349746147" stroke-width="1"></line><line x1="215.10739145702297" y1="235.6782745120621" x2="216.4965768783584" y2="243.55673653615975" stroke-width="1"></line><line x1="207.58254961904626" y1="236.66893873398186" x2="208.27979556102753" y2="244.63849631871582" stroke-width="1"></line><line x1="200" y1="230" x2="200" y2="245" stroke-width="1.8"></line><line x1="192.41745038095377" y1="236.66893873398186" x2="191.7202044389725" y2="244.63849631871582" stroke-width="1"></line><line x1="184.89260854297703" y1="235.6782745120621" x2="183.5034231216416" y2="243.55673653615975" stroke-width="1"></line><line x1="177.48274307608074" y1="234.03554688714894" x2="175.41219071526055" y2="241.7629534974615" stroke-width="1"></line><line x1="170.24424753066683" y1="231.75325800837402" x2="167.50808638406147" y2="239.27079897466132" stroke-width="1"></line><line x1="163.23221122855915" y1="228.84877747218854" x2="159.85126513463356" y2="236.09923976848177" stroke-width="1"></line><line x1="160" y1="219.28203230275508" x2="152.49999999999997" y2="232.27241335952164" stroke-width="1.8"></line><line x1="150.09885003745902" y1="221.2662278531423" x2="145.51023854665064" y2="227.81944420745424" stroke-width="1"></line><line x1="144.07747795727107" y1="216.6458665513511" x2="138.93517707977875" y2="222.7742220963029" stroke-width="1"></line><line x1="138.48171003677038" y1="211.51828996322965" x2="132.824855787278" y2="217.17514421272202" stroke-width="1"></line><line x1="133.35413344864892" y1="205.92252204272893" x2="127.2257779036971" y2="211.06482292022125" stroke-width="1"></line><line x1="128.73377214685775" y1="199.90114996254104" x2="122.1805557925458" y2="204.48976145334942" stroke-width="1"></line><line x1="130.71796769724492" y1="190.00000000000003" x2="117.72758664047835" y2="197.50000000000003" stroke-width="1.8"></line><line x1="121.15122252781144" y1="186.76778877144082" x2="113.90076023151823" y2="190.1487348653664" stroke-width="1"></line><line x1="118.24674199162598" y1="179.75575246933323" x2="110.72920102533872" y2="182.49191361593859" stroke-width="1"></line><line x1="115.96445311285106" y1="172.5172569239193" x2="108.2370465025385" y2="174.58780928473945" stroke-width="1"></line><line x1="114.3217254879379" y1="165.10739145702294" x2="106.44326346384024" y2="166.49657687835838" stroke-width="1"></line><line x1="113.33106126601814" y1="157.58254961904626" x2="105.36150368128418" y2="158.27979556102753" stroke-width="1"></line><line x1="120" y1="150" x2="105" y2="150" stroke-width="1.8"></line><line x1="113.33106126601814" y1="142.41745038095377" x2="105.36150368128418" y2="141.7202044389725" stroke-width="1"></line><line x1="114.3217254879379" y1="134.8926085429771" x2="106.44326346384022" y2="133.50342312164165" stroke-width="1"></line><line x1="115.96445311285105" y1="127.48274307608074" x2="108.2370465025385" y2="125.41219071526056" stroke-width="1"></line><line x1="118.24674199162598" y1="120.2442475306668" x2="110.72920102533871" y2="117.50808638406144" stroke-width="1"></line><line x1="121.15122252781143" y1="113.2322112285592" x2="113.90076023151822" y2="109.8512651346336" stroke-width="1"></line><line x1="130.71796769724492" y1="110" x2="117.72758664047834" y2="102.5" stroke-width="1.8"></line><line x1="128.73377214685772" y1="100.09885003745899" x2="122.18055579254577" y2="95.51023854665061" stroke-width="1"></line><line x1="133.3541334486489" y1="94.07747795727109" x2="127.2257779036971" y2="88.93517707977877" stroke-width="1"></line><line x1="138.48171003677035" y1="88.48171003677038" x2="132.82485578727795" y2="82.824855787278" stroke-width="1"></line><line x1="144.07747795727107" y1="83.35413344864892" x2="138.93517707977875" y2="77.2257779036971" stroke-width="1"></line><line x1="150.09885003745896" y1="78.73377214685773" x2="145.51023854665058" y2="72.1805557925458" stroke-width="1"></line><line x1="159.99999999999997" y1="80.71796769724493" x2="152.49999999999994" y2="67.72758664047835" stroke-width="1.8"></line><line x1="163.23221122855918" y1="71.15122252781144" x2="159.8512651346336" y2="63.90076023151825" stroke-width="1"></line><line x1="170.24424753066677" y1="68.24674199162598" x2="167.50808638406141" y2="60.729201025338725" stroke-width="1"></line><line x1="177.4827430760807" y1="65.96445311285106" x2="175.41219071526055" y2="58.237046502538504" stroke-width="1"></line><line x1="184.89260854297706" y1="64.3217254879379" x2="183.50342312164162" y2="56.44326346384024" stroke-width="1"></line><line x1="192.41745038095374" y1="63.33106126601814" x2="191.72020443897247" y2="55.36150368128418" stroke-width="1"></line></g>
+              <path class="acc pointer" d="M200 150 236 100"></path>
+              <g class="dim"><path d="M88 286H312M88 279v14M312 279v14"></path><text x="200" y="278" text-anchor="middle" style="display:none">Ø</text></g>
+            </svg>
+            <figcaption>Fig. 01 — Front view, 72 scale marks</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="scene" data-i="1" aria-label="Project 2: Tessel Lamp">
+        <div class="proj">
+          <div class="proj-main">
+            <p class="proj-meta"><span>02</span><span>Northgate Lighting</span><span>2023</span><span>Task lighting</span></p>
+            <h3 class="proj-name m-split" data-split="char" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">T</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.026s;">e</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.052s;">s</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.078s;">s</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.104s;">e</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.13s;">l</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.156s;"> </span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.182s;">L</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.208s;">a</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.234s;">m</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.26s;">p</span></span></h3>
+            <p class="proj-lede">Spring-balanced arms usually sag within two years. Tessel uses a friction cam inside a cast knuckle that tightens as it wears, so the head stays exactly where you left it for the life of the product.</p>
+            <dl class="specs">
+              <div><dt>Material</dt><dd>Die-cast zinc, PA12 diffuser</dd></div>
+              <div><dt>Process</dt><dd>HPDC, powder coat, SLS</dd></div>
+              <div><dt>Weight</dt><dd>1.2 kg</dd></div>
+              <div><dt>Durability</dt><dd>100,000 articulation cycles</dd></div>
+            </dl>
+            <p class="proj-result"><b>0</b> re-tensioning events across the full 100k-cycle lab test.</p>
+          </div>
+          <figure class="proj-fig">
+            <svg id="figLamp" viewBox="0 0 400 300" role="img" aria-label="Technical drawing of the Tessel Lamp: base, two articulated arms and shade">
+              <g class="dash"><path d="M40 270H360"></path></g>
+              <path class="dr" pathLength="1" d="M70 270V252Q70 244 80 244H168Q178 244 178 252V270"></path>
+              <path class="dr" pathLength="1" d="M124 244 112 150M132 244 120 150"></path>
+              <circle class="dr" pathLength="1" cx="116" cy="146" r="13"></circle>
+              <path class="dr" pathLength="1" d="M122 136 252 86M128 154 258 104"></path>
+              <circle class="dr acc" pathLength="1" cx="262" cy="94" r="11"></circle>
+              <path class="dr" pathLength="1" d="M268 84 322 58 350 104 292 124Z"></path>
+              <path class="dash" d="M300 124 276 258M350 104 372 232"></path>
+              <g class="dim"><path d="M116 22H350M116 15v14M350 15v14"></path><text x="233" y="14" text-anchor="middle">Reach 620 mm</text></g>
+            </svg>
+            <figcaption>Fig. 02 — Side elevation, knuckle at 38°</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="scene" data-i="2" aria-label="Project 3: Marrow Chair">
+        <div class="proj">
+          <div class="proj-main">
+            <p class="proj-meta"><span>03</span><span>Unit Seating</span><span>2025</span><span>Contract furniture</span></p>
+            <h3 class="proj-name m-split" data-split="char" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">M</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.026s;">a</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.052s;">r</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.078s;">r</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.104s;">o</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.13s;">w</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.156s;"> </span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.182s;">C</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.208s;">h</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.234s;">a</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.26s;">i</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.286s;">r</span></span></h3>
+            <p class="proj-lede">A stacking chair in one polymer with zero adhesive. A single recycled-nylon shot forms a hollow-rib back that flexes where you lean, stacks sixteen high, and is one material at end of life.</p>
+            <dl class="specs">
+              <div><dt>Material</dt><dd>100% recycled PA6</dd></div>
+              <div><dt>Process</dt><dd>Gas-assist injection moulding</dd></div>
+              <div><dt>Weight</dt><dd>3.4 kg</dd></div>
+              <div><dt>Stacking</dt><dd>16 high, no tools</dd></div>
+            </dl>
+            <p class="proj-result"><b>11 s</b> cycle time from a single tool, one material, no glue.</p>
+          </div>
+          <figure class="proj-fig">
+            <svg id="figChair" viewBox="0 0 400 300" role="img" aria-label="Technical drawing of the Marrow Chair in side profile with hollow rib back">
+              <g class="dash"><path d="M40 270H360"></path></g>
+              <path class="dr" pathLength="1" d="M96 168C140 178 214 178 268 164"></path>
+              <path class="dr" pathLength="1" d="M96 168V180C140 190 214 190 268 176V164"></path>
+              <path class="dr" pathLength="1" d="M268 164C284 124 296 84 292 40Q290 32 282 34C270 36 262 38 262 46C264 84 254 122 242 158"></path>
+              <path class="dr" pathLength="1" d="M110 184 86 270M122 186 100 270"></path>
+              <path class="dr" pathLength="1" d="M244 180 260 270M256 178 272 270"></path>
+              <g id="chairRibs" class="rib"><line x1="270.4" y1="151.6" x2="244" y2="146.8"></line><line x1="272.8" y1="139.2" x2="246" y2="135.6"></line><line x1="275.2" y1="126.80000000000001" x2="248" y2="124.4"></line><line x1="277.6" y1="114.4" x2="250" y2="113.19999999999999"></line><line x1="280" y1="102" x2="252" y2="102"></line><line x1="282.4" y1="89.60000000000001" x2="254" y2="90.8"></line><line x1="284.8" y1="77.2" x2="256" y2="79.60000000000001"></line><line x1="287.2" y1="64.8" x2="258" y2="68.39999999999999"></line><line x1="289.6" y1="52.39999999999999" x2="260" y2="57.2"></line></g>
+              <g class="dim"><path d="M336 34V270M328 34h16M328 270h16"></path><text x="350" y="152" transform="rotate(90 350 152)" text-anchor="middle">820 mm</text>
+              <path d="M52 168V270M44 168h16M44 270h16"></path><text x="40" y="222" transform="rotate(-90 40 222)" text-anchor="middle">450 mm</text></g>
+            </svg>
+            <figcaption>Fig. 03 — Side profile, hollow-rib back section</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <ol class="rail" aria-hidden="true"><li class="on"></li><li></li><li></li></ol>
+    </div>
+  </section>
+
+  <!-- ───────────── PROCESS ───────────── -->
+  <section class="proc band-paper" id="process">
+    <div class="wrap">
+      <div class="proc-head">
+        <div>
+          <p class="eyebrow" data-reveal=""><span>03</span> Process</p>
+          <h2 class="h2 m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">Four</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">stages.</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">One</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">accountable</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.22s;">team.</span></span></h2>
+        </div>
+        <p class="type-lede" data-reveal="" data-d="2">
+          Most projects run thirty weeks from first visit to first shipment. The same designers and engineers stay on from the first sketch to the last inspection report, so nothing gets lost between handoffs.
+        </p>
+      </div>
+
+      <ol class="steps">
+        <li class="step" data-reveal="" data-d="1">
+          <span class="step-n">01</span>
+          <h3>Observe</h3>
+          <p class="step-time">Weeks 1–3</p>
+          <p>We spend time where the product lives, in workshops, kitchens and plant rooms, and film how people use what they have today. The brief gets rewritten around what actually fails.</p>
+          <ul><li>Field notes &amp; video log</li><li>Failure map</li><li>Rewritten brief</li></ul>
+        </li>
+        <li class="step" data-reveal="" data-d="2">
+          <span class="step-n">02</span>
+          <h3>Form</h3>
+          <p class="step-time">Weeks 4–8</p>
+          <p>Foam, clay and printed parts in your hands by week five. We test ten rough forms before we polish one, and we choose materials while the shape is still cheap to change.</p>
+          <ul><li>Ten hand models</li><li>Material &amp; finish board</li><li>Direction review</li></ul>
+        </li>
+        <li class="step" data-reveal="" data-d="3">
+          <span class="step-n">03</span>
+          <h3>Engineer</h3>
+          <p class="step-time">Weeks 9–20</p>
+          <p>Tolerance stacks, draft angles, tooling strategy. Our engineers sit at the same table as the designers, so nothing is quietly value-engineered away behind your back.</p>
+          <ul><li>Released CAD &amp; drawings</li><li>DFM report</li><li>Tooling RFQ pack</li></ul>
+        </li>
+        <li class="step" data-reveal="" data-d="4">
+          <span class="step-n">04</span>
+          <h3>Release</h3>
+          <p class="step-time">Weeks 21–30</p>
+          <p>We attend first-article inspection, sign off colour and finish, and write the service manual. The project ends when the first thousand units pass inspection, not when the files are sent.</p>
+          <ul><li>First-article report</li><li>Service manual</li><li>Packaging spec</li></ul>
+        </li>
+      </ol>
+
+      <div class="timeline slab-ink" data-reveal="scale">
+        <div class="tl-head"><span>Typical programme</span><span>30 weeks</span></div>
+        <div class="tl-grid" id="tlGrid" aria-hidden="true"><span>W1</span><span></span><span></span><span></span><span>W5</span><span></span><span></span><span></span><span></span><span>W10</span><span></span><span></span><span></span><span></span><span>W15</span><span></span><span></span><span></span><span></span><span>W20</span><span></span><span></span><span></span><span></span><span>W25</span><span></span><span></span><span></span><span></span><span>W30</span></div>
+        <div class="tl-bars">
+          <div class="tl-bar" style="--s:0;--w:3"><span>Observe</span></div>
+          <div class="tl-bar" style="--s:3;--w:5"><span>Form</span></div>
+          <div class="tl-bar" style="--s:8;--w:12"><span>Engineer</span></div>
+          <div class="tl-bar acc" style="--s:20;--w:10"><span>Release</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── MATERIALS STRIP ───────────── -->
+  <section class="mats band-ink" aria-label="Materials we work in">
+    <p class="eyebrow wrap" data-reveal=""><span>—</span> Materials we work in</p>
+    <div data-marquee="60" data-mq-done="1">
+      <div class="mats-row m-mq-row" style="animation-duration: 60s;">
+        <span>Anodised aluminium</span><i></i><span>Cast zinc</span><i></i><span>Recycled nylon</span><i></i>
+        <span>Beech ply</span><i></i><span>Borosilicate glass</span><i></i><span>Vegetable-tanned leather</span><i></i>
+      </div>
+    <div class="mats-row m-mq-row" aria-hidden="true" style="animation-duration: 60s;">
+        <span>Anodised aluminium</span><i></i><span>Cast zinc</span><i></i><span>Recycled nylon</span><i></i>
+        <span>Beech ply</span><i></i><span>Borosilicate glass</span><i></i><span>Vegetable-tanned leather</span><i></i>
+      </div></div>
+    <div data-marquee="48" data-dir="rtl" data-mq-done="1">
+      <div class="mats-row mats-row--b m-mq-row" style="animation-duration: 48s; animation-direction: reverse;">
+        <span>Stainless 316</span><i></i><span>Cork composite</span><i></i><span>Bio-resin</span><i></i>
+        <span>Powder-coated steel</span><i></i><span>Wool felt</span><i></i><span>Ceramic</span><i></i>
+      </div>
+    <div class="mats-row mats-row--b m-mq-row" aria-hidden="true" style="animation-duration: 48s; animation-direction: reverse;">
+        <span>Stainless 316</span><i></i><span>Cork composite</span><i></i><span>Bio-resin</span><i></i>
+        <span>Powder-coated steel</span><i></i><span>Wool felt</span><i></i><span>Ceramic</span><i></i>
+      </div></div>
+  </section>
+
+  <!-- ───────────── TEAM ───────────── -->
+  <section class="team band-paper" id="team">
+    <div class="wrap">
+      <div class="proc-head">
+        <div>
+          <p class="eyebrow" data-reveal=""><span>04</span> Team</p>
+          <h2 class="h2 m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">Twenty-two</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">people.</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">One</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">workshop</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.22s;">floor.</span></span></h2>
+        </div>
+        <p class="type-lede" data-reveal="" data-d="2">
+          Designers, mechanical engineers, model makers and a materials chemist share the same bench. Six of us you will meet in the first month.
+        </p>
+      </div>
+
+      <ul class="people" id="people">
+        <li class="person card-ink" data-reveal="" data-d="1" data-seed="11">
+          <svg class="tile" viewBox="0 0 240 180" aria-hidden="true"><rect width="240" height="180" fill="#0c0c10"></rect><line x1="15" y1="0" x2="15" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="45" y1="0" x2="45" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="75" y1="0" x2="75" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="105" y1="0" x2="105" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="135" y1="0" x2="135" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="165" y1="0" x2="165" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="195" y1="0" x2="195" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="225" y1="0" x2="225" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><path d="M92.05436772853136 140.511844240129A45.97715946659446 45.97715946659446 0 0 1 184.00868666172028 140.511844240129" fill="none" stroke="#8a95ff" stroke-width="3"></path><path d="M98.58510832395405 82.84678425639868A42.96220843587071 42.96220843587071 0 0 1 184.50952519569546 82.84678425639868" fill="none" stroke="#2b3dff" stroke-width="3"></path><rect x="140.86035085935146" y="102.95894957240671" width="26.36233394779265" height="14.309782214924828" fill="none" stroke="#fbfbfa" stroke-width="2"></rect><rect x="83.0781378862448" y="89.56679018447176" width="24.629035259597003" height="21.616056200993793" fill="none" stroke="#2b3dff" stroke-width="2"></rect><rect x="159.8611571295187" y="104.98649572115391" width="57.9778345990926" height="37.92264584640774" fill="none" stroke="#8a95ff" stroke-width="2"></rect><rect x="-3.1727087344042957" y="90.27168552996591" width="68.8388322358951" height="43.88265426869753" fill="none" stroke="#8a95ff" stroke-width="2"></rect><circle cx="120" cy="90" r="28.6376010668464" fill="#fbfbfa"></circle><circle cx="120" cy="90" r="14.948411602526903" fill="#070708"></circle></svg>
+          <div class="person-txt"><h3>Amira Vale</h3><p class="role">Founder · Design Director</p><p class="fun">Obsessed with detents. Anything that clicks just right.</p></div>
+        </li>
+        <li class="person card-ink" data-reveal="" data-d="2" data-seed="23">
+          <svg class="tile" viewBox="0 0 240 180" aria-hidden="true"><rect width="240" height="180" fill="#0c0c10"></rect><line x1="15" y1="0" x2="15" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="45" y1="0" x2="45" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="75" y1="0" x2="75" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="105" y1="0" x2="105" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="135" y1="0" x2="135" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="165" y1="0" x2="165" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="195" y1="0" x2="195" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="225" y1="0" x2="225" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><path d="M51.95180645864457 64.65194463729858A29.14213049504906 29.14213049504906 0 0 1 110.23606744874269 64.65194463729858" fill="none" stroke="#2b3dff" stroke-width="3"></path><rect x="157.78236562851816" y="17.286776464432478" width="87.76262392103672" height="4" fill="#8a95ff"></rect><circle cx="217.09164653904736" cy="138.88121327385306" r="21.278236580546945" fill="#2b3dff" fill-opacity="0.88"></circle><circle cx="110.47486972995102" cy="112.3494621925056" r="34.62523360643536" fill="#fbfbfa" fill-opacity="0.88"></circle><rect x="36.67543173208833" y="43.47154112905264" width="93.95574499964715" height="4" fill="#2b3dff"></rect><circle cx="120" cy="90" r="28.82949963537976" fill="#fbfbfa"></circle><circle cx="120" cy="90" r="14.722275542095304" fill="#070708"></circle></svg>
+          <div class="person-txt"><h3>Tomas Reyes</h3><p class="role">Head of Engineering</p><p class="fun">Draft angles, and the people who ignore them.</p></div>
+        </li>
+        <li class="person card-ink" data-reveal="" data-d="3" data-seed="37">
+          <svg class="tile" viewBox="0 0 240 180" aria-hidden="true"><rect width="240" height="180" fill="#0c0c10"></rect><line x1="15" y1="0" x2="15" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="45" y1="0" x2="45" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="75" y1="0" x2="75" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="105" y1="0" x2="105" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="135" y1="0" x2="135" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="165" y1="0" x2="165" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="195" y1="0" x2="195" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="225" y1="0" x2="225" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><circle cx="167.88055033423007" cy="46.50645203143358" r="24.294960249681026" fill="#fbfbfa" fill-opacity="1"></circle><rect x="123.22060299711302" y="87.4693727903068" width="78.69243894070388" height="4" fill="#2b3dff"></rect><circle cx="168.94130150787532" cy="151.36969431862235" r="31.94912268873304" fill="#fbfbfa" fill-opacity="0.88"></circle><circle cx="140.1074053067714" cy="126.21115549653769" r="11.83078450942412" fill="#fbfbfa" fill-opacity="0.88"></circle><circle cx="151.95250406861305" cy="61.9607041887939" r="28.597261988557875" fill="#8a95ff" fill-opacity="0.88"></circle><path d="M46.32410176284611 101.42725264281034A68.47355417720973 68.47355417720973 0 0 1 183.27121011726558 101.42725264281034" fill="none" stroke="#2b3dff" stroke-width="3"></path><circle cx="120" cy="90" r="32.464884132146835" fill="#fbfbfa"></circle><circle cx="120" cy="90" r="11.87919064797461" fill="#070708"></circle></svg>
+          <div class="person-txt"><h3>Noor Haddad</h3><p class="role">Materials &amp; Finish Lead</p><p class="fun">Anodise colours that survive a decade of keys.</p></div>
+        </li>
+        <li class="person card-ink" data-reveal="" data-d="1" data-seed="41">
+          <svg class="tile" viewBox="0 0 240 180" aria-hidden="true"><rect width="240" height="180" fill="#0c0c10"></rect><line x1="15" y1="0" x2="15" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="45" y1="0" x2="45" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="75" y1="0" x2="75" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="105" y1="0" x2="105" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="135" y1="0" x2="135" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="165" y1="0" x2="165" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="195" y1="0" x2="195" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="225" y1="0" x2="225" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><path d="M84.65910086687654 140.6837711557746A43.57847724761814 43.57847724761814 0 0 1 171.81605536211282 140.6837711557746" fill="none" stroke="#8a95ff" stroke-width="3"></path><rect x="0.8953476184979081" y="89.54496691469103" width="61.2448703404516" height="40.705564812256604" fill="none" stroke="#fbfbfa" stroke-width="2"></rect><rect x="85.43183792382479" y="46.62288472801447" width="50.67329615354538" height="4" fill="#8a95ff"></rect><rect x="58.92841944890097" y="54.29326456785202" width="73.76982121318579" height="4" fill="#fbfbfa"></rect><rect x="33.25728150550276" y="69.98800059314817" width="33.77862465567887" height="14.525373673638404" fill="none" stroke="#2b3dff" stroke-width="2"></rect><circle cx="26.184238754212856" cy="113.54293939098716" r="21.46862615691498" fill="#fbfbfa" fill-opacity="0.88"></circle><rect x="42.532588510308415" y="119.47772512584925" width="66.87845070213079" height="4" fill="#8a95ff"></rect><circle cx="120" cy="90" r="35.9745638188906" fill="#fbfbfa"></circle><circle cx="120" cy="90" r="10.43251108378172" fill="#070708"></circle></svg>
+          <div class="person-txt"><h3>Jun Okafor</h3><p class="role">Senior Industrial Designer</p><p class="fun">Hand models over renders. Always, every time.</p></div>
+        </li>
+        <li class="person card-ink" data-reveal="" data-d="2" data-seed="53">
+          <svg class="tile" viewBox="0 0 240 180" aria-hidden="true"><rect width="240" height="180" fill="#0c0c10"></rect><line x1="15" y1="0" x2="15" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="45" y1="0" x2="45" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="75" y1="0" x2="75" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="105" y1="0" x2="105" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="135" y1="0" x2="135" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="165" y1="0" x2="165" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="195" y1="0" x2="195" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="225" y1="0" x2="225" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><circle cx="213.16829913295805" cy="29.896699737757444" r="22.84976500319317" fill="#fbfbfa" fill-opacity="1"></circle><rect x="101.74455218343064" y="153.33420114591718" width="82.6444640353322" height="4" fill="#2b3dff"></rect><path d="M138.06342034135014 159.1917560622096A48.148109153844416 48.148109153844416 0 0 1 234.35963864903897 159.1917560622096" fill="none" stroke="#fbfbfa" stroke-width="3"></path><rect x="15.994987381156534" y="91.68545489758253" width="70.03316910415889" height="4" fill="#2b3dff"></rect><rect x="151.8575020087883" y="48.280509512871504" width="85.2861348837614" height="4" fill="#fbfbfa"></rect><circle cx="120" cy="90" r="33.796488523483276" fill="#fbfbfa"></circle><circle cx="120" cy="90" r="10.10406892746687" fill="#070708"></circle></svg>
+          <div class="person-txt"><h3>Priya Nandakumar</h3><p class="role">Prototyping Lead</p><p class="fun">Prints at 3 a.m. so you can hold it at 9.</p></div>
+        </li>
+        <li class="person card-ink" data-reveal="" data-d="3" data-seed="67">
+          <svg class="tile" viewBox="0 0 240 180" aria-hidden="true"><rect width="240" height="180" fill="#0c0c10"></rect><line x1="15" y1="0" x2="15" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="45" y1="0" x2="45" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="75" y1="0" x2="75" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="105" y1="0" x2="105" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="135" y1="0" x2="135" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="165" y1="0" x2="165" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="195" y1="0" x2="195" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><line x1="225" y1="0" x2="225" y2="180" stroke="#fbfbfa" stroke-opacity="0.07"></line><path d="M53.78190845157951 64.14000410959125A57.50216147955507 57.50216147955507 0 0 1 168.78623141068965 64.14000410959125" fill="none" stroke="#8a95ff" stroke-width="3"></path><rect x="134.01534177735448" y="13.602095222100616" width="49.47541543468833" height="33.61535023870058" fill="none" stroke="#8a95ff" stroke-width="2"></rect><rect x="34.99510798044503" y="44.91887407936156" width="53.44721173122525" height="24.210257407679023" fill="none" stroke="#fbfbfa" stroke-width="2"></rect><path d="M117.886918079108 72.96118881180882A22.45565008930862 22.45565008930862 0 0 1 162.79821825772524 72.96118881180882" fill="none" stroke="#2b3dff" stroke-width="3"></path><rect x="5.709437020588666" y="109.0938478265889" width="63.199946395121515" height="66.0595667707463" fill="none" stroke="#8a95ff" stroke-width="2"></rect><rect x="96.69080669572577" y="98.54472400946543" width="60.12944166455418" height="33.6870342352017" fill="none" stroke="#2b3dff" stroke-width="2"></rect><rect x="169.79540297202766" y="131.63681996241212" width="60.71490838378668" height="65.03616064923658" fill="none" stroke="#2b3dff" stroke-width="2"></rect><circle cx="120" cy="90" r="27.005935509689152" fill="#fbfbfa"></circle><circle cx="120" cy="90" r="16.838571967557073" fill="#070708"></circle></svg>
+          <div class="person-txt"><h3>Lars Ekberg</h3><p class="role">Manufacturing Liaison</p><p class="fun">Lives at the tooling shop. Brings the coffee.</p></div>
+        </li>
+      </ul>
+
+      <div class="hiring slab-ink" data-reveal="">
+        <div>
+          <p class="eyebrow"><i class="dot"></i> Now hiring</p>
+          <h3>Senior CMF designer · Mechanical engineer (DFM)</h3>
+        </div>
+        <a class="btn btn--accent" href="mailto:studio@kalaam-industrial.com?subject=Joining%20Kalaam" data-magnet="0.2"><span>Send a portfolio</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── CONTACT ───────────── -->
+  <section class="contact scrim" id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-copy">
+        <p class="eyebrow" data-reveal=""><span>05</span> Contact</p>
+        <h2 class="h2 h2--xl m-split" data-split="word" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">Bring</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.055s;">us</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.11s;">the</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.165s;">hard</span></span> <span class="m-o"><span class="m-c" style="transition-delay: 0.22s;">part.</span></span></h2>
+        <p class="type-lede" data-reveal="" data-d="2">
+          Tell us what you are trying to make and what keeps going wrong. We answer every brief within two working days, and the first call is free.
+        </p>
+        <ul class="contact-list" data-reveal="" data-d="3">
+          <li><span>Email</span><a class="ul" href="mailto:studio@kalaam-industrial.com">studio@kalaam-industrial.com</a></li>
+          <li><span>Studio</span><b>Foundry Row, Unit 3</b></li>
+          <li><span>Hours</span><b>Mon–Fri, 9:00–18:00</b></li>
+        </ul>
+      </div>
+      <form class="brief card-glass" id="brief" data-reveal="scale" novalidate="">
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required="" placeholder="Ada Lovelace" style=""></div>
+        <div class="field"><label for="f-mail">Email</label><input id="f-mail" name="email" type="email" autocomplete="email" required="" placeholder="ada@company.com" style=""></div>
+        <div class="field"><label for="f-brief">What are you making?</label><textarea id="f-brief" name="brief" rows="4" required="" placeholder="A short description of the product, the volume, and what is not working today." style=""></textarea></div>
+        <fieldset class="field">
+          <legend>Budget range</legend>
+          <div class="chips">
+            <label><input type="radio" name="budget" value="Under $50k" checked="" style=""><span>Under $50k</span></label>
+            <label><input type="radio" name="budget" value="$50–150k" style=""><span>$50–150k</span></label>
+            <label><input type="radio" name="budget" value="$150k+" style=""><span>$150k+</span></label>
+          </div>
+        </fieldset>
+        <div class="brief-foot">
+          <button class="btn btn--accent btn--lg" type="submit" data-magnet="0.2"><span>Send brief</span><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg></button>
+          <p class="brief-note" id="briefNote" role="status" aria-live="polite">No account, no newsletter. Just a reply from a person.</p>
+        </div>
+      </form>
+    </div>
+
+    <footer class="foot wrap">
+      <div class="foot-word type-mega m-split" data-split="char" aria-label="Kalaam" data-split-done="1"><span class="m-o"><span class="m-c" style="transition-delay: 0s;">K</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.026s;">A</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.052s;">L</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.078s;">A</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.104s;">A</span></span><span class="m-o"><span class="m-c" style="transition-delay: 0.13s;">M</span></span></div>
+      <div class="foot-row">
+        <span>© 2026 Kalaam Industrial Ltd.</span>
+        <nav aria-label="Footer">
+          <a class="ul" href="#philosophy">Philosophy</a>
+          <a class="ul" href="#work">Work</a>
+          <a class="ul" href="#process">Process</a>
+          <a class="ul" href="#team">Team</a>
+        </nav>
+        <a class="ul" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+  </section>
+
+</main>
+</div>
+
+<script src="assets/engine.js"></script>
+<script src="assets/motion.js"></script>
+<script src="assets/site.js"></script>
+<script type="module" src="assets/boot.js"></script>
+
+
+<div class="m-cur"></div><div class="m-cur2" style="transform: translate(700px, 430px);"></div><div class="m-grain"></div></body></html>

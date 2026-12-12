@@ -1,0 +1,322 @@
+KALAAM
+INDUSTRIAL
+PHILOSOPHY
+WORK
+PROCESS
+TEAM
+START A PROJECT
+MENU
+
+INDEPENDENT INDUSTRIAL DESIGN STUDIO · EST. 2014
+
+We design objects that outlast their launch.
+
+Kalaam Industrial is a 22-person studio that takes products from field research to first-article inspection: dials, lamps, chairs, and the tooling that makes them. We stay until the thousandth unit passes.
+
+START A PROJECT
+SEE SELECTED WORK
+PEOPLE
+22 designers & engineers
+IN PRODUCTION
+140+ products
+MATERIALS LAB
+9 processes in-house
+SCROLL
+PRODUCT DESIGN
+CMF
+TOOLING STRATEGY
+RAPID PROTOTYPING
+DESIGN FOR REPAIR
+PACKAGING
+SERVICE MANUALS
+PRODUCT DESIGN
+CMF
+TOOLING STRATEGY
+RAPID PROTOTYPING
+DESIGN FOR REPAIR
+PACKAGING
+SERVICE MANUALS
+
+01
+PHILOSOPHY
+
+Good design is mostly decisions nobody notices.
+
+A dial that clicks at exactly the right resistance. A seam that sits flush after ten years of use. A housing that opens with one hex key. None of this shows up in a render, and all of it decides whether people keep a product or throw it out.
+
+We design the way a good workshop works: hold the part, test the joint, break the sample, then draw the final line.
+
+FIG. 00
+CONTROL KNOB, SECTION A–A
+Ø 46 mm
+58 mm
+36× knurl
+Honest material
+
+Metal reads as metal, resin as resin. We never paint over the truth of a part, because wear is part of an object's story and should look good getting there.
+
+ANODISE · CAST · MOULD · TURN
+Repair is a feature
+
+Every fastener is reachable, every seal replaceable. We write the service manual before the housing is frozen, so the product can be opened by the person who owns it.
+
+HEX KEYS · SNAP-FITS · SPARES
+Fewer, better parts
+
+Our last three products shipped with 38% fewer components than the client's brief assumed. Less to mould, less to assemble, less to break in a drawer.
+
+−38% PART COUNT
+0
+PRODUCTS IN PRODUCTION
+0
+YEARS IN THE WORKSHOP
+0
+AVERAGE PART-COUNT REDUCTION
+0
+TOOLING APPROVED AT FIRST ARTICLE
+
+02
+SELECTED WORK
+
+01 / 03
+
+01
+ORRIN CONTROLS
+2024
+HOME HEATING
+
+Ferro Dial
+
+Orrin's old thermostat hid six functions behind one button and two menus. We replaced the screen with a single machined dial: turn to set, press to confirm, one tactile detent every half degree.
+
+MATERIAL
+6061 aluminium, hard-anodised
+PROCESS
+CNC turned, rolled knurl
+WEIGHT
+148 g
+VOLUME
+40,000 units / year
+
+−31%
+support calls in the first year, with no manual change.
+
+FIG. 01 — FRONT VIEW, 72 SCALE MARKS
+
+02
+NORTHGATE LIGHTING
+2023
+TASK LIGHTING
+
+Tessel Lamp
+
+Spring-balanced arms usually sag within two years. Tessel uses a friction cam inside a cast knuckle that tightens as it wears, so the head stays exactly where you left it for the life of the product.
+
+MATERIAL
+Die-cast zinc, PA12 diffuser
+PROCESS
+HPDC, powder coat, SLS
+WEIGHT
+1.2 kg
+DURABILITY
+100,000 articulation cycles
+
+0
+re-tensioning events across the full 100k-cycle lab test.
+
+Reach 620 mm
+FIG. 02 — SIDE ELEVATION, KNUCKLE AT 38°
+
+03
+UNIT SEATING
+2025
+CONTRACT FURNITURE
+
+Marrow Chair
+
+A stacking chair in one polymer with zero adhesive. A single recycled-nylon shot forms a hollow-rib back that flexes where you lean, stacks sixteen high, and is one material at end of life.
+
+MATERIAL
+100% recycled PA6
+PROCESS
+Gas-assist injection moulding
+WEIGHT
+3.4 kg
+STACKING
+16 high, no tools
+
+11 s
+cycle time from a single tool, one material, no glue.
+
+820 mm
+450 mm
+FIG. 03 — SIDE PROFILE, HOLLOW-RIB BACK SECTION
+
+03
+PROCESS
+
+Four stages. One accountable team.
+
+Most projects run thirty weeks from first visit to first shipment. The same designers and engineers stay on from the first sketch to the last inspection report, so nothing gets lost between handoffs.
+
+01
+Observe
+
+WEEKS 1–3
+
+We spend time where the product lives, in workshops, kitchens and plant rooms, and film how people use what they have today. The brief gets rewritten around what actually fails.
+
+FIELD NOTES & VIDEO LOG
+FAILURE MAP
+REWRITTEN BRIEF
+02
+Form
+
+WEEKS 4–8
+
+Foam, clay and printed parts in your hands by week five. We test ten rough forms before we polish one, and we choose materials while the shape is still cheap to change.
+
+TEN HAND MODELS
+MATERIAL & FINISH BOARD
+DIRECTION REVIEW
+03
+Engineer
+
+WEEKS 9–20
+
+Tolerance stacks, draft angles, tooling strategy. Our engineers sit at the same table as the designers, so nothing is quietly value-engineered away behind your back.
+
+RELEASED CAD & DRAWINGS
+DFM REPORT
+TOOLING RFQ PACK
+04
+Release
+
+WEEKS 21–30
+
+We attend first-article inspection, sign off colour and finish, and write the service manual. The project ends when the first thousand units pass inspection, not when the files are sent.
+
+FIRST-ARTICLE REPORT
+SERVICE MANUAL
+PACKAGING SPEC
+TYPICAL PROGRAMME
+30 WEEKS
+W1
+W5
+W10
+W15
+W20
+W25
+W30
+OBSERVE
+FORM
+ENGINEER
+RELEASE
+
+—
+MATERIALS WE WORK IN
+
+Anodised aluminium
+Cast zinc
+Recycled nylon
+Beech ply
+Borosilicate glass
+Vegetable-tanned leather
+Anodised aluminium
+Cast zinc
+Recycled nylon
+Beech ply
+Borosilicate glass
+Vegetable-tanned leather
+Stainless 316
+Cork composite
+Bio-resin
+Powder-coated steel
+Wool felt
+Ceramic
+Stainless 316
+Cork composite
+Bio-resin
+Powder-coated steel
+Wool felt
+Ceramic
+
+04
+TEAM
+
+Twenty-two people. One workshop floor.
+
+Designers, mechanical engineers, model makers and a materials chemist share the same bench. Six of us you will meet in the first month.
+
+Amira Vale
+
+FOUNDER · DESIGN DIRECTOR
+
+Obsessed with detents. Anything that clicks just right.
+
+Tomas Reyes
+
+HEAD OF ENGINEERING
+
+Draft angles, and the people who ignore them.
+
+Noor Haddad
+
+MATERIALS & FINISH LEAD
+
+Anodise colours that survive a decade of keys.
+
+Jun Okafor
+
+SENIOR INDUSTRIAL DESIGNER
+
+Hand models over renders. Always, every time.
+
+Priya Nandakumar
+
+PROTOTYPING LEAD
+
+Prints at 3 a.m. so you can hold it at 9.
+
+Lars Ekberg
+
+MANUFACTURING LIAISON
+
+Lives at the tooling shop. Brings the coffee.
+
+NOW HIRING
+
+Senior CMF designer · Mechanical engineer (DFM)
+SEND A PORTFOLIO
+
+05
+CONTACT
+
+Bring us the hard part.
+
+Tell us what you are trying to make and what keeps going wrong. We answer every brief within two working days, and the first call is free.
+
+EMAIL
+studio@kalaam-industrial.com
+STUDIO
+Foundry Row, Unit 3
+HOURS
+Mon–Fri, 9:00–18:00
+YOUR NAME
+EMAIL
+WHAT ARE YOU MAKING?
+BUDGET RANGE
+UNDER $50K
+$50–150K
+$150K+
+SEND BRIEF
+
+No account, no newsletter. Just a reply from a person.
+
+KALAAM
+© 2026 KALAAM INDUSTRIAL LTD.
+PHILOSOPHY
+WORK
+PROCESS
+TEAM
+BACK TO TOP ↑

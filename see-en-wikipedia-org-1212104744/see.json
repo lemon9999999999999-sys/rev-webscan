@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Tulip",
+ "shots": [
+  "s0.jpg"
+ ],
+ "status": 200,
+ "title": "",
+ "text": "{\"type\":\"standard\",\"title\":\"Tulip\",\"displaytitle\":\"<span lang=\\\"en\\\" dir=\\\"ltr\\\"><span class=\\\"mw-page-title-main\\\">Tulip</span></span>\",\"namespace\":{\"id\":0,\"text\":\"\"},\"wikibase_item\":\"Q93201\",\"titles\":{\"canonical\":\"Tulip\",\"normalized\":\"Tulip\",\"display\":\"<span lang=\\\"en\\\" dir=\\\"ltr\\\"><span class=\\\"mw-page-title-main\\\">Tulip</span></span>\"},\"pageid\":19595060,\"thumbnail\":{\"source\":\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG/330px-%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail\",\"width\":330,\"height\":226},\"originalimage\":{\"source\":\"https://upload.wikimedia.org/wikipedia/commons/9/9e/%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\",\"width\":2816,\"height\":1932},\"lang\":\"en\",\"dir\":\"ltr\",\"revision\":\"1389997733\",\"tid\":\"510377cf-f1cc-11f1-90af-f24dbe6a94a4\",\"timestamp\":\"2026-12-06T23:25:26Z\",\"description\":\"Genus of plants\",\"description_source\":\"local\",\"content_urls\":{\"desktop\":{\"page\":\"https://en.wikipedia.org/wiki/Tulip\",\"revisions\":\"https://en.wikipedia.org/wiki/Tulip?action=history\",\"edit\":\"https://en.wikipedia.org/wiki/Tulip?action=edit\",\"talk\":\"https://en.wikipedia.org/wiki/Talk:Tulip\"},\"mobile\":{\"page\":\"https://en.wikipedia.org/wiki/Tulip\",\"revisions\":\"https://en.wikipedia.org/wiki/Special:History/Tulip\",\"edit\":\"https://en.wikipedia.org/wiki/Tulip?action=edit\",\"talk\":\"https://en.wikipedia.org/wiki/Talk:Tulip\"}},\"extract\":\"Tulips are spring-blooming perennial herbaceous bulbiferous geophytes in the Tulipa genus. Their flowers are usually large, showy, and brightly coloured, generally red, orange, pink, yellow, or white. They often have a different coloured blotch at the base of the tepals, internally. Because of a degree of variability within the populations and a long history of cultivation, classification has been complex and controversial. The tulip is a member of the lily family, Liliaceae, along with 14 other genera, where it is most closely related to Amana, Erythronium, and Gagea in the tribe Lilieae.\",\"extract_html\":\"<p><b>Tulips</b> are spring-blooming perennial herbaceous bulbiferous geophytes in the <i><b>Tulipa</b></i> genus. Their flowers are usually large, showy, and brightly coloured, generally red, orange, pink, yellow, or white. They often have a different coloured blotch at the base of the tepals, internally. Because of a degree of variability within the populations and a long history of cultivation, classification has been complex and controversial. The tulip is a member of the lily family, Liliaceae, along with 14 other genera, where it is most closely related to <i>Amana</i>, <i>Erythronium</i>, and <i>Gagea</i> in the tribe Lilieae.</p>\"}",
+ "chars": 2801,
+ "nodes": 7,
+ "height": 900,
+ "width": 1440,
+ "links": [],
+ "imgs": [],
+ "heads": [],
+ "brokenImg": 0,
+ "lang": "",
+ "desc": "",
+ "scrollStops": [
+  0
+ ],
+ "html": 3112,
+ "console": []
+}

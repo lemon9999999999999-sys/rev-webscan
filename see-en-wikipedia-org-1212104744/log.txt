@@ -1,0 +1,1 @@
+shots=1 ok=True

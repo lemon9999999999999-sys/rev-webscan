@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "url": "https://en.wikipedia.org/api/rest_v1/page/summary/Olive",
+ "shots": [
+  "s0.jpg"
+ ],
+ "status": 200,
+ "title": "",
+ "text": "{\"type\":\"standard\",\"title\":\"Olive\",\"displaytitle\":\"<span lang=\\\"en\\\" dir=\\\"ltr\\\"><span class=\\\"mw-page-title-main\\\">Olive</span></span>\",\"namespace\":{\"id\":0,\"text\":\"\"},\"wikibase_item\":\"Q1621080\",\"titles\":{\"canonical\":\"Olive\",\"normalized\":\"Olive\",\"display\":\"<span lang=\\\"en\\\" dir=\\\"ltr\\\"><span class=\\\"mw-page-title-main\\\">Olive</span></span>\"},\"pageid\":22479,\"thumbnail\":{\"source\":\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Olivesfromjordan.jpg/330px-Olivesfromjordan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail\",\"width\":330,\"height\":334},\"originalimage\":{\"source\":\"https://upload.wikimedia.org/wikipedia/commons/8/84/Olivesfromjordan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled\",\"width\":494,\"height\":500},\"lang\":\"en\",\"dir\":\"ltr\",\"revision\":\"1389905112\",\"tid\":\"3646ec2d-f15f-11f1-a098-0db6790f183b\",\"timestamp\":\"2026-12-06T10:24:26Z\",\"description\":\"Fruit of a cultivated plant\",\"description_source\":\"local\",\"content_urls\":{\"desktop\":{\"page\":\"https://en.wikipedia.org/wiki/Olive\",\"revisions\":\"https://en.wikipedia.org/wiki/Olive?action=history\",\"edit\":\"https://en.wikipedia.org/wiki/Olive?action=edit\",\"talk\":\"https://en.wikipedia.org/wiki/Talk:Olive\"},\"mobile\":{\"page\":\"https://en.wikipedia.org/wiki/Olive\",\"revisions\":\"https://en.wikipedia.org/wiki/Special:History/Olive\",\"edit\":\"https://en.wikipedia.org/wiki/Olive?action=edit\",\"talk\":\"https://en.wikipedia.org/wiki/Talk:Olive\"}},\"extract\":\"The cultivated olive is a subspecies of subtropical evergreen tree in the family Oleaceae. Modern cultivars are traced primarily to the Near East, Aegean Sea, and Strait of Gibraltar. Olea europaea is the type species for its genus, Olea, which lends its name to the Oleaceae plant family. The olive fruit is classed botanically as a drupe, similar in structure and function to the cherry or peach. The term oil was originally synonymous with olive oil.\",\"extract_html\":\"<p>The cultivated <b>olive</b> is a subspecies of subtropical evergreen tree in the family Oleaceae. Modern cultivars are traced primarily to the Near East, Aegean Sea, and Strait of Gibraltar. <i>Olea europaea</i> is the type species for its genus, <i>Olea</i>, which lends its name to the Oleaceae plant family. The olive fruit is classed botanically as a drupe, similar in structure and function to the cherry or peach. The term oil was originally synonymous with olive oil.</p>\"}",
+ "chars": 2425,
+ "nodes": 7,
+ "height": 900,
+ "width": 1440,
+ "links": [],
+ "imgs": [],
+ "heads": [],
+ "brokenImg": 0,
+ "lang": "",
+ "desc": "",
+ "scrollStops": [
+  0
+ ],
+ "html": 2700,
+ "console": []
+}

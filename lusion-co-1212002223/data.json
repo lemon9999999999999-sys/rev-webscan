@@ -1,7 +1,7 @@
 {
  "url": "https://lusion.co",
- "scannedAt": "2026-12-11 23:50",
- "loadSeconds": 3.1,
+ "scannedAt": "2026-12-12 00:22",
+ "loadSeconds": 4.4,
  "meta": {
   "url": "https://lusion.co/",
   "title": "Lusion - Award Winning 3D and Interactive Web Studio",
@@ -140,7 +140,7 @@
    "maxW": "none",
    "grid": "",
    "flex": "",
-   "text": "0 0 0 1 2 3",
+   "text": "0 0 0 1 3 4",
    "depth": 0,
    "children": 1
   },
@@ -160,7 +160,7 @@
    "maxW": "none",
    "grid": "",
    "flex": "",
-   "text": "0 0 0 1 2 3",
+   "text": "0 0 0 1 3 4",
    "depth": 1,
    "children": 3
   }
@@ -1620,6 +1620,62 @@
   "hover": [],
   "scroll": [
    {
+    "el": "div.preloader-percent-digit",
+    "attr": "style",
+    "from": "transform: translateY(-49.3117%) translateY(-0.05em);",
+    "to": "transform: translateY(-49.4104%) translateY(-0.05em);",
+    "y": 0
+   },
+   {
+    "el": "button",
+    "attr": "style",
+    "from": "display: block; pointer-events: auto; opacity: 1; transform: translate",
+    "to": "display: block; pointer-events: auto; opacity: 1; transform: translate",
+    "y": 0
+   },
+   {
+    "el": "a.header-menu-link.--active",
+    "attr": "class",
+    "from": "header-menu-link",
+    "to": "header-menu-link --active",
+    "y": 0
+   },
+   {
+    "el": "div.footer-address-line-wrapper",
+    "attr": "style",
+    "from": "position: relative; overflow: hidden; display: flex; flex-direction: c",
+    "to": "position: relative; overflow: hidden; display: flex; flex-direction: c",
+    "y": 0
+   },
+   {
+    "el": "div.line",
+    "attr": "style",
+    "from": "display: block; text-align: start; width: 100%;",
+    "to": "display: block; text-align: start; width: 100%; position: relative; ov",
+    "y": 0
+   },
+   {
+    "el": "div",
+    "attr": "style",
+    "from": "",
+    "to": "display: inline-block; position: relative;",
+    "y": 0
+   },
+   {
+    "el": "span",
+    "attr": "style",
+    "from": "",
+    "to": "transform: translateZ(0px);",
+    "y": 0
+   },
+   {
+    "el": "iframe",
+    "attr": "style",
+    "from": "position:absolute;top:0;left:0;width:100%;height:100%;",
+    "to": "position: absolute; top: 0px; left: 0px; width: 1440px; height: 900px;",
+    "y": 0
+   },
+   {
     "el": "div.word",
     "attr": "style",
     "from": "display: inline-block;",
@@ -1631,62 +1687,6 @@
     "attr": "style",
     "from": "",
     "to": "transform: scale(0) rotate(0deg);",
-    "y": 0
-   },
-   {
-    "el": "div.char-wrapper",
-    "attr": "style",
-    "from": "display: inline-block;",
-    "to": "display: inline-block; transform: translate3d(0px, 0px, 0px);",
-    "y": 0
-   },
-   {
-    "el": "div.char",
-    "attr": "style",
-    "from": "display: inline-block;",
-    "to": "display: inline-block; transform: translate3d(0px, 0px, 0px);",
-    "y": 0
-   },
-   {
-    "el": "button",
-    "attr": "style",
-    "from": "",
-    "to": "display: none;",
-    "y": 0
-   },
-   {
-    "el": "div.home-reel-video-container-cross",
-    "attr": "style",
-    "from": "",
-    "to": "transform: translate3d(0px, 0em, 0px) scale(0) rotate(0deg);",
-    "y": 0
-   },
-   {
-    "el": "svg",
-    "attr": "style",
-    "from": "",
-    "to": "transform: translate3d(0px, 1.2em, 0px);",
-    "y": 0
-   },
-   {
-    "el": "div.home-reel-video-container-svg-wrapper",
-    "attr": "style",
-    "from": "",
-    "to": "transform: translate3d(0px, 0px, 0px);",
-    "y": 0
-   },
-   {
-    "el": "div",
-    "attr": "style",
-    "from": "",
-    "to": "transform: translateZ(0px);",
-    "y": 0
-   },
-   {
-    "el": "div.preloader-percent-digit",
-    "attr": "style",
-    "from": "transform: translateY(0%) translateY(-0.05em);",
-    "to": "transform: translateY(0.0560888%) translateY(-0.05em);",
     "y": 0
    }
   ],

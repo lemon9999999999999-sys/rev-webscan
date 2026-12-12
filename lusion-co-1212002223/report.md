@@ -1,7 +1,7 @@
 # تشريح الموقع: Lusion - Award Winning 3D and Interactive Web Studio
 
 الرابط: https://lusion.co  
-الفحص: 2026-12-11 23:50 · زمن التحميل 3.1s · ارتفاع الصفحة 900px · 1364 عقدة DOM (1270 ظاهرة)
+الفحص: 2026-12-12 00:22 · زمن التحميل 4.4s · ارتفاع الصفحة 900px · 1364 عقدة DOM (1270 ظاهرة)
 
 > We design and produce 3D visual storytelling, immersive websites, and interactive digital experiences that help brands stand out online.
 
@@ -31,8 +31,8 @@
 | ↳ header#header | 1440×146 | 0 | — | block | BACK LET'S TALK MENU CLOSE HOME HOME ABOUT US AB |
 | ↳ div#page-container | 1440×50844 | 0 | — | block | We create 3D visual storytelling and interactive |
 | canvas#transition-overlay | 1442×902 | 0 | — | block | — |
-| div#preloader | 1440×900 | 0 | — | block | 0 0 0 1 2 3 |
-| ↳ div#preloader-percent-digits | 216×86 | 814 | — | block | 0 0 0 1 2 3 |
+| div#preloader | 1440×900 | 0 | — | block | 0 0 0 1 3 4 |
+| ↳ div#preloader-percent-digits | 216×86 | 814 | — | block | 0 0 0 1 3 4 |
 
 ## ٣. نظام التصميم
 
@@ -270,16 +270,16 @@ button:focus { outline-color: initial; outline-style: initial; outline-width: 0p
 
 | العنصر | السمة | قبل | بعد | عند y |
 | --- | --- | --- | --- | --- |
+| div.preloader-percent-digit | style | transform: translateY(-49.3117 | transform: translateY(-49.4104%) t | 0 |
+| button | style | display: block; pointer-events | display: block; pointer-events: au | 0 |
+| a.header-menu-link.--active | class | header-menu-link | header-menu-link --active | 0 |
+| div.footer-address-line-wrapper | style | position: relative; overflow:  | position: relative; overflow: hidd | 0 |
+| div.line | style | display: block; text-align: st | display: block; text-align: start; | 0 |
+| div | style | — | display: inline-block; position: r | 0 |
+| span | style | — | transform: translateZ(0px); | 0 |
+| iframe | style | position:absolute;top:0;left:0 | position: absolute; top: 0px; left | 0 |
 | div.word | style | display: inline-block; | display: inline-block; transform:  | 0 |
 | div.home-hero-scroll-container-cro | style | — | transform: scale(0) rotate(0deg); | 0 |
-| div.char-wrapper | style | display: inline-block; | display: inline-block; transform:  | 0 |
-| div.char | style | display: inline-block; | display: inline-block; transform:  | 0 |
-| button | style | — | display: none; | 0 |
-| div.home-reel-video-container-cros | style | — | transform: translate3d(0px, 0em, 0 | 0 |
-| svg | style | — | transform: translate3d(0px, 1.2em, | 0 |
-| div.home-reel-video-container-svg- | style | — | transform: translate3d(0px, 0px, 0 | 0 |
-| div | style | — | transform: translateZ(0px); | 0 |
-| div.preloader-percent-digit | style | transform: translateY(0%) tran | transform: translateY(0.0560888%)  | 0 |
 
 سلوك التمرير: `auto`
 

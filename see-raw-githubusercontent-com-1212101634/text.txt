@@ -1,0 +1,226 @@
+/* Plotline — glass.js
+ * Liquid glass: real refraction of whatever is behind an element.
+ *
+ * Technique adapted from two MIT-licensed open-source projects:
+ *   - shuding/liquid-glass          (c) 2025 Shu Ding      — canvas displacement map fed to
+ *                                    an SVG <feDisplacementMap> used inside `backdrop-filter`
+ *   - rdev/liquid-glass-react       (c) 2025 Max Rovensky  — per-channel displacement for
+ *                                    chromatic aberration at the rim
+ * The surface profile (convex squircle bezel + Snell's-law deflection), the lens zoom and the
+ * rim specular mask are written fresh for this site.
+ *
+ * Refraction needs Chromium (SVG filters inside backdrop-filter). Everywhere else the glass
+ * falls back to a frosted blur with the same specular rim.
+ */
+(function () {
+  'use strict';
+  var NS = 'http://www.w3.org/2000/svg';
+  var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var ua = navigator.userAgent || '';
+  var chromium = /Chrome\/\d+/.test(ua) && !/Firefox|FxiOS|CriOS/.test(ua);
+  var uid = 0;
+  var items = [];
+  var defs;
+
+  function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+
+  function ensureDefs() {
+    if (defs) return defs;
+    var svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('width', '0'); svg.setAttribute('height', '0');
+    svg.setAttribute('aria-hidden', 'true');
+    svg.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden;pointer-events:none';
+    defs = document.createElementNS(NS, 'defs');
+    svg.appendChild(defs);
+    document.body.appendChild(svg);
+    return defs;
+  }
+
+  /* signed distance helpers for a rounded rect centred on the origin.
+     returns depth (distance inside the edge, <0 outside) and the inward unit direction */
+  function rrect(px, py, hw, hh, r) {
+    var qx = Math.abs(px) - (hw - r), qy = Math.abs(py) - (hh - r);
+    var sx = px < 0 ? -1 : 1, sy = py < 0 ? -1 : 1;
+    var sdf, ox, oy;
+    if (qx > 0 && qy > 0) {
+      var l = Math.sqrt(qx * qx + qy * qy) || 1;
+      sdf = l - r; ox = sx * qx / l; oy = sy * qy / l;
+    } else if (qx > qy) { sdf = qx - r; ox = sx; oy = 0; }
+    else { sdf = qy - r; ox = 0; oy = sy; }
+    return { d: -sdf, ix: -ox, iy: -oy };
+  }
+
+  /* convex squircle bezel: height 0 at the outer edge → 1 where the face goes flat */
+  function bezelH(t) { return Math.pow(1 - Math.pow(1 - t, 4), 0.25); }
+  function bezelSlope(t) {
+    var a = Math.pow(1 - t, 3), b = Math.pow(Math.max(1 - Math.pow(1 - t, 4), 1e-6), -0.75);
+    return a * b;
+  }
+
+  function build(it) {
+    var el = it.el, w = Math.round(el.offsetWidth), h = Math.round(el.offsetHeight);
+    if (w < 8 || h < 8) return;
+    if (it.w === w && it.h === h) return;
+    it.w = w; it.h = h;
+    var cs = getComputedStyle(el);
+    var r = parseFloat(cs.borderTopLeftRadius) || 0;
+    r = clamp(r, 1, Math.min(w, h) / 2);
+    var hw = w / 2, hh = h / 2;
+    var B = clamp(+el.dataset.lgBezel || Math.min(h * 0.42, 26), 6, Math.min(w, h) / 2);
+    var Hh = B * 0.9;                       // bezel rise (px)
+    var Tg = B * 0.85;                      // body thickness under the bezel (px)
+    var N = 1.5;                            // refractive index
+    var K = +el.dataset.lgStrength || 1.15; // overall strength
+    var Z = +el.dataset.lgZoom || 0;        // centre magnification (lens)
+
+    var data = new Uint8ClampedArray(w * h * 4);
+    var raw = new Float32Array(w * h * 2);
+    var maxA = 1, x, y, i = 0;
+    var spec = new Uint8ClampedArray(w * h * 4);
+    for (y = 0; y < h; y++) {
+      for (x = 0; x < w; x++, i++) {
+        var px = x + 0.5 - hw, py = y + 0.5 - hh;
+        var q = rrect(px, py, hw, hh, r), dx = 0, dy = 0;
+        if (q.d >= 0) {
+          if (q.d < B) {
+            var t = q.d / B;
+            var th1 = Math.atan(bezelSlope(t) * Hh / B);
+            var th2 = Math.asin(Math.sin(th1) / N);
+            var shift = (Tg + Hh * bezelH(t)) * Math.tan(th1 - th2) * K;
+            dx = q.ix * shift; dy = q.iy * shift;
+          }
+          if (Z) { dx -= px * Z; dy -= py * Z; }
+          var a = Math.exp(-q.d / 1.05) + 0.34 * Math.exp(-q.d / Math.max(B * 0.5, 3));
+          var sa = clamp(a, 0, 1) * 255, j = i * 4;
+          spec[j] = spec[j + 1] = spec[j + 2] = 255; spec[j + 3] = sa;
+        }
+        raw[i * 2] = dx; raw[i * 2 + 1] = dy;
+        var m = Math.max(Math.abs(dx), Math.abs(dy));
+        if (m > maxA) maxA = m;
+      }
+    }
+    var S = maxA * 2;
+    for (i = 0; i < w * h; i++) {
+      var o = i * 4;
+      data[o] = clamp((0.5 + raw[i * 2] / S) * 255, 0, 255);
+      data[o + 1] = clamp((0.5 + raw[i * 2 + 1] / S) * 255, 0, 255);
+      data[o + 2] = 128; data[o + 3] = 255;
+    }
+    var cv = it.cv || (it.cv = document.createElement('canvas'));
+    cv.width = w; cv.height = h;
+    var cx = cv.getContext('2d');
+    cx.putImageData(new ImageData(data, w, h), 0, 0);
+    var mapURL = cv.toDataURL();
+    cx.clearRect(0, 0, w, h);
+    cx.putImageData(new ImageData(spec, w, h), 0, 0);
+    var specURL = 'url(' + cv.toDataURL() + ')';
+    it.spec.style.webkitMaskImage = specURL; it.spec.style.maskImage = specURL;
+
+    if (!chromium) return;
+    var ab = +el.dataset.lgAberration; if (isNaN(ab)) ab = 0.07;
+    var f = it.filter;
+    f.setAttribute('width', w); f.setAttribute('height', h);
+    var im = f.querySelector('feImage');
+    im.setAttribute('width', w); im.setAttribute('height', h);
+    im.setAttributeNS('http://www.w3.org/1999/xlink', 'href', mapURL);
+    im.setAttribute('href', mapURL);
+    var ds = f.querySelectorAll('feDisplacementMap');
+    ds[0].setAttribute('scale', (S * (1 + ab)).toFixed(2));
+    ds[1].setAttribute('scale', S.toFixed(2));
+    ds[2].setAttribute('scale', (S * (1 - ab)).toFixed(2));
+  }
+
+  function mkFilter(id) {
+    var f = document.createElementNS(NS, 'filter');
+    f.setAttribute('id', id);
+    f.setAttribute('filterUnits', 'userSpaceOnUse');
+    f.setAttribute('primitiveUnits', 'userSpaceOnUse');
+    f.setAttribute('color-interpolation-filters', 'sRGB');
+    f.setAttribute('x', '0'); f.setAttribute('y', '0');
+    var s = '<feImage x="0" y="0" preserveAspectRatio="none" result="map"/>';
+    var ch = [['R', '1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0'], ['G', '0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0'], ['B', '0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0']];
+    ch.forEach(function (c, k) {
+      s += '<feDisplacementMap in="SourceGraphic" in2="map" xChannelSelector="R" yChannelSelector="G" result="d' + k + '"/>' +
+           '<feColorMatrix in="d' + k + '" type="matrix" values="' + c[1] + '" result="c' + k + '"/>';
+    });
+    s += '<feBlend in="c0" in2="c1" mode="screen" result="rg"/><feBlend in="rg" in2="c2" mode="screen"/>';
+    f.innerHTML = s;
+    return f;
+  }
+
+  function setup(el) {
+    var id = 'lgf' + (++uid);
+    var warp = document.createElement('span'); warp.className = 'lg-warp'; warp.setAttribute('aria-hidden', 'true');
+    var spec = document.createElement('span'); spec.className = 'lg-spec'; spec.setAttribute('aria-hidden', 'true');
+    el.classList.add('lg');
+    if (getComputedStyle(el).position === 'static') el.style.position = 'relative';
+    el.insertBefore(spec, el.firstChild); el.insertBefore(warp, el.firstChild);
+    var it = { el: el, id: id, warp: warp, spec: spec, ang: 135 };
+    var blur = el.dataset.lgBlur != null ? +el.dataset.lgBlur : 2;
+    var sat = el.dataset.lgSat || 1.7;
+    if (chromium) {
+      it.filter = mkFilter(id);
+      ensureDefs().appendChild(it.filter);
+      warp.style.backdropFilter = 'blur(' + blur + 'px) url(#' + id + ') saturate(' + sat + ') brightness(1.06)';
+    } else {
+      warp.style.webkitBackdropFilter = warp.style.backdropFilter = 'blur(' + (blur + 12) + 'px) saturate(' + sat + ')';
+      el.classList.add('lg-soft');
+    }
+    items.push(it);
+    build(it);
+    return it;
+  }
+
+  /* pointer-driven light: the rim highlight swings toward the cursor */
+  var raf = 0, mx = 0, my = 0;
+  function light() {
+    raf = 0;
+    var vh = innerHeight;
+    items.forEach(function (it) {
+      var b = it.el.getBoundingClientRect();
+      if (b.bottom < -40 || b.top > vh + 40) return;
+      var a = Math.atan2(my - (b.top + b.height / 2), mx - (b.left + b.width / 2)) * 180 / Math.PI + 90;
+      // pointer position → light direction, damped so the rim never fully flips
+      a = 135 + clamp(((a + 540) % 360) - 180, -150, 150) * 0.35;
+      if (Math.abs(a - it.ang) > 1.5) { it.ang = a; it.spec.style.setProperty('--lg-a', a.toFixed(1) + 'deg'); }
+    });
+  }
+  function onMove(e) { mx = e.clientX; my = e.clientY; if (!raf) raf = requestAnimationFrame(light); }
+
+  /* draggable lens */
+  function drag(el, bounds) {
+    var sx = 0, sy = 0, ox = 0, oy = 0, on = false, tx = 0, ty = 0;
+    el.addEventListener('pointerdown', function (e) {
+      on = true; sx = e.clientX; sy = e.clientY; ox = tx; oy = ty;
+      el.setPointerCapture(e.pointerId); el.classList.add('held'); e.preventDefault();
+    });
+    el.addEventListener('pointermove', function (e) {
+      if (!on) return;
+      var b = bounds.getBoundingClientRect(), r = el.getBoundingClientRect();
+      var nx = ox + e.clientX - sx, ny = oy + e.clientY - sy;
+      var minX = tx + (b.left - r.left) + 8, maxX = tx + (b.right - r.right) - 8;
+      var minY = ty + (b.top - r.top) + 8, maxY = ty + (b.bottom - r.bottom) - 8;
+      tx = clamp(nx, minX, maxX); ty = clamp(ny, minY, maxY);
+      el.style.transform = 'translate3d(' + tx.toFixed(1) + 'px,' + ty.toFixed(1) + 'px,0)';
+    });
+    function up() { on = false; el.classList.remove('held'); }
+    el.addEventListener('pointerup', up); el.addEventListener('pointercancel', up);
+  }
+
+  function init() {
+    var els = [].slice.call(document.querySelectorAll('[data-glass]'));
+    els.forEach(setup);
+    var ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(function () {
+      clearTimeout(init.t); init.t = setTimeout(function () { items.forEach(build); }, 120);
+    }) : null;
+    if (ro) items.forEach(function (it) { ro.observe(it.el); });
+    if (!reduced) addEventListener('pointermove', onMove, { passive: true });
+    var lens = document.getElementById('lens');
+    if (lens) drag(lens, lens.parentElement);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { items.forEach(function (it) { it.w = 0; build(it); }); });
+    root_flag();
+  }
+  function root_flag() { document.documentElement.classList.add(chromium ? 'lg-refract' : 'lg-frost'); }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
